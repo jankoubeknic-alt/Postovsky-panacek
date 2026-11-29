@@ -16,9 +16,9 @@ Obec je na trase 16. X. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (1): `teta.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (7): `pozadi.png`, `deda.png`, `stryc.png`, `kmotr.png`, `zidle1.png`, `hospodyne.png`, `jm_deda.png`
+Už máš vygenerované (8): `pozadi.png`, `deda.png`, `teta.png`, `stryc.png`, `kmotr.png`, `zidle1.png`, `hospodyne.png`, `jm_deda.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `dopis_teta.png`, `dopis_kmotr.png`
 

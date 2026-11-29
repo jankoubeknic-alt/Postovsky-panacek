@@ -14,9 +14,9 @@ Obec je na trase 6. VIII. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (3): `drbna.png`, `koste.png`, `smeti.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (12): `pozadi.png`, `starosta.png`, `bozka.png`, `hospodsky.png`, `myslivec.png`, `pole.png`, `sedlak.png`, `kosikarka.png`, `kos.png`, `zajic.png`, `vino.png`, `flinta.png`
+Už máš vygenerované (15): `pozadi.png`, `starosta.png`, `bozka.png`, `drbna.png`, `hospodsky.png`, `myslivec.png`, `pole.png`, `sedlak.png`, `kosikarka.png`, `kos.png`, `koste.png`, `smeti.png`, `zajic.png`, `vino.png`, `flinta.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (1): `ucet.png`
 
