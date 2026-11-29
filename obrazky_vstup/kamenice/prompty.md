@@ -15,9 +15,9 @@ Obec je na trase 24. I. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (2): `okno.png`, `noc.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (12): `pozadi.png`, `hodiny.png`, `reditel.png`, `hvezdar.png`, `franta.png`, `hostinsky.png`, `marie.png`, `franta_den.png`, `kometa.png`, `harmonika.png`, `balicek.png`, `kocka.png`
+Už máš vygenerované (14): `pozadi.png`, `hodiny.png`, `reditel.png`, `hvezdar.png`, `franta.png`, `hostinsky.png`, `marie.png`, `franta_den.png`, `kometa.png`, `harmonika.png`, `balicek.png`, `kocka.png`, `okno.png`, `noc.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (3): `uredni.png`, `prsten.png`, `zadost.png`
 

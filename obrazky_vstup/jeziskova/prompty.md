@@ -14,9 +14,9 @@ Obec je na trase 24. XII. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (2): `darek_tonik.png`, `sviceni.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (14): `pozadi.png`, `pepik.png`, `strom_pepik.png`, `anca.png`, `pernikar.png`, `tonik.png`, `babicka.png`, `strom.png`, `darek_anca.png`, `staniol.png`, `kridla.png`, `prasatko.png`, `zvonecek.png`, `darek_pepik.png`
+Už máš vygenerované (16): `pozadi.png`, `pepik.png`, `strom_pepik.png`, `anca.png`, `pernikar.png`, `tonik.png`, `babicka.png`, `strom.png`, `darek_anca.png`, `staniol.png`, `kridla.png`, `prasatko.png`, `zvonecek.png`, `darek_pepik.png`, `darek_tonik.png`, `sviceni.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (1): `pohadky.png`
 

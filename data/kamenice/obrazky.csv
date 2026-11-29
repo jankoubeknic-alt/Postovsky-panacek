@@ -2,6 +2,7 @@
 # soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
 druh;id;ikona;soubor
 pozadi;;;obrazky/pozadi.webp
+vrstva;noc;;obrazky/noc.webp
 cil;franta;;obrazky/franta.webp
 cil;franta_den;;obrazky/franta_den.webp
 cil;hodiny;;obrazky/hodiny.webp
@@ -17,4 +18,3 @@ karta;kometa;;obrazky/kometa.webp
 karta;prsten;;obrazky/prsten.webp
 karta;uredni;;obrazky/uredni.webp
 karta;zadost;;obrazky/zadost.webp
-vrstva;noc;;noc_kresba.svg
