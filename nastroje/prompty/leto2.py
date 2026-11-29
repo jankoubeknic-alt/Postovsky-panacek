@@ -75,7 +75,9 @@ Layout: at about 23 % on the left a post office; at about 23 % on the right an i
   ('mlynar', 'P', 'the miller covered in flour, holding a broken sieve.'),
   ('hrabenka', 'P', 'the countess with a lace parasol and pearls, very grand.'),
   ('mouka', 'V', 'a sack of fine white flour tied with string.'),
- ], copy={'dopis_hrabenka': RUZOVA, 'balik_mlynar': BALIK, 'noviny_hostinsky': NOVINY, 'odpoved': OBALKA}),
+  ('dopis_hrabenka', 'V', 'an elegant cream-coloured envelope from Vienna, closed with a red wax seal bearing a small coat of arms, a postage stamp in the corner, no letters.'),
+ ], copy={'balik_mlynar': BALIK, 'noviny_hostinsky': NOVINY, 'odpoved': OBALKA},
+ notes=['Dopis z Vídně pro hraběnku je úřední s pečetí, ne růžový se srdíčkem.']),
 
 O('ozvenov', [
   ('pozadi', 'S', """Scene: Ozvěnov, a deep valley with steep rocky slopes in July, seen from slightly above like a stage set.

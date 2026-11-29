@@ -10,7 +10,9 @@ Obec je na trase 17. I. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `ucitel.png`, `roza.png`, `urna.png`, `borek.png`, `sedlak.png`, `babka.png`, `listek_s.png`, `plakat.png`, `zeli.png`, `hlas_s.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (11): `pozadi.png`, `ucitel.png`, `roza.png`, `urna.png`, `borek.png`, `sedlak.png`, `babka.png`, `listek_s.png`, `plakat.png`, `zeli.png`, `hlas_s.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `faktura.png`, `zapis.png`
 

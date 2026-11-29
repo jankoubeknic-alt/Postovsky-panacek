@@ -1,9 +1,9 @@
 # x, y: pozice ve scéně v procentech šířky a výšky. skryt_kdyz: podmínka, kdy cíl ve scéně není (může obsahovat „nebo“).
 id;jmeno;ikona;x;y;skryt_kdyz
-koci;Na kozlíku;🏇;50;50;
-prednosta;Přednosta pošty;👨‍💼;14;18;
-babka;Babka s husou;👵;38;30;v_voze_babka nebo babka_dovezena
-hostinsky;Hostinský;🍺;86;18;
-student;Student;🧑‍🎓;62;30;v_voze_student nebo student_dovezen
-mlynar;Mlynář;🧑‍🌾;84;80;
-hrabenka;Hraběnka;👸;16;80;
+koci;Na kozlíku;🏇;30;48;
+prednosta;Přednosta pošty;👨‍💼;12;16;
+babka;Babka s husou;👵;34;20;v_voze_babka nebo babka_dovezena
+hostinsky;Hostinský;🍺;87;16;
+student;Student;🧑‍🎓;60;20;v_voze_student nebo student_dovezen
+mlynar;Mlynář;🧑‍🌾;86;78;
+hrabenka;Hraběnka;👸;16;78;

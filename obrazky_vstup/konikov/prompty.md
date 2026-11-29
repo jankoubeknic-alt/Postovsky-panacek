@@ -8,11 +8,17 @@ Obec je na trase 22. VI. Postup je stejný jako u Lhotky a podrobně je popsaný
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- Dopis z Vídně pro hraběnku je úřední s pečetí, ne růžový se srdíčkem.
+
 ## Soubory
 
-Vygeneruj (9): `pozadi.png`, `koci.png`, `prednosta.png`, `babka.png`, `hostinsky.png`, `student.png`, `mlynar.png`, `hrabenka.png`, `mouka.png`
+Vygeneruj (1): `dopis_hrabenka.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_hrabenka.png`, `balik_mlynar.png`, `noviny_hostinsky.png`, `odpoved.png`
+Už máš vygenerované (9): `pozadi.png`, `koci.png`, `prednosta.png`, `babka.png`, `hostinsky.png`, `student.png`, `mlynar.png`, `hrabenka.png`, `mouka.png`
+
+Už jsou ve složce, zkopírované z jiných obcí (3): `balik_mlynar.png`, `noviny_hostinsky.png`, `odpoved.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -101,4 +107,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a sack of fine white flour tied with string.
+```
+
+### dopis_hrabenka.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: an elegant cream-coloured envelope from Vienna, closed with a red wax seal bearing a small coat of arms, a postage stamp in the corner, no letters.
 ```
