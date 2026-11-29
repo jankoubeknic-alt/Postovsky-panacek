@@ -69,7 +69,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Trubkovice | Zima | 10 | prompty připravené |
 | Kamenice | Zima | 14 | hotovo |
 | Čertovina pod Kotlem | Zima | 11 | hotovo |
-| Kašovice | Zima | 14 | rozpracováno, chybí `pohled.png` (vlastní, s hrncem a mašlí) a upravené scény s kaší `tece.png`, `kase1.png`, `kase2.png`, `kase3.png` (každá z předchozí) |
+| Kašovice | Zima | 14 | hotovo |
 | Hlínov | Zima | 12 | hotovo |
 | Maškarovice | Zima | 8 | prompty připravené |
 | Pecnov | Zima | 12 | prompty připravené |
@@ -90,7 +90,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Jelení Hráz | Jaro | 10 | hotovo |
 | Jánský Brod | Jaro | 11 | hotovo |
 | Ťukov | Zase léto | 7 | prompty připravené |
-| Kočičí Lhota | Zase léto | 14 | prompty připravené |
+| Kočičí Lhota | Zase léto | 15 | rozpracováno, chybí `rohlik.png` (český dlouhý stočený rohlík, ne kulatá houska) a vlastní `pozvanka.png` (s tlapkou a packou místo podpisu) |
 | Lázně Bílá | Zase léto | 10 | prompty připravené |
 | Nová Ves u Staré Vsi | Zase léto | 9 | prompty připravené |
 | Koníkov | Zase léto | 9 | prompty připravené |

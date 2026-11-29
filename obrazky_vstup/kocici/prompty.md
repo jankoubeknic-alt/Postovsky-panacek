@@ -8,11 +8,17 @@ Obec je na trase 8. VI. Postup je stejný jako u Lhotky a podrobně je popsaný 
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- Pozvánku psali pejsek s kočičkou tlapkou a packou, proto má vlastní obrázek. Rohlík je český, dlouhý a stočený, ne kulatá houska.
+
 ## Soubory
 
-Vygeneruj (14): `pozadi.png`, `zahradnik.png`, `krava.png`, `pejsek.png`, `kocicka.png`, `zlypes.png`, `dort.png`, `reznik.png`, `pekarka.png`, `myska.png`, `mouka.png`, `slehacka.png`, `rohlik.png`, `okurka.png`
+Vygeneruj (2): `rohlik.png`, `pozvanka.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `pozvanka.png`, `dopis_krava.png`, `burt.png`, `syr.png`
+Už máš vygenerované (13): `pozadi.png`, `zahradnik.png`, `krava.png`, `pejsek.png`, `kocicka.png`, `zlypes.png`, `dort.png`, `reznik.png`, `pekarka.png`, `myska.png`, `mouka.png`, `slehacka.png`, `okurka.png`
+
+Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_krava.png`, `burt.png`, `syr.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -136,7 +142,16 @@ Object: a clay mug of fluffy whipped cream.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
-Object: a dry crooked bread roll.
+Object: a Czech rohlík: one long thin slightly curved white bread roll with diagonal twisted ridges along its whole length, a day old, dry and cracked. Not a round bun, not a croissant.
+```
+
+### pozvanka.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a small handmade invitation card on cream paper with a drawn cake on it, signed with a dog paw print and a cat paw print, no letters.
 ```
 
 ### okurka.png

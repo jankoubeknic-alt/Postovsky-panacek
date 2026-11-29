@@ -15,9 +15,9 @@ Obec je na trase 5. II. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (5): `pohled.png`, `tece.png`, `kase1.png`, `kase2.png`, `kase3.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (9): `pozadi.png`, `hrnec.png`, `maminka.png`, `honza.png`, `brucoun.png`, `ucitel.png`, `hospodska.png`, `lzice.png`, `var.png`
+Už máš vygenerované (14): `pozadi.png`, `hrnec.png`, `maminka.png`, `honza.png`, `brucoun.png`, `ucitel.png`, `hospodska.png`, `lzice.png`, `var.png`, `pohled.png`, `tece.png`, `kase1.png`, `kase2.png`, `kase3.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `noviny.png`, `pravidla.png`
 

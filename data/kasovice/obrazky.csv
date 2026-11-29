@@ -2,6 +2,10 @@
 # soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
 druh;id;ikona;soubor
 pozadi;;;obrazky/pozadi.webp
+vrstva;kase1;;obrazky/kase1.webp
+vrstva;kase2;;obrazky/kase2.webp
+vrstva;kase3;;obrazky/kase3.webp
+vrstva;tece;;obrazky/tece.webp
 cil;brucoun;;obrazky/brucoun.webp
 cil;honza;;obrazky/honza.webp
 cil;hospodska;;obrazky/hospodska.webp
@@ -14,6 +18,7 @@ karta;hrnecku;;obrazky/var.webp
 karta;hrnicku;;obrazky/var.webp
 karta;lzice;;obrazky/lzice.webp
 karta;noviny;;obrazky/noviny.webp
+karta;pohled;;obrazky/pohled.webp
 karta;pravidla;;obrazky/pravidla.webp
 karta;prestan;;obrazky/var.webp
 karta;staci;;obrazky/var.webp

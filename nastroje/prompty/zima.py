@@ -217,7 +217,7 @@ Layout: at about 25 % in the centre a cottage with an open window (a pot will be
   ('kase3', 'E', '@kase2.png the thick pale yellow porridge now floods the whole village below the cottage: it has spilled over the school fence on the right and fills the school yard up to the windows, the garden and the barn door are buried, only roofs, the woodshed and the upper cottage stay free. Everything else stays as it is.'),
  ], copy={'noviny': NOVINY, 'pravidla': KNIHA},
  mapa=[('var.png', 'karta', k, '') for k in ('hrnicku', 'hrnci', 'hrnecku', 'staci', 'prestan', 'dost')],
- vyrez=[('tece.png', '36', '10', '64', '40'), ('kase1.png', '26', '10', '80', '72'), ('kase2.png', '8', '10', '96', '100'), ('kase3.png', '0', '10', '100', '100')],
+ vyrez=[('tece.png', '36', '10', '64', '40'), ('kase1.png', '26', '10', '80', '72'), ('kase2.png', '0', '10', '100', '100'), ('kase3.png', '0', '10', '100', '100')],
  notes=['Všechna kouzelná slova mají jeden obrázek bubliny.', 'Kaše se dělá po krocích: tece z pozadi.png, kase1 z tece.png, kase2 z kase1.png a kase3 z kase2.png, aby na sebe navazovaly. Pohled od Mařenky má vlastní obrázek, text říká, že je na něm hrnec s mašlí.']),
 
 O('hlinov', [

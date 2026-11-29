@@ -31,9 +31,11 @@ Layout: at about 25 % on the left a vegetable garden with cucumbers; at about 25
   ('myska', 'F', 'a tiny grey mouse peeking out of a hole in a stone wall, holding a piece of cheese.'),
   ('mouka', 'V', 'a paper bag of flour with a dog paw print and a cat paw print on it.'),
   ('slehacka', 'V', 'a clay mug of fluffy whipped cream.'),
-  ('rohlik', 'V', 'a dry crooked bread roll.'),
+  ('rohlik', 'V', 'a Czech rohlík: one long thin slightly curved white bread roll with diagonal twisted ridges along its whole length, a day old, dry and cracked. Not a round bun, not a croissant.'),
+  ('pozvanka', 'V', 'a small handmade invitation card on cream paper with a drawn cake on it, signed with a dog paw print and a cat paw print, no letters.'),
   ('okurka', 'V', 'a green crunchy cucumber.'),
- ], copy={'pozvanka': RUZOVA, 'dopis_krava': OBALKA, 'burt': BURT, 'syr': SYR}),
+ ], copy={'dopis_krava': OBALKA, 'burt': BURT, 'syr': SYR},
+ notes=['Pozvánku psali pejsek s kočičkou tlapkou a packou, proto má vlastní obrázek. Rohlík je český, dlouhý a stočený, ne kulatá houska.']),
 
 O('lazne', [
   ('pozadi', 'S', """Scene: the spa town of Lázně Bílá on a June afternoon, seen from slightly above like a stage set.
