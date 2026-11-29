@@ -14,9 +14,9 @@ Obec je na trase 22. VI. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (1): `dopis_hrabenka.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (9): `pozadi.png`, `koci.png`, `prednosta.png`, `babka.png`, `hostinsky.png`, `student.png`, `mlynar.png`, `hrabenka.png`, `mouka.png`
+Už máš vygenerované (10): `pozadi.png`, `koci.png`, `prednosta.png`, `babka.png`, `hostinsky.png`, `student.png`, `mlynar.png`, `hrabenka.png`, `mouka.png`, `dopis_hrabenka.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (3): `balik_mlynar.png`, `noviny_hostinsky.png`, `odpoved.png`
 

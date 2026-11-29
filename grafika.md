@@ -93,7 +93,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Kočičí Lhota | Zase léto | 15 | hotovo |
 | Lázně Bílá | Zase léto | 10 | prompty připravené |
 | Nová Ves u Staré Vsi | Zase léto | 9 | prompty připravené |
-| Koníkov | Zase léto | 10 | hotovo, dopis pro hraběnku k přegenerování |
+| Koníkov | Zase léto | 10 | hotovo |
 | Ozvěnov | Zase léto | 7 | prompty připravené |
 | Prokopov | Zase léto | 8 | prompty připravené |
 | Neumětely | Zase léto | 15 | prompty připravené |
