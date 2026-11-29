@@ -90,7 +90,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Jelení Hráz | Jaro | 10 | hotovo |
 | Jánský Brod | Jaro | 11 | hotovo |
 | Ťukov | Zase léto | 7 | prompty připravené |
-| Kočičí Lhota | Zase léto | 15 | rozpracováno, chybí `rohlik.png` (český dlouhý stočený rohlík, ne kulatá houska) a vlastní `pozvanka.png` (s tlapkou a packou místo podpisu) |
+| Kočičí Lhota | Zase léto | 15 | hotovo |
 | Lázně Bílá | Zase léto | 10 | prompty připravené |
 | Nová Ves u Staré Vsi | Zase léto | 9 | prompty připravené |
 | Koníkov | Zase léto | 9 | prompty připravené |
