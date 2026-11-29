@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Hrnec vaří a kaše přetéká z okna po zdi chalupy -->
+  <path d="M136 90C140 98 138 104 142 110C146 116 154 116 158 110C162 104 160 98 164 90Z" fill="#F0DFAE" stroke="#C9B07A" stroke-width="1.2"/>
+  <ellipse cx="150" cy="116" rx="16" ry="4" fill="#F0DFAE" stroke="#C9B07A" stroke-width="1.2"/>
+</svg>

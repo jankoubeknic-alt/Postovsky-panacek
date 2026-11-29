@@ -161,6 +161,7 @@ Ve složce `nastroje/` jsou pomocné skripty (potřebují Node.js, Python 3, a p
 - `python3 nastroje/rod.py` vypíše místa v textech, která můžou určovat pohlaví hráče.
 - `python3 nastroje/sbal.py <složka>` vyrobí sbalenou verzi webu.
 - `python3 nastroje/obrazky.py <obec> <složka>` převede obrázky (třeba PNG z ChatGPT) do obce, viz „Kreslené obrázky“.
+- `python3 nastroje/prompty/gen2.py . podzim zima jaro leto2` vyrobí z modulů `podzim.py`, `zima.py`, `jaro.py` a `leto2.py` soubory `prompty.md`, `kopie.csv`, `mapa.csv` a `vyrez.csv` ve složkách `obrazky_vstup/<obec>/`, zkopíruje sdílené obrázky z jiných obcí a vypíše, co zbývá vygenerovat. Prompty se mění v modulech, ne přímo v `prompty.md`.
 - `hraj_obce.py` hraje proti `http://127.0.0.1:8765/`, jinou adresu nastavíš proměnnou `POSTAK_URL`.
 
 ### Nová obec

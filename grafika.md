@@ -69,7 +69,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Trubkovice | Zima | 10 | prompty připravené |
 | Kamenice | Zima | 14 | hotovo |
 | Čertovina pod Kotlem | Zima | 11 | hotovo |
-| Kašovice | Zima | 9 | prompty připravené |
+| Kašovice | Zima | 14 | rozpracováno, chybí `pohled.png` (vlastní, s hrncem a mašlí) a upravené scény s kaší `tece.png`, `kase1.png`, `kase2.png`, `kase3.png` (každá z předchozí) |
 | Hlínov | Zima | 12 | hotovo |
 | Maškarovice | Zima | 8 | prompty připravené |
 | Pecnov | Zima | 12 | prompty připravené |

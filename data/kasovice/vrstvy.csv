@@ -1,5 +1,6 @@
-# Kaše na návsi podle počítadla kase, poklička po zastavení hrnce.
+# Dokud hrnec vaří, kaše přetéká z okna. Kaše na návsi podle počítadla kase, poklička po zastavení hrnce.
 obrazek;podminka
+data/kasovice/tece.svg;!zastaveno
 data/kasovice/kase1.svg;kase>=1
 data/kasovice/kase2.svg;kase>=2
 data/kasovice/kase3.svg;kase>=3
