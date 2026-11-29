@@ -49,7 +49,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Cylindrov | Podzim | 20 | hotovo |
 | Spáčov pod Blaníkem | Podzim | 10 | hotovo |
 | Bezvětří | Podzim | 9 | hotovo |
-| Koláčov | Podzim | 8 | prompty připravené |
+| Koláčov | Podzim | 8 | hotovo, teta k přegenerování |
 | Mlhov | Podzim | 9 | prompty připravené |
 | Výlovice | Podzim | 13 | prompty připravené |
 | Hrad Strachov | Podzim | 10 | prompty připravené |
@@ -99,7 +99,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Neumětely | Zase léto | 15 | prompty připravené |
 | Dlouhá Široká | Zase léto | 16 | hotovo |
 | Mňoukov | Zase léto | 10 | prompty připravené |
-| Kocourkov | Zase léto | 14 | prompty připravené |
+| Kocourkov | Zase léto | 15 | hotovo, 2 k přegenerování a 1 nový |
 | Lhotka po roce | Zase léto | 4 | hotovo (prompty v této stránce) |
 
 ## Pravidla pro další obce

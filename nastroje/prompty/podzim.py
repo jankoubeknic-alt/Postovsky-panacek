@@ -86,7 +86,7 @@ O('kolacov', [
   ('pozadi', 'S', """Scene: inside a farmhouse living room in Koláčov during the village feast, seen from slightly above like a stage set. A green tiled stove on the left, a window with geraniums on the right, a long table with a white tablecloth across the middle and a big plate of round Czech koláče on it. Wooden floor, a holy picture and a clock on the wall.
 Layout: the upper quarter is free wall (guests will stand there), the chairs stand in a row along the table at about 52 % of the height, the hostess\'s place at the bottom centre."""),
   ('deda', 'P', 'an old grandfather with white hair and a moustache, a festive dark waistcoat, a little grumpy.'),
-  ('teta', 'P', 'Aunt Bára, a plump cheerful woman in a flowered headscarf and her best apron.'),
+  ('teta', 'P', 'Aunt Bára, a grandmother of about sixty-five, plump and cheerful, grey hair in a bun under a plain dark blue headscarf with small white dots, small round wire glasses, a festive black dress with a white lace collar and a dark embroidered Sunday apron. No flowered headscarf, no flour, no tray.'),
   ('stryc', 'P', 'Uncle Lojza, a bearded man in his Sunday jacket, a cheeky grin.'),
   ('kmotr', 'P', 'Godfather Vavřinec, a dignified old gentleman in a black top hat and a frock coat, a little stiff.'),
   ('zidle1', 'M', 'an empty wooden kitchen chair with a carved backrest and a small cushion.'),
@@ -98,7 +98,7 @@ Layout: the upper quarter is free wall (guests will stand there), the chairs sta
          for osoba, ikona in (('deda', '👴'), ('teta', '👵'), ('stryc', '🧔'), ('kmotr', '🎩'))]
       + [('zidle1.png', 'cil', f'zidle{i}', '🪑') for i in range(1, 5)]
       + [('jm_deda.png', 'karta', k, '') for k in ('jm_teta', 'jm_stryc', 'jm_kmotr')],
- notes=['Židle mají jeden obrázek. Když si na židli někdo sedne, ukáže se jeho portrét, takže varianty se negenerují.', 'Jmenovky hostů mají jeden obrázek pro všechny čtyři.']),
+ notes=['Teta Bára je babička a host, hospodyně je mladší a peče. Nesmí vypadat jako jedna osoba.', 'Židle mají jeden obrázek. Když si na židli někdo sedne, ukáže se jeho portrét, takže varianty se negenerují.', 'Jmenovky hostů mají jeden obrázek pro všechny čtyři.']),
 
 O('mlhov', [
   ('pozadi', 'S', """Scene: an empty meadow behind a dark forest near Mlhov on a quiet October afternoon, seen from slightly above. An old stone wayside cross, a dirt road that ends in the grass and leads nowhere, a few old fruit trees, soft autumn light. There is no village at all, only the meadow.

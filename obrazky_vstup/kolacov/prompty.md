@@ -10,12 +10,15 @@ Obec je na trase 16. X. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Poznámky k obci
 
+- Teta Bára je babička a host, hospodyně je mladší a peče. Nesmí vypadat jako jedna osoba.
 - Židle mají jeden obrázek. Když si na židli někdo sedne, ukáže se jeho portrét, takže varianty se negenerují.
 - Jmenovky hostů mají jeden obrázek pro všechny čtyři.
 
 ## Soubory
 
-Vygeneruj (8): `pozadi.png`, `deda.png`, `teta.png`, `stryc.png`, `kmotr.png`, `zidle1.png`, `hospodyne.png`, `jm_deda.png`
+Vygeneruj (1): `teta.png`
+
+Už máš vygenerované (7): `pozadi.png`, `deda.png`, `stryc.png`, `kmotr.png`, `zidle1.png`, `hospodyne.png`, `jm_deda.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `dopis_teta.png`, `dopis_kmotr.png`
 
@@ -49,7 +52,7 @@ Character: an old grandfather with white hair and a moustache, a festive dark wa
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Aunt Bára, a plump cheerful woman in a flowered headscarf and her best apron.
+Character: Aunt Bára, a grandmother of about sixty-five, plump and cheerful, grey hair in a bun under a plain dark blue headscarf with small white dots, small round wire glasses, a festive black dress with a white lace collar and a dark embroidered Sunday apron. No flowered headscarf, no flour, no tray.
 ```
 
 ### stryc.png

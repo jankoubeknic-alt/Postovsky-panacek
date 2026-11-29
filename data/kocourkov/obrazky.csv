@@ -1,0 +1,19 @@
+# Kreslené obrázky obce. druh: pozadi, vrstva, cil, karta. ikona: jen u cíle, obrázek pro změněnou ikonu.
+# soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
+druh;id;ikona;soubor
+pozadi;;;obrazky/pozadi.webp
+vrstva;smeti;;-
+cil;bozka;;obrazky/bozka.webp
+cil;drbna;;obrazky/drbna.webp
+cil;hospodsky;;obrazky/hospodsky.webp
+cil;kosikarka;;obrazky/kosikarka.webp
+cil;myslivec;;obrazky/myslivec.webp
+cil;pole;;obrazky/pole.webp
+cil;sedlak;;obrazky/sedlak.webp
+cil;starosta;;obrazky/starosta.webp
+karta;flinta;;obrazky/flinta.webp
+karta;kos;;obrazky/kos.webp
+karta;koste;;obrazky/koste.webp
+karta;ucet;;obrazky/ucet.webp
+karta;vino;;obrazky/vino.webp
+karta;zajic;;obrazky/zajic.webp
