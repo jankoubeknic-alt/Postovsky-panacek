@@ -1,8 +1,8 @@
 # x, y: pozice ve scéně v procentech šířky a výšky. skryt_kdyz: podmínka, kdy cíl ve scéně není (může obsahovat „nebo“).
 # Hostinská je zavřená v hospodě, dokud na dveřích visí OTEVŘENO.
 id;jmeno;ikona;x;y;skryt_kdyz
-starosta;Starosta;🎩;50;24;
-kostelnik;Kostelník;🧑‍🦲;16;34;
+starosta;Starosta;🎩;63;27;
+kostelnik;Kostelník;🧑‍🦲;22;26;
 hospoda;Dveře hospody;🚪;84;34;hospoda_otevrena
 hostinska;Hostinská;🗣️;84;34;!hospoda_otevrena
 reznik;Řezník;🥩;20;56;

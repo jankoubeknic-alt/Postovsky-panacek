@@ -11,10 +11,13 @@ Obec je na trase 13. XII. Postup je stejný jako u Lhotky a podrobně je popsan�
 ## Poznámky k obci
 
 - Svazky dřeva mají jeden společný obrázek.
+- Košíkářka je žena. Kolář je mladý, oholený a bez čepice, aby se nepletl s truhlářem a sadařem.
 
 ## Soubory
 
-Vygeneruj (10): `pozadi.png`, `truhlar.png`, `hromada.png`, `lucky.png`, `hajny.png`, `sadar.png`, `kosikar.png`, `kolar.png`, `mlynar.png`, `svazek_hajny.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (10): `pozadi.png`, `truhlar.png`, `hromada.png`, `lucky.png`, `hajny.png`, `sadar.png`, `kosikar.png`, `kolar.png`, `mlynar.png`, `svazek_hajny.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_truhlar.png`, `dopis_mlynar.png`, `dopis_kolar.png`
 
@@ -93,7 +96,7 @@ Character: the basket weaver, a cheerful woman with willow rods and a half-made 
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the wheelwright, a strong man in a leather apron rolling a wooden cart wheel.
+Character: the wheelwright, a young strong man about 25, clean-shaven, short black hair, bare-headed with no cap, sleeves rolled up, a leather apron, rolling a wooden cart wheel.
 ```
 
 ### mlynar.png

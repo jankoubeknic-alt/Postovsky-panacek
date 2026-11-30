@@ -8,9 +8,15 @@ Obec je na trase 13. II. Postup je stejný jako u Lhotky a podrobně je popsaný
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- Kominík má světlou tvář umazanou od sazí, ne celou černou.
+
 ## Soubory
 
-Vygeneruj (8): `pozadi.png`, `medved.png`, `kobyla.png`, `kominik.png`, `turek.png`, `strakac.png`, `hospodska.png`, `babicka.png`
+Vygeneruj (1): `kominik.png`
+
+Už máš vygenerované (7): `pozadi.png`, `medved.png`, `kobyla.png`, `turek.png`, `strakac.png`, `hospodska.png`, `babicka.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `povoleni.png`, `dopis_kovar.png`, `dopis_mlynar.png`, `dopis_pekar.png`, `dopis_ucitel.png`
 
@@ -53,7 +59,7 @@ Character: a carnival hobby-horse "mare" mask with a wooden horse head and a col
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Centred composition, the whole figure or group inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: a carnival chimney sweep mask with a black face, a tall black hat and a ladder.
+Character: a carnival chimney sweep mask: a young man with a fair face smeared with streaks and smudges of black soot on his cheeks, nose and forehead (clearly soot on pale skin, the skin showing between the smudges), short fair hair, a tall black top hat, a black sweep's jacket, a ladder on his shoulder and a round chimney brush.
 ```
 
 ### turek.png

@@ -8,11 +8,15 @@ Obec je na trase 12. VI. Postup je stejný jako u Lhotky a podrobně je popsaný
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- Plukovník je na lázních jako host, v civilu. Nesmí vypadat jako kapelník v uniformě.
+
 ## Soubory
 
-Vygeneruj (10): `pozadi.png`, `lekarka.png`, `radova.png`, `kapelnik.png`, `pramen.png`, `plukovnik.png`, `pokojska.png`, `anonym.png`, `medaile.png`, `noty.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už jsou ve složce, zkopírované z jiných obcí (1): `pohled.png`
+Už máš vygenerované (11): `pozadi.png`, `lekarka.png`, `radova.png`, `kapelnik.png`, `pramen.png`, `plukovnik.png`, `pokojska.png`, `anonym.png`, `medaile.png`, `noty.png`, `pohled.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -71,7 +75,7 @@ Object: a little spa spring pavilion with a stone fountain and a cup on a chain.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Colonel Hrubý, a retired old officer with a big white moustache and a walking stick.
+Character: Colonel Hrubý, a retired old officer staying at the spa as a guest, in civilian clothes: a light cream linen summer suit, a straw boater hat, a monocle, a big white moustache, a walking stick, a stiff military posture and a grumpy face. No uniform, no peaked cap.
 ```
 
 ### pokojska.png
@@ -110,4 +114,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a few sheets of sheet music tied with a ribbon, with notes but no letters.
+```
+
+### pohled.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of New York around 1930 with tall skyscrapers and the Statue of Liberty in the harbour. No letters, no writing.
 ```

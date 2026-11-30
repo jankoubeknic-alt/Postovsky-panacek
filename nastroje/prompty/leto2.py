@@ -44,12 +44,14 @@ Layout: at about 30 % in the centre an elegant spa hotel with a doctor\'s window
   ('radova', 'P', 'Mrs Radová, an elegant lady in a huge flowered hat, curious, a fan in her hand.'),
   ('kapelnik', 'P', 'Pivoňka the bandmaster with a violin and a curled moustache.'),
   ('pramen', 'M', 'a little spa spring pavilion with a stone fountain and a cup on a chain.'),
-  ('plukovnik', 'P', 'Colonel Hrubý, a retired old officer with a big white moustache and a walking stick.'),
+  ('plukovnik', 'P', 'Colonel Hrubý, a retired old officer staying at the spa as a guest, in civilian clothes: a light cream linen summer suit, a straw boater hat, a monocle, a big white moustache, a walking stick, a stiff military posture and a grumpy face. No uniform, no peaked cap.'),
   ('pokojska', 'P', 'Anička, a young woman, the chambermaid in a white cap and apron, holding a broom, dreamy.'),
   ('anonym', 'V', 'an envelope with green scratchy ink scribbles, no readable letters.'),
   ('medaile', 'V', 'a small parcel with a red ministry seal and a medal ribbon peeking out.'),
   ('noty', 'V', 'a few sheets of sheet music tied with a ribbon, with notes but no letters.'),
- ], copy={'pohled': POHLED_SVET}),
+  ('pohled', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of New York around 1930 with tall skyscrapers and the Statue of Liberty in the harbour. No letters, no writing.'),
+ ],
+ notes=['Plukovník je na lázních jako host, v civilu. Nesmí vypadat jako kapelník v uniformě.']),
 
 O('novaves', [
   ('pozadi', 'S', """Scene: Nová Ves u Staré Vsi on a June day, seen from slightly above like a stage set. A straight white line is painted across the village green from the top to the bottom, splitting it into two halves.
@@ -88,7 +90,8 @@ Layout: at the top a quarry with a tall rock wall; at about 43 % on the left slo
   ('hostinsky', 'P', 'the innkeeper with a bushy beard reading a newspaper aloud.'),
   ('deti', 'F', 'three children on a wooden footbridge shouting into the valley.'),
   ('krmeni', 'V', 'a small sack of chicken feed with grains spilling out.'),
- ], copy={'pohled': POHLED_SVET, 'noviny': NOVINY, 'prani': POHLED_DOMA, 'slepice': SLEPICE, 'vrbuv_dopis': VRBA}),
+  ('pohled', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a Canadian lake with dark pine forest and a bright red maple tree in autumn colours. No letters, no writing.'),
+ ], copy={'noviny': NOVINY, 'prani': POHLED_DOMA, 'slepice': SLEPICE, 'vrbuv_dopis': VRBA}),
 
 O('prokopov', [
   ('pozadi', 'S', """Scene: Prokopov in July, seen from slightly above. At the very top a monastery above the river Sázava. The whole lower two thirds of the picture is one big field divided into a neat grid of small plots, four columns and three rows, with paths between them. A wooden plough lies by the field on the left."""),

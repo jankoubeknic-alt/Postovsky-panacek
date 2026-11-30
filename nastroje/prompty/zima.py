@@ -43,12 +43,12 @@ Layout: at about 22 % on the left a carpenter\'s workshop with planks outside; a
   ('hajny', 'P', 'the gamekeeper with a bundle of spruce and pine branches, a green hat with a feather.'),
   ('sadar', 'P', 'the orchard keeper, an old man in a sheepskin waistcoat with a bundle of fruit tree twigs.'),
   ('kosikar', 'P', 'the basket weaver, a cheerful woman with willow rods and a half-made basket.'),
-  ('kolar', 'P', 'the wheelwright, a strong man in a leather apron rolling a wooden cart wheel.'),
+  ('kolar', 'P', 'the wheelwright, a young strong man about 25, clean-shaven, short black hair, bare-headed with no cap, sleeves rolled up, a leather apron, rolling a wooden cart wheel.'),
   ('mlynar', 'P', 'the miller in a floury cap holding a wooden cogwheel.'),
   ('svazek_hajny', 'V', 'a bundle of different wooden sticks and branches tied with twine.'),
  ], copy={'dopis_truhlar': OBALKA, 'dopis_mlynar': OBALKA, 'dopis_kolar': OBALKA},
  mapa=[('svazek_hajny.png', 'karta', k, '') for k in ('svazek_sadar', 'svazek_kosikar', 'svazek_kolar', 'svazek_mlynar')],
- notes=['Svazky dřeva mají jeden společný obrázek.']),
+ notes=['Svazky dřeva mají jeden společný obrázek.', 'Košíkářka je žena. Kolář je mladý, oholený a bez čepice, aby se nepletl s truhlářem a sadařem.']),
 
 O('jeziskova', [
   ('pozadi', 'S', """Scene: Ježíškova Lhota on Christmas Eve at dusk, snow, warm lit windows, seen from slightly above like a stage set.
@@ -242,12 +242,13 @@ O('masopust', [
 Layout: the upper half is the open road and green with confetti on the snow; at about 72 % on the left the inn with flags; at about 72 % on the right a cottage with a window."""),
   ('medved', 'F', 'a carnival bear mask: a man fully wrapped in straw with a bear head, dancing.'),
   ('kobyla', 'F', 'a carnival hobby-horse "mare" mask with a wooden horse head and a colourful blanket, two legs showing under it.'),
-  ('kominik', 'F', 'a carnival chimney sweep mask with a black face, a tall black hat and a ladder.'),
+  ('kominik', 'F', 'a carnival chimney sweep mask: a young man with a fair face smeared with streaks and smudges of black soot on his cheeks, nose and forehead (clearly soot on pale skin, the skin showing between the smudges), short fair hair, a tall black top hat, a black sweep\'s jacket, a ladder on his shoulder and a round chimney brush.'),
   ('turek', 'F', 'a carnival "Turk" mask with a big turban, a painted moustache and a wooden sabre.'),
   ('strakac', 'F', 'a carnival jester in a colourful patchwork costume with a tall pointed hat, cracking a whip.'),
   ('hospodska', 'P', 'the innkeeper, a plump woman with a tray of doughnuts and a big smile.'),
   ('babicka', 'P', 'an old grandmother leaning out of a window, laughing.'),
- ], copy={'povoleni': LISTINA, 'dopis_kovar': OBALKA, 'dopis_mlynar': OBALKA, 'dopis_pekar': OBALKA, 'dopis_ucitel': OBALKA}),
+ ], copy={'povoleni': LISTINA, 'dopis_kovar': OBALKA, 'dopis_mlynar': OBALKA, 'dopis_pekar': OBALKA, 'dopis_ucitel': OBALKA},
+ notes=['Kominík má světlou tvář umazanou od sazí, ne celou černou.']),
 
 O('pecnov', [
   ('pozadi', 'S', """Scene: Pecnov in February, a little snow, seen from slightly above like a stage set.

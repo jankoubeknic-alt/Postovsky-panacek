@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Drby 7+: šušká se všude. Bubliny jsou rozmístěné mimo medailony na malované scéně. -->
+  <style>
+    .b { animation: sept 2.2s ease-in-out infinite; }
+    .b2 { animation-delay: -.6s; } .b3 { animation-delay: -1.2s; } .b4 { animation-delay: -1.7s; }
+    @keyframes sept { 50% { opacity: .55; } }
+    @media (prefers-reduced-motion: reduce) { .b { animation: none; } }
+  </style>
+  <rect width="300" height="400" fill="#7B5BA6" opacity=".08"/>
+  <g font-family="Georgia, serif" font-style="italic" font-size="8" fill="#5B4A6E" text-anchor="middle">
+    <g class="b"><path d="M18 150H56a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H50v6l-6-6H18a6 6 0 0 1-6-6v-8a6 6 0 0 1 6-6z" fill="#FFFFFF" stroke="#5B4A6E" stroke-width="1"/><text x="37" y="163">to je skandál</text></g>
+    <g class="b b2"><path d="M116 210H158a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H128l-6 6v-6H116a6 6 0 0 1-6-6v-8a6 6 0 0 1 6-6z" fill="#FFFFFF" stroke="#5B4A6E" stroke-width="1"/><text x="137" y="223">čte cizí psaní</text></g>
+    <g class="b b3"><path d="M14 282H48a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H42v6l-6-6H14a6 6 0 0 1-6-6v-8a6 6 0 0 1 6-6z" fill="#FFFFFF" stroke="#5B4A6E" stroke-width="1"/><text x="31" y="295">a pošťák!</text></g>
+    <g class="b b4"><path d="M140 338H160a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H152l-6 6v-6H140a6 6 0 0 1-6-6v-8a6 6 0 0 1 6-6z" fill="#FFFFFF" stroke="#5B4A6E" stroke-width="1"/><text x="150" y="351">pst!</text></g>
+  </g>
+</svg>

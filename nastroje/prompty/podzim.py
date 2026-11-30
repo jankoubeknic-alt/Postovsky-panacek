@@ -180,14 +180,15 @@ Layout: across the top (about 25 %) an old town gate with a tower in the centre,
   ('babka', 'P', 'old Mrs Kmochová, a thin old woman in a thick shawl, shivering in a cold room.'),
   ('honzik', 'P', 'Honzík, a thin orphan boy with a patched cap, hungry eyes.'),
   ('anicka', 'P', 'Anička, a little orphan girl in a too-big coat, holding her brother\'s hand out of the picture.'),
-  ('hospodsky', 'P', 'the innkeeper, a man, with a jug of young St Martin\'s wine and a cheerful red nose.'),
+  ('hospodsky', 'P', 'the innkeeper, a tall lanky bald man with grey bushy sideburns and no moustache, a cheerful red nose, a long green innkeeper\'s apron over a striped waistcoat, holding a jug of young St Martin\'s wine.'),
   ('pekar', 'P', 'the village baker, a man, in a white cap holding a big round loaf.'),
   ('plast', 'V', 'a warm blue-grey postal greatcoat with brass buttons, folded.'),
   ('plast_a', 'V', 'one half of a blue-grey greatcoat with brass buttons, cut cleanly down the middle.'),
   ('pecen_a', 'V', 'half of a round loaf of bread, showing the soft inside.'),
   ('husa', 'V', 'a roast goose wrapped in white linen, golden and steaming.'),
  ], copy={'pecen': CHLEBA, 'dopis_hospodsky': OBALKA},
- mapa=[('plast_a.png', 'karta', 'plast_b', ''), ('pecen_a.png', 'karta', 'pecen_b', '')]),
+ mapa=[('plast_a.png', 'karta', 'plast_b', ''), ('pecen_a.png', 'karta', 'pecen_b', '')],
+ notes=['Hospodský je vysoký, hubený a plešatý, bez kníru, se zelenou zástěrou. Nesmí vypadat jako pekař.']),
 
 O('faust', [
   ('pozadi', 'S', """Scene: the Faust house in Prague shown in cross-section like a doll\'s house, four floors high, on a gloomy November day. Left of centre a ragged hole goes through all the ceilings from the roof to the cellar, with a rope and a basket hanging in it. On the right, the rooms and windows of the tenants on every floor.

@@ -10,9 +10,9 @@ Obec je na trase 2. VII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (7): `pozadi.png`, `ozvena.png`, `hromada.png`, `hromadka.png`, `hostinsky.png`, `deti.png`, `krmeni.png`
+Vygeneruj (8): `pozadi.png`, `ozvena.png`, `hromada.png`, `hromadka.png`, `hostinsky.png`, `deti.png`, `krmeni.png`, `pohled.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (5): `pohled.png`, `noviny.png`, `prani.png`, `slepice.png`, `vrbuv_dopis.png`
+Už jsou ve složce, zkopírované z jiných obcí (4): `noviny.png`, `prani.png`, `slepice.png`, `vrbuv_dopis.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -83,4 +83,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a small sack of chicken feed with grains spilling out.
+```
+
+### pohled.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a Canadian lake with dark pine forest and a bright red maple tree in autumn colours. No letters, no writing.
 ```

@@ -14,11 +14,11 @@ Obec je na trase 16. III. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `loutkar.png`, `hoblik.png`, `spalicek.png`, `kostelnik.png`, `hasic.png`, `pekar.png`, `babka.png`, `kvasek.png`, `budik.png`, `hadice.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už jsou ve složce, zkopírované z jiných obcí (2): `bryle.png`, `doporuceny.png`
+Už máš vygenerované (11): `pozadi.png`, `loutkar.png`, `hoblik.png`, `spalicek.png`, `kostelnik.png`, `hasic.png`, `pekar.png`, `babka.png`, `kvasek.png`, `budik.png`, `hadice.png`
 
-Doplní se kopií z jiných obcí, až tam budou hotové (1): `noty.png`
+Už jsou ve složce, zkopírované z jiných obcí (3): `bryle.png`, `doporuceny.png`, `noty.png`
 
 Prompty jsou jen pro obrázky ke generování.
 

@@ -8,9 +8,15 @@ Obec je na trase 11. XI. Postup je stejný jako u Lhotky a podrobně je popsaný
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- Hospodský je vysoký, hubený a plešatý, bez kníru, se zelenou zástěrou. Nesmí vypadat jako pekař.
+
 ## Soubory
 
-Vygeneruj (13): `pozadi.png`, `vojak.png`, `zebrak.png`, `farar.png`, `babka.png`, `honzik.png`, `anicka.png`, `hospodsky.png`, `pekar.png`, `plast.png`, `plast_a.png`, `pecen_a.png`, `husa.png`
+Vygeneruj (1): `hospodsky.png`
+
+Už máš vygenerované (12): `pozadi.png`, `vojak.png`, `zebrak.png`, `farar.png`, `babka.png`, `honzik.png`, `anicka.png`, `pekar.png`, `plast.png`, `plast_a.png`, `pecen_a.png`, `husa.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `pecen.png`, `dopis_hospodsky.png`
 
@@ -89,7 +95,7 @@ Character: Anička, a little orphan girl in a too-big coat, holding her brother'
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the innkeeper, a man, with a jug of young St Martin's wine and a cheerful red nose.
+Character: the innkeeper, a tall lanky bald man with grey bushy sideburns and no moustache, a cheerful red nose, a long green innkeeper's apron over a striped waistcoat, holding a jug of young St Martin's wine.
 ```
 
 ### pekar.png

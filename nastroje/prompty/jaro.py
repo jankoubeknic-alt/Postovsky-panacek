@@ -88,16 +88,18 @@ O('lharov', [
   ('pozadi', 'S', """Scene: Lhářov, the village of liars, on the first of April, seen from slightly above like a stage set.
 Layout: at about 28 % in the centre a municipal office with framed certificates on the wall; at about 37 % on the left a church; at about 37 % on the right an inn with a closed door; at about 55 % on the left a butcher\'s shop; at about 55 % on the right a school; at the bottom (about 75 %) an old woman\'s bench on the left and a gate with a dog kennel on the right. All signs and certificates are blank."""),
   ('starosta', 'P', 'the mayor with a sly grin, crossing his fingers behind his back, a top hat.'),
-  ('kostelnik', 'P', 'a bald sexton with an innocent look, holding a big key.'),
+  ('kostelnik', 'P', 'the sexton, a very thin, tall and bony bald old man, skinny as a beanpole, a long thin neck, hollow cheeks, very narrow bony shoulders, a loose black coat hanging on him, an innocent look, holding a big church key.'),
   ('hospoda', 'M', 'the wooden door of an inn with a blank sign hanging on it.'),
-  ('hostinska', 'P', 'the innkeeper, a woman with a finger on her lips, whispering a secret.'),
-  ('reznik', 'P', 'the very skinny butcher with a huge moustache and a cleaver.'),
+  ('hostinska', 'P', 'the innkeeper, a plump middle-aged woman with curly auburn hair and a frilly white cap, shouting at the top of her voice, mouth wide open, one hand cupped at her mouth, very loud.'),
+  ('reznik', 'P', 'the butcher, an enormously fat round man: a big round face with a double chin, round red cheeks, very wide round shoulders and a huge belly showing at the bottom edge, a huge moustache, a white butcher\'s cap, a striped shirt and a clean white apron, his trousers held up only by a piece of string instead of braces, a cleaver in his hand.'),
   ('ucitelka', 'P', 'the teacher, a young woman with a pointer and a mischievous smile.'),
   ('babka', 'P', 'an old woman on a bench, pretending not to care, a twinkle in her eye.'),
   ('pes', 'F', 'Hafík, a tiny fluffy dog barking very fiercely.'),
   ('pohar', 'V', 'a shiny silver trophy cup on a little wooden base, no engraving.'),
   ('cedule', 'V', 'a small tin sign on a string, completely blank.'),
- ], copy={'dopis_mlada': OBALKA, 'balik_hubeny': BALIK, 'pohled_ticha': POHLED_SVET, 'dopis_lhar': LISTINA}),
+  ('pohled_ticha', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of the Eiffel Tower in Paris above the river Seine. No letters, no writing.'),
+ ], copy={'dopis_mlada': OBALKA, 'balik_hubeny': BALIK, 'dopis_lhar': LISTINA},
+ notes=['V Lhářově všichni lžou, ale vzhled mluví pravdu. Řezník je tlustý, kostelník hubený jako tyčka a hostinská křičí. Obrázky musí ukazovat pravdu, ne to, co postavy tvrdí.']),
 
 O('pomlazkov', [
   ('pozadi', 'S', """Scene: Pomlázkov at Easter, a spring village with blossoming trees and green grass, seen from slightly above like a stage set.
@@ -117,7 +119,8 @@ Layout: at about 27 % on the left a church; at about 27 % in the centre a willow
   ('vajicka', 'V', 'a small basket of white eggs.'),
   ('kraslice_mokre', 'V', 'brown dyed eggs drying on a cloth, still shiny wet.'),
   ('kraslice', 'V', 'brown Easter eggs with scratched white patterns in a little nest.'),
- ], copy={'pohled_rim': POHLED_SVET, 'dopis_hospodyne': OBALKA}),
+  ('pohled_rim', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of Rome with the great dome of St Peter\'s Basilica under a blue sky. No letters, no writing.'),
+ ], copy={'dopis_hospodyne': OBALKA}),
 
 O('brodek', [
   ('pozadi', 'S', """Scene: Brodek on a rainy April day, the river Lučina is rising, seen from slightly above like a stage set.

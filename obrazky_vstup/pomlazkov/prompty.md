@@ -10,9 +10,9 @@ Obec je na trase 2. IV. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (16): `pozadi.png`, `kostelnik.png`, `vrba.png`, `deda.png`, `kluci.png`, `spani.png`, `devcata.png`, `hospodyne.png`, `babicka.png`, `rehtacka.png`, `prouti.png`, `pomlazka.png`, `slupky.png`, `vajicka.png`, `kraslice_mokre.png`, `kraslice.png`
+Vygeneruj (17): `pozadi.png`, `kostelnik.png`, `vrba.png`, `deda.png`, `kluci.png`, `spani.png`, `devcata.png`, `hospodyne.png`, `babicka.png`, `rehtacka.png`, `prouti.png`, `pomlazka.png`, `slupky.png`, `vajicka.png`, `kraslice_mokre.png`, `kraslice.png`, `pohled_rim.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (2): `pohled_rim.png`, `dopis_hospodyne.png`
+Už jsou ve složce, zkopírované z jiných obcí (1): `dopis_hospodyne.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -164,4 +164,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: brown Easter eggs with scratched white patterns in a little nest.
+```
+
+### pohled_rim.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of Rome with the great dome of St Peter's Basilica under a blue sky. No letters, no writing.
 ```

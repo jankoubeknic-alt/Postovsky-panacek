@@ -10,7 +10,9 @@ Obec je na trase 10. I. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (19): `pozadi.png`, `leden.png`, `brezen.png`, `cerven.png`, `zari.png`, `holena.png`, `maruska.png`, `louka.png`, `les.png`, `rybnik.png`, `sad.png`, `ledarna.png`, `hostinsky.png`, `satek.png`, `hul.png`, `fialky.png`, `jahody.png`, `led.png`, `jablka.png`
+Vygeneruj (7): `hostinsky.png`, `satek.png`, `hul.png`, `fialky.png`, `jahody.png`, `led.png`, `jablka.png`
+
+Už máš vygenerované (12): `pozadi.png`, `leden.png`, `brezen.png`, `cerven.png`, `zari.png`, `holena.png`, `maruska.png`, `louka.png`, `les.png`, `rybnik.png`, `sad.png`, `ledarna.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (1): `dopis_mesickum.png`
 

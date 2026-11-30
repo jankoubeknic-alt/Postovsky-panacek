@@ -35,8 +35,8 @@ svazek_mlynar;truhlar;;🪚;„Nejdřív mi dej zakázku. Pro koho to dělám?�
 ?;hajny;;🙂;Hajný už ti svazek dal.;
 ?;sadar;!@svazek_sadar !s_dal;🪵;Sadař ti dá svazek. „Třešeň, švestka, hruška a jabloň. Ze sadu.“;+svazek_sadar
 ?;sadar;;🙂;Sadař už ti svazek dal.;
-?;kosikar;!@svazek_kosikar !ko_dal;🪵;Košíkář ti dá svazek. „Vrba a líska. Z toho pletu.“;+svazek_kosikar
-?;kosikar;;🙂;Košíkář už ti svazek dal.;
+?;kosikar;!@svazek_kosikar !ko_dal;🪵;Košíkářka ti dá svazek. „Vrba a líska. Z toho pletu.“;+svazek_kosikar
+?;kosikar;;🙂;Košíkářka už ti svazek dala.;
 dopis_kolar;kolar;;✉️;Kolář čte objednávku. „Čtyři kola! Tak to je práce do Vánoc.“;-dopis_kolar kolar_doruceno razitko
 ?;kolar;kolar_doruceno !@svazek_kolar !kl_dal;🪵;Kolář ti dá svazek odřezků. „Jasan, dub a javor. Z toho dělám kola.“;+svazek_kolar
 ?;kolar;kolar_doruceno;🙂;Kolář pracuje.;

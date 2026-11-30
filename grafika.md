@@ -54,13 +54,13 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Výlovice | Podzim | 13 | prompty připravené |
 | Hrad Strachov | Podzim | 10 | prompty připravené |
 | Bludičkov | Podzim | 10 | hotovo |
-| Martinov | Podzim | 13 | prompty připravené |
+| Martinov | Podzim | 13 | hotovo, hospodský se přegeneruje (byl stejný jako pekař) |
 | Faustův dům | Podzim | 10 | hotovo |
 | Hodinov | Podzim | 10 | hotovo |
 | Sněžná | Podzim | 14 | prompty připravené |
 | Barborov | Zima | 11 | hotovo |
 | Mikulášov | Zima | 12 | prompty připravené |
-| Lucín | Zima | 10 | prompty připravené |
+| Lucín | Zima | 10 | hotovo |
 | Ježíškova Lhota | Zima | 16 | hotovo |
 | Václavice | Zima | 9 | prompty připravené |
 | Pozpátkov | Zima | 11 | prompty připravené |
@@ -71,16 +71,16 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Čertovina pod Kotlem | Zima | 11 | hotovo |
 | Kašovice | Zima | 14 | hotovo |
 | Hlínov | Zima | 12 | hotovo |
-| Maškarovice | Zima | 8 | prompty připravené |
+| Maškarovice | Zima | 8 | hotovo, kominík se přegeneruje (tvář jen umazaná od sazí, ne celá černá) |
 | Pecnov | Zima | 12 | prompty připravené |
 | Pošta o půlnoci | Zima | 12 | prompty připravené |
 | Razítkov | Jaro | 11 | prompty připravené |
 | Holubník | Jaro | 16 | hotovo |
 | Štolov | Jaro | 13 | prompty připravené |
-| Loutkov nad Nití | Jaro | 11 | prompty připravené |
+| Loutkov nad Nití | Jaro | 11 | hotovo |
 | Straky nad Blýskavou | Jaro | 8 | prompty připravené |
-| Lhářov | Jaro | 11 | prompty připravené |
-| Pomlázkov | Jaro | 16 | prompty připravené |
+| Lhářov | Jaro | 12 | hotovo |
+| Pomlázkov | Jaro | 17 | prompty připravené |
 | Brodek | Jaro | 10 | hotovo |
 | Štírovice | Jaro | 12 | prompty připravené |
 | Hejrupov | Jaro | 11 | hotovo |
@@ -91,10 +91,10 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Jánský Brod | Jaro | 11 | hotovo |
 | Ťukov | Zase léto | 7 | prompty připravené |
 | Kočičí Lhota | Zase léto | 15 | hotovo |
-| Lázně Bílá | Zase léto | 10 | prompty připravené |
+| Lázně Bílá | Zase léto | 11 | hotovo |
 | Nová Ves u Staré Vsi | Zase léto | 9 | prompty připravené |
 | Koníkov | Zase léto | 10 | hotovo |
-| Ozvěnov | Zase léto | 7 | prompty připravené |
+| Ozvěnov | Zase léto | 8 | prompty připravené |
 | Prokopov | Zase léto | 8 | prompty připravené |
 | Neumětely | Zase léto | 15 | prompty připravené |
 | Dlouhá Široká | Zase léto | 16 | hotovo |

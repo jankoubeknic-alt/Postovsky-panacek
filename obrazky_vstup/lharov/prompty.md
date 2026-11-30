@@ -8,11 +8,17 @@ Obec je na trase 1. IV. Postup je stejný jako u Lhotky a podrobně je popsaný 
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- V Lhářově všichni lžou, ale vzhled mluví pravdu. Řezník je tlustý, kostelník hubený jako tyčka a hostinská křičí. Obrázky musí ukazovat pravdu, ne to, co postavy tvrdí.
+
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `starosta.png`, `kostelnik.png`, `hospoda.png`, `hostinska.png`, `reznik.png`, `ucitelka.png`, `babka.png`, `pes.png`, `pohar.png`, `cedule.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_mlada.png`, `balik_hubeny.png`, `pohled_ticha.png`, `dopis_lhar.png`
+Už máš vygenerované (12): `pozadi.png`, `starosta.png`, `kostelnik.png`, `hospoda.png`, `hostinska.png`, `reznik.png`, `ucitelka.png`, `babka.png`, `pes.png`, `pohar.png`, `cedule.png`, `pohled_ticha.png`
+
+Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_mlada.png`, `balik_hubeny.png`, `dopis_lhar.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -44,7 +50,7 @@ Character: the mayor with a sly grin, crossing his fingers behind his back, a to
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: a bald sexton with an innocent look, holding a big key.
+Character: the sexton, a very thin, tall and bony bald old man, skinny as a beanpole, a long thin neck, hollow cheeks, very narrow bony shoulders, a loose black coat hanging on him, an innocent look, holding a big church key.
 ```
 
 ### hospoda.png
@@ -62,7 +68,7 @@ Object: the wooden door of an inn with a blank sign hanging on it.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the innkeeper, a woman with a finger on her lips, whispering a secret.
+Character: the innkeeper, a plump middle-aged woman with curly auburn hair and a frilly white cap, shouting at the top of her voice, mouth wide open, one hand cupped at her mouth, very loud.
 ```
 
 ### reznik.png
@@ -71,7 +77,7 @@ Character: the innkeeper, a woman with a finger on her lips, whispering a secret
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the very skinny butcher with a huge moustache and a cleaver.
+Character: the butcher, an enormously fat round man: a big round face with a double chin, round red cheeks, very wide round shoulders and a huge belly showing at the bottom edge, a huge moustache, a white butcher's cap, a striped shirt and a clean white apron, his trousers held up only by a piece of string instead of braces, a cleaver in his hand.
 ```
 
 ### ucitelka.png
@@ -119,4 +125,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a small tin sign on a string, completely blank.
+```
+
+### pohled_ticha.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of the Eiffel Tower in Paris above the river Seine. No letters, no writing.
 ```
