@@ -21,15 +21,15 @@ karta;cil;podminka;vyraz;text;efekt
 ?;zari;obdobi=4 hul_dana !@hul;🍂;Září je vousáč v kabátě barvy listí. Teď vládne on. „Chceš hůl? Na, ať ji dáš, komu je třeba,“ řekne a podá ti ji.;+hul
 ?;zari;obdobi=4;🍂;Září je vousáč v kabátě barvy listí. Teď vládne on, i když hůl držíš ty.;
 ?;zari;;🍂;Září je vousáč v kabátě barvy listí. Sedí u ohně a čeká, až na něj přijde řada.;
-hul;leden;satek_doruceno fialky_doruceno jahody_doruceno jablka_doruceno led_doruceno;❄️;Podáš hůl Lednu. Stařec se usměje do vousů. „Pořádek musí být. Každý v pravý čas.“ Zafouká a ves zapadá sněhem. Rybník zamrzne. Bratři si u ohně přisednou a zahřejí se.;-hul obdobi=1 poradek razitko
+hul;leden;satek_doruceno fialky_doruceno jahody_doruceno jablka_doruceno led_doruceno;❄️;Podáš hůl Lednu. Stařec se usměje do vousů. „Pořádek musí být. Každý v pravý čas.“ Zafouká a ves zapadá sněhem. Rybník zamrzne. Bratři si u ohně přisednou a zahřejí se.;-hul obdobi=1 poradek razitko ikona:louka: ikona:les: ikona:sad: ikona:rybnik:
 hul;leden;obdobi=1;❄️;„Vždyť vládnu,“ diví se Leden. „Komu jinému ji dáš?“;
-hul;leden;;❄️;Podáš hůl. Leden se zvedne, mávne holí a celá ves se promění. Zafouká a ves zapadá sněhem. Rybník zamrzne.;-hul obdobi=1
+hul;leden;;❄️;Podáš hůl. Leden se zvedne, mávne holí a celá ves se promění. Zafouká a ves zapadá sněhem. Rybník zamrzne.;-hul obdobi=1 ikona:louka: ikona:les: ikona:sad: ikona:rybnik:
 hul;brezen;obdobi=2;🌱;„Vždyť vládnu,“ diví se Březen. „Komu jinému ji dáš?“;
-hul;brezen;;🌱;Podáš hůl. Březen se zvedne, mávne holí a celá ves se promění. Sníh roztaje a na louce vykvetou fialky.;-hul obdobi=2
+hul;brezen;;🌱;Podáš hůl. Březen se zvedne, mávne holí a celá ves se promění. Sníh roztaje a na louce vykvetou fialky.;-hul obdobi=2 ikona:louka:🌸 ikona:les:🌿 ikona:sad:🌸 ikona:rybnik:🐟
 hul;cerven;obdobi=3;☀️;„Vždyť vládnu,“ diví se Červen. „Komu jinému ji dáš?“;
-hul;cerven;;☀️;Podáš hůl. Červen se zvedne, mávne holí a celá ves se promění. Slunce pálí, obilí zraje a v lese se červenají jahody.;-hul obdobi=3
+hul;cerven;;☀️;Podáš hůl. Červen se zvedne, mávne holí a celá ves se promění. Slunce pálí, obilí zraje a v lese se červenají jahody.;-hul obdobi=3 ikona:louka:🌿 ikona:les:🍓 ikona:sad:🌿 ikona:rybnik:🐟
 hul;zari;obdobi=4;🍂;„Vždyť vládnu,“ diví se Září. „Komu jinému ji dáš?“;
-hul;zari;;🍂;Podáš hůl. Září se zvedne, mávne holí a celá ves se promění. Listí zrzaví a v sadu dozrávají jablka.;-hul obdobi=4
+hul;zari;;🍂;Podáš hůl. Září se zvedne, mávne holí a celá ves se promění. Listí zrzaví a v sadu dozrávají jablka.;-hul obdobi=4 ikona:louka:🌿 ikona:les:🌿 ikona:sad:🍎 ikona:rybnik:🐟
 dopis_mesickum;leden;;😠;Leden si dopis přečte a vousy se mu naježí. „Fialky v lednu? Jahody? Jablka? Ta holka neví, co je pořádek.“ Pak se zasměje. „Ale ty za to nemůžeš, {osloveni}. Tumáš hůl. Komu ji dáš, ten bude vládnout. Jen ji pak vrať.“;-dopis_mesickum +hul hul_dana razitko
 dopis_mesickum;holena;;👸;„Můj dopis? Ten patří na horu bratřím. Co tu s ním děláš?“;
 dopis_mesickum;maruska;;👧;„Holena psala bratřím? Ach jo. Dones jim ho, ale mluv s nimi zdvořile. Leden je přísný.“;

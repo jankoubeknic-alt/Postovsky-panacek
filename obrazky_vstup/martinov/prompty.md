@@ -14,9 +14,9 @@ Obec je na trase 11. XI. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (1): `hospodsky.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (12): `pozadi.png`, `vojak.png`, `zebrak.png`, `farar.png`, `babka.png`, `honzik.png`, `anicka.png`, `pekar.png`, `plast.png`, `plast_a.png`, `pecen_a.png`, `husa.png`
+Už máš vygenerované (13): `pozadi.png`, `vojak.png`, `zebrak.png`, `farar.png`, `babka.png`, `honzik.png`, `anicka.png`, `hospodsky.png`, `pekar.png`, `plast.png`, `plast_a.png`, `pecen_a.png`, `husa.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `pecen.png`, `dopis_hospodsky.png`
 

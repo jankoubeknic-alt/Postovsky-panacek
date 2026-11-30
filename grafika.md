@@ -54,7 +54,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Výlovice | Podzim | 13 | prompty připravené |
 | Hrad Strachov | Podzim | 10 | prompty připravené |
 | Bludičkov | Podzim | 10 | hotovo |
-| Martinov | Podzim | 13 | hotovo, hospodský se přegeneruje (byl stejný jako pekař) |
+| Martinov | Podzim | 13 | hotovo |
 | Faustův dům | Podzim | 10 | hotovo |
 | Hodinov | Podzim | 10 | hotovo |
 | Sněžná | Podzim | 14 | prompty připravené |
@@ -64,14 +64,14 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Ježíškova Lhota | Zima | 16 | hotovo |
 | Václavice | Zima | 9 | prompty připravené |
 | Pozpátkov | Zima | 11 | prompty připravené |
-| Měsíčkov | Zima | 19 | prompty připravené |
+| Měsíčkov | Zima | 31 | rozpracováno, chybí oprava scény (jablka v zimě), jaro, léto a podzim jako celé scény, louka, les, sad a rybník pro každé období, nový zimní sad a Maruška v šátku |
 | Kozí Hřbítek | Zima | 11 | hotovo |
 | Trubkovice | Zima | 10 | prompty připravené |
 | Kamenice | Zima | 14 | hotovo |
 | Čertovina pod Kotlem | Zima | 11 | hotovo |
 | Kašovice | Zima | 14 | hotovo |
 | Hlínov | Zima | 12 | hotovo |
-| Maškarovice | Zima | 8 | hotovo, kominík se přegeneruje (tvář jen umazaná od sazí, ne celá černá) |
+| Maškarovice | Zima | 8 | hotovo |
 | Pecnov | Zima | 12 | prompty připravené |
 | Pošta o půlnoci | Zima | 12 | prompty připravené |
 | Razítkov | Jaro | 11 | prompty připravené |
