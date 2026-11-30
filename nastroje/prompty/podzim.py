@@ -64,7 +64,7 @@ O('spacov', [
   ('hostinsky', 'P', 'the innkeeper, a broad man with a big moustache and a green apron, a beer mug in hand.'),
   ('vymer', 'V', 'an official document on thick paper, folded once, neat rows of tiny grey scribbles (no readable text), a round red wax seal at the bottom.'),
   ('prosba', 'V', 'a sheet of paper covered with colourful crayon drawings of knights on horses and a mountain, no letters.'),
- ], copy={'kroupy': OBALKA, 'zruseni': RUZOVA, 'pohled': POHLED_DOMA},
+ ], copy={'kroupy': OBALKA, 'zruseni': RUZOVA, 'pohled': 'hlinov/pohled_lazebnik.png'},
  mapa=[('vymer.png', 'karta', 'listina_dan', ''), ('vymer.png', 'karta', 'listina_uroda', ''), ('vymer.png', 'karta', 'listina_svatba', '')],
  vyrez=[('otevreno.png', '20', '0', '82', '36')]),
 
@@ -209,7 +209,8 @@ Layout: the attic at about 20 %, the first floor at about 38 %, the second floor
   ('dopis_vdova', 'V', 'a very fat envelope stuffed with many pages, tied with string.'),
   ('stetky', 'V', 'chimney sweep brushes and an iron ball on a rope.'),
   ('ucebnice', 'V', 'a thick dusty red clothbound book with a ribbon bookmark, no title.'),
- ], copy={'dopis_domovnice': OBALKA, 'tolar': KREJCAR},
+  ('tolar', 'V', 'one big old silver thaler coin with an embossed lion, shiny, no letters or numbers.'),
+ ], copy={'dopis_domovnice': OBALKA},
  mapa=[('student_vzhuru.png', 'cil', 'student', '🧑‍🎓')]),
 
 O('hodinov', [

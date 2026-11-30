@@ -10,11 +10,11 @@ Obec je na trase 30. IV. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (0): nic, všechno je hotové
+Vygeneruj (1): `dopis_kluci.png`
 
 Už máš vygenerované (15): `pozadi.png`, `maj_stoji.png`, `hori.png`, `dedove.png`, `hasici.png`, `kovar.png`, `kluci.png`, `maj.png`, `hranice.png`, `maj_vztycen.png`, `hranice_hori.png`, `sedlak.png`, `hospodska.png`, `slama.png`, `carodejnice.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_dedove.png`, `dopis_hasici.png`, `dopis_kovar.png`, `dopis_kluci.png`
+Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_dedove.png`, `dopis_hasici.png`, `dopis_kovar.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -159,4 +159,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a straw witch doll with a headscarf and a little broom.
+```
+
+### dopis_kluci.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a Prague street around 1930 with a red and cream tram, old houses and the Prague Castle in the distance. No letters, no writing.
 ```

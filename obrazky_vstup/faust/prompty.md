@@ -10,11 +10,11 @@ Obec je na trase 13. XI. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (0): nic, všechno je hotové
+Vygeneruj (1): `tolar.png`
 
 Už máš vygenerované (11): `pozadi.png`, `kominik.png`, `vdova.png`, `student.png`, `student_vzhuru.png`, `kos.png`, `domovnice.png`, `zednik.png`, `dopis_vdova.png`, `stetky.png`, `ucebnice.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (2): `dopis_domovnice.png`, `tolar.png`
+Už jsou ve složce, zkopírované z jiných obcí (1): `dopis_domovnice.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -121,4 +121,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a thick dusty red clothbound book with a ribbon bookmark, no title.
+```
+
+### tolar.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: one big old silver thaler coin with an embossed lion, shiny, no letters or numbers.
 ```

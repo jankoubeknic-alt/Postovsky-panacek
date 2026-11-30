@@ -14,11 +14,11 @@ Obec je na trase 1. IV. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (0): nic, všechno je hotové
+Vygeneruj (1): `dopis_mlada.png`
 
 Už máš vygenerované (12): `pozadi.png`, `starosta.png`, `kostelnik.png`, `hospoda.png`, `hostinska.png`, `reznik.png`, `ucitelka.png`, `babka.png`, `pes.png`, `pohar.png`, `cedule.png`, `pohled_ticha.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_mlada.png`, `balik_hubeny.png`, `dopis_lhar.png`
+Už jsou ve složce, zkopírované z jiných obcí (2): `balik_hubeny.png`, `dopis_lhar.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -134,4 +134,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of the Eiffel Tower in Paris above the river Seine. No letters, no writing.
+```
+
+### dopis_mlada.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a small envelope with a child's crayon drawing of a little flower on it and wobbly child's scribbles, no readable letters.
 ```

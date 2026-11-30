@@ -14,7 +14,9 @@ Vygeneruj (0): nic, všechno je hotové
 
 Už máš vygenerované (11): `pozadi.png`, `otevreno.png`, `strazce.png`, `rytiri.png`, `deti.png`, `starosta.png`, `sedlak.png`, `nevesta.png`, `hostinsky.png`, `vymer.png`, `prosba.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (3): `kroupy.png`, `zruseni.png`, `pohled.png`
+Už jsou ve složce, zkopírované z jiných obcí (2): `kroupy.png`, `zruseni.png`
+
+Doplní se kopií z jiných obcí, až tam budou hotové (1): `pohled.png`
 
 Prompty jsou jen pro obrázky ke generování.
 

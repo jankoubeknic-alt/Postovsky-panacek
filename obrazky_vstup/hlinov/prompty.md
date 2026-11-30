@@ -10,11 +10,11 @@ Obec je na trase 9. II. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (0): nic, všechno je hotové
+Vygeneruj (1): `pohled_lazebnik.png`
 
 Už máš vygenerované (12): `pozadi.png`, `ohen.png`, `rabi.png`, `golem.png`, `lazebnik.png`, `pekar.png`, `studna.png`, `drevnik.png`, `sem.png`, `nos_vodu.png`, `nos_drevo.png`, `dost.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_rabi.png`, `pohled_lazebnik.png`, `noviny_pekar.png`
+Už jsou ve složce, zkopírované z jiných obcí (2): `dopis_rabi.png`, `noviny_pekar.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -132,4 +132,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a small slip of old paper with one short line of black ink handwriting (illegible scribbles, no readable letters) and under it a tiny black ink sketch of a raised open hand meaning stop.
+```
+
+### pohled_lazebnik.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of the spa town of Karlovy Vary with a hot spring shooting a tall fountain of water up as high as the roof of a white colonnade. No letters, no writing.
 ```

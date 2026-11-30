@@ -14,11 +14,11 @@ Obec je na trase 16. III. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (0): nic, všechno je hotové
+Vygeneruj (1): `doporuceny.png`
 
 Už máš vygenerované (11): `pozadi.png`, `loutkar.png`, `hoblik.png`, `spalicek.png`, `kostelnik.png`, `hasic.png`, `pekar.png`, `babka.png`, `kvasek.png`, `budik.png`, `hadice.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (3): `bryle.png`, `doporuceny.png`, `noty.png`
+Už jsou ve složce, zkopírované z jiných obcí (2): `bryle.png`, `noty.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -125,4 +125,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a rolled canvas fire hose with a brass nozzle.
+```
+
+### doporuceny.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a registered letter: a cream envelope with a small red-bordered registered-mail label, a red wax seal and a string tied around it, no readable letters.
 ```

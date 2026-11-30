@@ -72,7 +72,8 @@ Layout: at about 37 % on the left a carpenter\'s house; at about 37 % on the rig
   ('kvasek', 'V', 'a glass jar of bubbling sourdough starter with a cloth over the top.'),
   ('budik', 'V', 'a big tin alarm clock with two bells.'),
   ('hadice', 'V', 'a rolled canvas fire hose with a brass nozzle.'),
- ], copy={'bryle': BRILE, 'doporuceny': TELEGRAM, 'noty': NOTY},
+  ('doporuceny', 'V', 'a registered letter: a cream envelope with a small red-bordered registered-mail label, a red wax seal and a string tied around it, no readable letters.'),
+ ], copy={'bryle': BRILE, 'noty': NOTY},
  notes=['Marionety jsou vlastní postavičky. Nesmí připomínat žádné známé divadelní loutky (žádné velké uši ani frak).']),
 
 O('straky', [
@@ -101,7 +102,8 @@ Layout: at about 28 % in the centre a municipal office with framed certificates 
   ('pohar', 'V', 'a shiny silver trophy cup on a little wooden base, no engraving.'),
   ('cedule', 'V', 'a small tin sign on a string, completely blank.'),
   ('pohled_ticha', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of the Eiffel Tower in Paris above the river Seine. No letters, no writing.'),
- ], copy={'dopis_mlada': OBALKA, 'balik_hubeny': BALIK, 'dopis_lhar': LISTINA},
+  ('dopis_mlada', 'V', 'a small envelope with a child\'s crayon drawing of a little flower on it and wobbly child\'s scribbles, no readable letters.'),
+ ], copy={'balik_hubeny': BALIK, 'dopis_lhar': LISTINA},
  notes=['V Lhářově všichni lžou, ale vzhled mluví pravdu. Řezník je tlustý, kostelník hubený jako tyčka a hostinská křičí. Obrázky musí ukazovat pravdu, ne to, co postavy tvrdí.']),
 
 O('pomlazkov', [
@@ -185,7 +187,8 @@ Layout: an open village green fills the picture. At about 27 %: an old men\'s be
   ('hospodska', 'P', 'the innkeeper, a sturdy woman, with a tray of beer mugs, impatient.'),
   ('slama', 'V', 'a bundle of golden straw tied with twine.'),
   ('carodejnice', 'V', 'a straw witch doll with a headscarf and a little broom.'),
- ], copy={'dopis_dedove': OBALKA, 'dopis_hasici': OBALKA, 'dopis_kovar': OBALKA, 'dopis_kluci': POHLED_DOMA},
+  ('dopis_kluci', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a Prague street around 1930 with a red and cream tram, old houses and the Prague Castle in the distance. No letters, no writing.'),
+ ], copy={'dopis_dedove': OBALKA, 'dopis_hasici': OBALKA, 'dopis_kovar': OBALKA},
  vyrez=[('maj_stoji.png', '0', '0', '100', '42'), ('hori.png', '22', '18', '78', '64')],
  mapa=[('maj_vztycen.png', 'cil', 'maj', '🎄'), ('hranice_hori.png', 'cil', 'hranice', '🔥')]),
 

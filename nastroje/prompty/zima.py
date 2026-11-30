@@ -256,7 +256,8 @@ Layout: at about 25 % on the left an old house with a round window and a door wi
   ('nos_vodu', 'V', 'a small slip of old paper with two short lines of black ink handwriting (illegible scribbles, no readable letters) and under them a tiny black ink sketch of a water bucket.'),
   ('nos_drevo', 'V', 'a small slip of old paper with two short lines of black ink handwriting (illegible scribbles, no readable letters) and under them a tiny black ink sketch of a bundle of firewood.'),
   ('dost', 'V', 'a small slip of old paper with one short line of black ink handwriting (illegible scribbles, no readable letters) and under it a tiny black ink sketch of a raised open hand meaning stop.'),
- ], copy={'dopis_rabi': LISTINA, 'pohled_lazebnik': POHLED_DOMA, 'noviny_pekar': NOVINY},
+  ('pohled_lazebnik', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of the spa town of Karlovy Vary with a hot spring shooting a tall fountain of water up as high as the roof of a white colonnade. No letters, no writing.'),
+ ], copy={'dopis_rabi': LISTINA, 'noviny_pekar': NOVINY},
  vyrez=[('ohen.png', '72', '44', '100', '70')]),
 
 O('masopust', [
