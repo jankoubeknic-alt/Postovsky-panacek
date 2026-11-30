@@ -10,7 +10,7 @@ Obec je na trase 3. III. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `okenko1.png`, `okenko2.png`, `maminka.png`, `starosta.png`, `lavicka.png`, `babka.png`, `pes.png`, `znamka.png`, `rizky.png`, `povoleni.png`
+Vygeneruj (12): `pozadi.png`, `okenko1.png`, `okenko2.png`, `maminka.png`, `starosta.png`, `lavicka.png`, `babka.png`, `pes.png`, `znamka.png`, `rizky.png`, `povoleni.png`, `okenko_prazdne.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (4): `duchod.png`, `ministerstvo.png`, `zadost.png`, `potvrzeni.png`
 
@@ -90,6 +90,15 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Centred composition, the whole figure or group inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
 Character: Azor, a big fluffy friendly dog with a confused expression, sitting by a kennel.
+```
+
+### okenko_prazdne.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Object: an empty office service window with a little closed curtain and a small bell on the counter, nobody behind it.
 ```
 
 ## Zásilky a věci

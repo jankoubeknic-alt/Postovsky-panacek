@@ -76,7 +76,7 @@ Layout: at about 33 % on the left Pepík\'s house with a big window; at about 33
 O('vaclavice', [
   ('pozadi', 'S', """Scene: Václavice on a frosty night after Christmas, deep snow, stars, seen from slightly above like a stage set.
 Layout: at the top left a castle gate with a torch; from there a snowy path winds down the picture; along the left edge, one below another, a smithy with a glowing forge (about 34 %), a widow\'s little cottage (about 50 %), a charcoal burner\'s hut at the edge of a forest (about 66 %) and a small chapel at the bottom (about 82 %). The right side is open snowy land where the path continues."""),
-  ('strazny', 'P', 'a castle guard in a long winter cloak and a helmet with a halberd, frost in his moustache.'),
+  ('strazny', 'P', 'a castle guard of early medieval Bohemia in a long winter cloak, a round iron helmet and a spear, frost in his moustache.'),
   ('slepeje1', 'M', 'deep footprints in fresh snow, glowing softly warm and golden.'),
   ('vaclav1', 'F', 'Duke Wenceslas walking through deep snow, a simple crown and a red cloak, carrying a bundle of firewood on his back.'),
   ('postak1', 'M', 'a leather postal bag lying in the snow next to a small lantern.'),
@@ -94,17 +94,20 @@ O('pozpatkov', [
   ('pozadi', 'S', """Scene: Pozpátkov on New Year\'s Eve, a little snow, seen from slightly above like a stage set.
 Layout: at about 30 % in the centre a town hall with a big clock; at about 26 % on the left a chimney sweep\'s tall narrow house; at about 46 % slightly left of centre an open spot on the square; at about 38 % on the right a house with a big ground-floor window; at about 50 % right of centre a little garden by the school; at about 56 % on the left a smithy; at about 74 % on the left a farmyard with a fence; at about 72 % on the right a parish garden with rows of carrots behind a low fence."""),
   ('starosta', 'P', 'the mayor, a cheerful man in a top hat and a fur collar, already shaking hands to say thank you.'),
-  ('kominik', 'P', 'Saze the chimney sweep stuck up on a roof, clinging to the chimney, a black top hat.'),
+  ('kominik', 'P', 'Saze the chimney sweep, a thin young man with soot smudges on his pale face, a black top hat and a black jacket, a coil of rope on his shoulder, cheerful.'),
+  ('kominik_strecha', 'P', 'Saze the same thin young chimney sweep with soot smudges on his pale face and a black top hat, stuck up on a roof, clinging to the chimney, scared.'),
   ('schranka', 'M', 'an old iron post box on a wooden post, painted yellow.'),
   ('marie', 'P', 'Marie, a pretty young woman leaning out of a ground-floor window with flower pots, covering her ears.'),
   ('ucitel', 'P', 'Troubil the teacher, a thin man with round glasses playing a trumpet badly, cheeks puffed.'),
   ('kovar', 'P', 'Buchal the blacksmith, a huge man with a hammer and a soot-streaked face.'),
-  ('vrana', 'P', 'Vrána the farmer, a lanky man in a straw hat holding a rope with no goat on it.'),
-  ('farar', 'P', 'Pšenička the priest, an old man in a black cassock holding a gnawed carrot top.'),
+  ('vrana', 'P', 'Vrána the farmer, a lanky man in a straw hat with a pitchfork, a sheepish grin.'),
+  ('farar', 'P', 'Pšenička the priest, a kind old man in a black cassock with a watering can, proud of his vegetable garden.'),
+  ('farar_mrkev', 'P', 'Pšenička the same kind old priest in a black cassock, holding a gnawed carrot top, angry.'),
   ('zadost', 'V', 'an envelope with a little trumpet and a heart drawn on it, no writing.'),
   ('zebrik', 'V', 'a new wooden ladder.'),
  ], copy={'odpoved_marie': RUZOVA, 'odpoved_vrana': OBALKA, 'podekovani': POHLED_DOMA, 'stiznost': 'krakonosov/stiznost.png', 'odpoved_zelezarstvi': 'holubnik/dopis_baca.png'},
- mapa=[('odpoved_zelezarstvi.png', 'karta', 'objednavka', '')]),
+ mapa=[('odpoved_zelezarstvi.png', 'karta', 'objednavka', ''), ('kominik_strecha.png', 'cil', 'kominik', '😰'), ('farar_mrkev.png', 'cil', 'farar', '😠')],
+ notes=['Kominík je na začátku dole. Na střeše uvízne až během hry, proto má dva obrázky. Stejně tak farář drží okousanou mrkev, až když mu ji koza sní.']),
 
 O('mesickov', [
   ('pozadi', 'S', """Scene: Měsíčkov in deep January, seen from slightly above like a stage set.
@@ -167,7 +170,7 @@ Layout: at about 25 % in the centre a village school with a flag; at about 42 % 
 
 O('trubkovice', [
   ('pozadi', 'S', """Scene: Trubkovice in January, a village with a modern pneumatic tube post, shown half above ground and half in cross-section underground, seen from the front like a stage set.
-Layout: at the top a small post office with a brass mail chute on the right of the door and a machine room with gauges on the left; the whole middle of the picture is a plain cross-section of brown earth and stones with nothing in it (the game draws the tubes there); at the bottom, above ground again, four buildings in a row: a town hall, a school, an inn and a parish house."""),
+Layout: at the top (about 10 %) a small post office with a shiny brass mail chute exactly in the middle of the picture, and on the left (about 15 %) a little machine room with gauges; below them a strip of snowy ground at about 24 %; then the whole middle of the picture, from about 27 % to 76 % of the height, is a plain cross-section of brown earth and a few stones with nothing in it (the game draws the tubes there); at the bottom (about 84 %), above ground again, four small buildings side by side, evenly spaced, their centres at about 14 %, 38 %, 62 % and 86 % of the width: a town hall, a school, an inn and a parish house."""),
   ('strojnik', 'P', 'the machinist in blue overalls with an oil can and a pressure gauge, proud of his machine.'),
   ('vhoz', 'M', 'a shiny brass pneumatic mail chute with a lever and a little door.'),
   ('radnice', 'M', 'a small village town hall with a clock and a flag.'),
@@ -277,20 +280,22 @@ Layout: at the top a stone quarry on the left, a clay pit in the centre and a br
   ('cihelna', 'M', 'a small brick kiln with stacks of red bricks.'),
   ('mlady', 'P', 'the young oven builder, an apprentice with a flat cap and a trowel, scratching his head, unsure.'),
   ('pec', 'M', 'a collapsed bread oven, a heap of bricks and clay.'),
+  ('pec_hotova', 'M', 'a finished small bread oven of red bricks on a stone base with a tin chimney pipe, fire glowing inside and smoke rising.'),
   ('klempir', 'P', 'the tinsmith with a tin pipe and pliers, small round glasses.'),
   ('babicka', 'P', 'an old grandmother with an empty bread basket, hungry and hopeful.'),
   ('kamen', 'V', 'a flat grey quarry stone.'),
   ('hlina', 'V', 'a lump of sticky yellow clay.'),
   ('cihly', 'V', 'a small stack of red bricks.'),
   ('roura', 'V', 'a tin chimney pipe.'),
- ], copy={'rada_viden': OBALKA, 'rada_brno': OBALKA, 'rada_linec': OBALKA, 'rada_praha': OBALKA, 'chleba': CHLEBA}),
+ ], copy={'rada_viden': OBALKA, 'rada_brno': OBALKA, 'rada_linec': OBALKA, 'rada_praha': OBALKA, 'chleba': CHLEBA},
+ mapa=[('pec_hotova.png', 'cil', 'pec', '🔥')]),
 
 O('posta', [
   ('pozadi', 'S', """Scene: Poštovice by day in winter, seen from slightly above like a stage set. A road with a little bus winds through the village.
 Layout: at about 22 % in the centre the post office; at about 38 % on the left a bakery by the road; at about 38 % on the right a mill by a river; at about 47 % in the centre the village green; at about 60 % on the left a school with a garden; at about 60 % on the right an inn; at the bottom (about 77 %) a pasture with a fence."""),
   ('posta', 'M', 'a small village post office with a horn sign and a mailbox by the door.'),
-  ('pekarova', 'P', 'Maruška from the bakery, a young woman with flour on her cheek and a plait.'),
-  ('mlynska', 'P', 'Maruška from the mill, a young woman in a blue headscarf with flour dust.'),
+  ('pekarova', 'P', 'Maruška from the bakery, a plump rosy young woman with dark brown hair in one thick plait, a white baker\'s apron and a little flour on her cheek, holding a braided loaf.'),
+  ('mlynska', 'P', 'Maruška from the mill, a tall thin young woman with red hair under a blue headscarf and freckles, carrying a small sack of flour on her shoulder.'),
   ('prednosta', 'P', 'the postmaster in a dark postal uniform with a cap, puzzled, holding a magnifying glass.'),
   ('kantorova', 'P', 'Maruška the teacher\'s daughter, with glasses and a book under her arm.'),
   ('hospodska', 'P', 'Maruška from the inn, a blonde young woman with a tray of mugs.'),
@@ -299,6 +304,11 @@ Layout: at about 22 % in the centre the post office; at about 38 % on the left a
   ('obalka', 'F', 'Obálka, a tiny post goblin wearing a folded envelope as a coat, cheeky.'),
   ('znamka', 'F', 'Známka, a tiny post fairy girl with wings made of postage stamps with perforated edges.'),
   ('karty_mariasove', 'V', 'two decks of old Czech playing cards tied with string, no letters.'),
- ], copy={'dopis_prednosta': LISTINA, 'pohled_pasacka': POHLED_DOMA, 'dopis_bez_adresy': RUZOVA, 'vrbuv_dopis': VRBA},
- notes=['Noc na poště je ve hře zvláštní vrstva, ve scéně je ves ve dne.']),
+  ('noc', 'S', """Scene: inside the small village post office of Poštovice at night, seen from the front like a stage set. Dark wooden walls and a plank floor, the only light is a warm oil lamp hanging from the ceiling at about 33 % in the centre. Cosy and a little magical.
+Layout: at the top (about 15 %) in the centre a small window with the snowy night village and stars outside; on the left and on the right at about 44 % tall wooden shelves with pigeonholes full of letters; across the middle at about 62 % a long wooden sorting table covered with piles of letters and envelopes, an old postal scale and a rubber stamp; a little stove in the lower left corner."""),
+  ('mariasky', 'E', '@noc.png the piles of letters on the sorting table are replaced by two decks of old Czech playing cards spread out in a game. Everything else stays as it is.'),
+  ('pohled_pasacka', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of old army barracks behind a brick fortress wall with a flag. No letters, no writing.'),
+ ], copy={'dopis_prednosta': LISTINA, 'dopis_bez_adresy': RUZOVA, 'vrbuv_dopis': VRBA},
+ vyrez=[('mariasky.png', '10', '50', '90', '76')],
+ notes=['Noc na poště je ve hře zvláštní vrstva, ve scéně je ves ve dne. Noc má vlastní obrázek `noc.png`, je to druhá scéna stejného formátu (vnitřek pošty).', 'Mariášky na stole dělej úpravou `noc.png`, ne `pozadi.png`.']),
 ]

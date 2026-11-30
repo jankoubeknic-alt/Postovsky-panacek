@@ -10,7 +10,7 @@ Obec je na trase 20. VII. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (10): `pozadi.png`, `babicka.png`, `senik.png`, `kozel.png`, `prase.png`, `pes.png`, `reznik.png`, `strom.png`, `kocour.png`, `psani.png`
+Vygeneruj (11): `pozadi.png`, `babicka.png`, `senik.png`, `kozel.png`, `prase.png`, `pes.png`, `reznik.png`, `strom.png`, `strom_kocour.png`, `kocour.png`, `psani.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `slepice.png`, `noviny.png`, `dopis_babicka.png`, `balicek.png`, `kost.png`
 
@@ -90,6 +90,15 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
 Object: a pear tree with ripe pears.
+```
+
+### strom_kocour.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Object: a pear tree with ripe pears and a scared striped tabby cat clinging high up in its branches.
 ```
 
 ## Zásilky a věci

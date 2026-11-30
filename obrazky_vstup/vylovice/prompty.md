@@ -10,11 +10,11 @@ Obec je na trase 24. X. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Poznámky k obci
 
-- Tři rybníky mají společné obrázky: plný, přetékající a vypuštěný s rybami.
+- Tři rybníky mají společné obrázky: plný se zavřeným stavidlem, s otevřeným stavidlem, kterým voda odtéká, a vylovený.
 
 ## Soubory
 
-Vygeneruj (13): `pozadi.png`, `rybnik.png`, `rybnik_pretika.png`, `rybnik_ryby.png`, `porybny.png`, `kupec.png`, `hospodsky.png`, `farar.png`, `cekat.png`, `sit.png`, `kapr.png`, `stika.png`, `lin.png`
+Vygeneruj (13): `pozadi.png`, `rybnik.png`, `rybnik_tece.png`, `rybnik_vyloveny.png`, `porybny.png`, `kupec.png`, `hospodsky.png`, `farar.png`, `cekat.png`, `sit.png`, `kapr.png`, `stika.png`, `lin.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `dopis_kupec.png`, `dopis_farar.png`
 
@@ -42,22 +42,22 @@ One object or place, centred, the whole object inside the central circle of the 
 Object: a calm fishpond full of water up to the dam, reeds at the edge, a wooden sluice gate.
 ```
 
-### rybnik_pretika.png
+### rybnik_tece.png
 
 ```
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Object: a fishpond overflowing its dam, water spilling over the top in a small waterfall.
+Object: a fishpond with its wooden sluice gate pulled open, water rushing out through the gate into a channel below the dam, the water level going down and a muddy edge showing.
 ```
 
-### rybnik_ryby.png
+### rybnik_vyloveny.png
 
 ```
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Object: a half-drained fishpond with shallow water full of carp splashing, ready for the net.
+Object: a fishpond after the fish harvest, almost drained, only shallow water and mud, a fishing net hung to dry on poles by the dam and a few empty wooden tubs, no fish.
 ```
 
 ### porybny.png

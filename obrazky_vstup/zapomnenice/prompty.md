@@ -10,7 +10,7 @@ Obec je na trase 9. V. Postup je stejný jako u Lhotky a podrobně je popsaný v
 
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `zvon.png`, `mlynar.png`, `farar.png`, `zenich.png`, `nevesta.png`, `babka.png`, `zavoj.png`, `oznameni.png`, `cedulka_farar.png`, `kapesnik.png`
+Vygeneruj (12): `pozadi.png`, `zvon.png`, `mlynar.png`, `farar.png`, `zenich.png`, `nevesta.png`, `nevesta_zavoj.png`, `babka.png`, `zavoj.png`, `oznameni.png`, `cedulka_farar.png`, `kapesnik.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `prsteny.png`, `dopis.png`
 
@@ -44,7 +44,7 @@ Object: a wooden bell tower with a big bronze bell.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the miller dressed as a priest by mistake, a floury face, standing at a pulpit, confused.
+Character: the miller dressed by mistake as a priest: a burly man with a black beard in a black priest's cassock, standing at a pulpit, his hands and forearms white with flour up to the elbows, confused.
 ```
 
 ### farar.png
@@ -53,7 +53,7 @@ Character: the miller dressed as a priest by mistake, a floury face, standing at
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the priest dressed as a miller by mistake, a white cassock dusted with flour, confused.
+Character: the priest dressed by mistake as a miller: a thin elderly clean-shaven man in white floury miller's clothes and a floury cap, a sack of grain on his shoulder, a rosary with a small cross around his neck, confused.
 ```
 
 ### zenich.png
@@ -71,7 +71,16 @@ Character: Vašek the groom in a wedding suit with a flower in his buttonhole, s
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Bára the bride in a simple dress, hopeful, a little worried.
+Character: Bára the bride, a young woman with chestnut hair in a braid, in a simple light dress and no veil, hopeful, a little worried.
+```
+
+### nevesta_zavoj.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Character: Bára the bride, the same young woman with chestnut hair in a braid, now wearing a long white lace veil, happy and radiant.
 ```
 
 ### babka.png

@@ -10,7 +10,7 @@ Obec je na trase 1. V. Postup je stejný jako u Lhotky a podrobně je popsaný v
 
 ## Soubory
 
-Vygeneruj (12): `pozadi.png`, `starosta.png`, `postmistr.png`, `rozhodci.png`, `trenerka.png`, `blesk.png`, `lavicka.png`, `zadost.png`, `salat.png`, `prihlaska.png`, `povoleni.png`, `pistole.png`
+Vygeneruj (13): `pozadi.png`, `starosta.png`, `postmistr.png`, `rozhodci.png`, `trenerka.png`, `blesk.png`, `blesk_vzhuru.png`, `lavicka.png`, `zadost.png`, `salat.png`, `prihlaska.png`, `povoleni.png`, `pistole.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -33,7 +33,7 @@ No people and no animals anywhere. Keep the top and bottom edges calm, they will
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Mayor Loudal, a very old slow man with a quill pen, signing very carefully, half asleep.
+Character: Mayor Loudal, a very old thin man with a long white beard and a tall old-fashioned hat, a quill pen in his hand, signing very carefully, half asleep.
 ```
 
 ### postmistr.png
@@ -42,7 +42,7 @@ Character: Mayor Loudal, a very old slow man with a quill pen, signing very care
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the postmaster, a grey-haired man in no hurry at all, sipping tea.
+Character: the postmaster, a plump bald man with a big walrus moustache and a postal cap, in no hurry at all, sipping tea from a big cup.
 ```
 
 ### rozhodci.png
@@ -70,6 +70,15 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
 Object: a big glossy snail shell with a snail hiding inside, a tiny number ribbon on it (no numbers).
+```
+
+### blesk_vzhuru.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Object: a big glossy snail crawling out of its shell, wide awake and ready to race, stretching its feelers, a tiny number ribbon on its shell (no numbers).
 ```
 
 ### lavicka.png

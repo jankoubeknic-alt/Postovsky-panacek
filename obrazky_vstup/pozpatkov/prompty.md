@@ -8,9 +8,13 @@ Obec je na trase 31. XII. Postup je stejný jako u Lhotky a podrobně je popsan�
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- Kominík je na začátku dole. Na střeše uvízne až během hry, proto má dva obrázky. Stejně tak farář drží okousanou mrkev, až když mu ji koza sní.
+
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `starosta.png`, `kominik.png`, `schranka.png`, `marie.png`, `ucitel.png`, `kovar.png`, `vrana.png`, `farar.png`, `zadost.png`, `zebrik.png`
+Vygeneruj (13): `pozadi.png`, `starosta.png`, `kominik.png`, `kominik_strecha.png`, `schranka.png`, `marie.png`, `ucitel.png`, `kovar.png`, `vrana.png`, `farar.png`, `farar_mrkev.png`, `zadost.png`, `zebrik.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `odpoved_marie.png`, `odpoved_vrana.png`, `podekovani.png`, `stiznost.png`, `odpoved_zelezarstvi.png`
 
@@ -44,7 +48,16 @@ Character: the mayor, a cheerful man in a top hat and a fur collar, already shak
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Saze the chimney sweep stuck up on a roof, clinging to the chimney, a black top hat.
+Character: Saze the chimney sweep, a thin young man with soot smudges on his pale face, a black top hat and a black jacket, a coil of rope on his shoulder, cheerful.
+```
+
+### kominik_strecha.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Character: Saze the same thin young chimney sweep with soot smudges on his pale face and a black top hat, stuck up on a roof, clinging to the chimney, scared.
 ```
 
 ### schranka.png
@@ -89,7 +102,7 @@ Character: Buchal the blacksmith, a huge man with a hammer and a soot-streaked f
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Vrána the farmer, a lanky man in a straw hat holding a rope with no goat on it.
+Character: Vrána the farmer, a lanky man in a straw hat with a pitchfork, a sheepish grin.
 ```
 
 ### farar.png
@@ -98,7 +111,16 @@ Character: Vrána the farmer, a lanky man in a straw hat holding a rope with no 
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Pšenička the priest, an old man in a black cassock holding a gnawed carrot top.
+Character: Pšenička the priest, a kind old man in a black cassock with a watering can, proud of his vegetable garden.
+```
+
+### farar_mrkev.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Character: Pšenička the same kind old priest in a black cassock, holding a gnawed carrot top, angry.
 ```
 
 ## Zásilky a věci

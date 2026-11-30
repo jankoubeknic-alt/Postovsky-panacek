@@ -89,7 +89,7 @@ Character: three girls in folk costumes holding baskets of painted eggs, laughin
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: a farmer's wife in an apron with a bowl of onion skins for dyeing eggs.
+Character: a young farmer's wife about 30 with a red headscarf and an apron, holding a bowl of onion skins for dyeing eggs.
 ```
 
 ### babicka.png

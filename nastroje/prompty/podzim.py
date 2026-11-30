@@ -15,7 +15,8 @@ Layout: three rows of places along the left and the middle of the room (at about
   ('vypravci', 'P', 'the station master in a dark railway uniform and a red cap, a signal paddle in his hand and a pocket watch.'),
   ('pytel', 'V', 'a heavy jute sack full of potatoes, a little soil falling out at the bottom.'),
   ('frgal', 'V', 'a big flat round Wallachian pie (frgál) with pear jam and crumble, golden crust.'),
- ], copy={'dopis_ogar': OBALKA, 'dopis_baca': OBALKA, 'dopis_jura': POHLED_DOMA, 'kosik': 'mesickov/jablka.png'}),
+  ('dopis_jura', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a small wooden Wallachian church with a shingled roof and a shingled tower among green hills. No letters, no writing.'),
+ ], copy={'dopis_ogar': OBALKA, 'dopis_baca': OBALKA, 'kosik': 'mesickov/jablka.png'}),
 
 O('cylindrov', [
   ('pozadi', 'S', """Scene: Cylindrov, a village on an autumn evening before a magic show, seen from slightly above like a stage set. Layout:
@@ -102,7 +103,9 @@ Layout: the upper quarter is free wall (guests will stand there), the chairs sta
 
 O('mlhov', [
   ('pozadi', 'S', """Scene: an empty meadow behind a dark forest near Mlhov on a quiet October afternoon, seen from slightly above. An old stone wayside cross, a dirt road that ends in the grass and leads nowhere, a few old fruit trees, soft autumn light. There is no village at all, only the meadow.
-Keep the whole middle open meadow (the game draws a foggy village over it later)."""),
+Keep the whole middle open meadow, a misty village will appear in it in edited versions of this picture."""),
+  ('opar', 'E', 'a light pale mist now lies over the meadow and in it you can just make out faint, pale outlines of old houses, like a half-remembered village: a small post office in the centre at about 22 % of the height, a cottage on the left at about 36 % and a smithy with a chimney on the right at about 38 %. The stone cross, the road and the fruit trees stay where they are.'),
+  ('ves', 'E', 'thick bluish fog now fills the meadow and in it stands a whole quiet old village from 1910, pale, bluish and ghostly as if made of mist: a small old post office with a horn sign in the centre at about 22 % of the height, a widow\'s cottage on the left at about 36 %, a smithy with a chimney on the right at about 38 %, a little well in the centre at about 52 % and a few more houses behind them; the road now leads into the village. The stone cross and the fruit trees stay where they are.'),
   ('vavrinec', 'P', 'the ghost of Vavřinec, an old postman from 1910, translucent and bluish, a peaked postal cap and a leather bag, a gentle tired smile.'),
   ('klara', 'P', 'the ghost of widow Klára from 1910, translucent and bluish, grey hair in a bun, a dark dress with a lace collar, waiting.'),
   ('kovar', 'P', 'the ghost of blacksmith Brabec from 1910, translucent and bluish, a leather apron and a big moustache.'),
@@ -110,15 +113,18 @@ Keep the whole middle open meadow (the game draws a foggy village over it later)
   ('pastyr', 'P', 'old shepherd Matěj, a weathered man with a white beard, a wide hat and a shepherd\'s crook, a sheepskin coat.'),
   ('lucerna', 'M', 'an old brass post lantern with a candle, glowing warmly in the mist.'),
   ('sirky', 'V', 'an old matchbox, half open, with a few matches.'),
+  ('dopis_klara', 'V', 'an old yellowed envelope from America with a foreign stamp and a round postmark, neat lines of handwriting (no readable letters).'),
+  ('pohled', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing an old-fashioned picture from about 1910 of a cute puppy with a red bow. No letters, no writing.'),
   ('dopis_vnuk', 'V', 'a small old envelope, yellowed with age, tied with a faded blue ribbon.'),
- ], copy={'dopis_klara': OBALKA, 'zakazka': LISTINA, 'pohled': POHLED_DOMA, 'vrbuv_dopis': VRBA}),
+ ], copy={'zakazka': LISTINA, 'vrbuv_dopis': VRBA},
+ notes=['Mlha jsou dvě upravené celé scény: `opar.png` (slabý opar s obrysy domů) a `ves.png` (hustá modravá mlha a celá ves z roku 1910). Domy musí stát tam, kde jsou duchové: pošta nahoře uprostřed, chalupa vlevo, kovárna vpravo.']),
 
 O('vylovice', [
   ('pozadi', 'S', """Scene: Výlovice during the autumn fish harvest, seen from slightly above like a stage set. Three fishponds lie in steps one below another, from the upper left down to the lower right, joined by dams with old oaks and wooden sluice gates.
 Layout: the upper pond at about 23 % on the left, the middle pond at about 42 % in the centre, the lower pond at about 60 % on the right; the fish warden\'s hut at about 23 % on the right; a merchant\'s cart at about 60 % on the left; at the bottom a river and the village with an inn on the left, a church in the middle and a bench by the dam on the right."""),
   ('rybnik', 'M', 'a calm fishpond full of water up to the dam, reeds at the edge, a wooden sluice gate.'),
-  ('rybnik_pretika', 'M', 'a fishpond overflowing its dam, water spilling over the top in a small waterfall.'),
-  ('rybnik_ryby', 'M', 'a half-drained fishpond with shallow water full of carp splashing, ready for the net.'),
+  ('rybnik_tece', 'M', 'a fishpond with its wooden sluice gate pulled open, water rushing out through the gate into a channel below the dam, the water level going down and a muddy edge showing.'),
+  ('rybnik_vyloveny', 'M', 'a fishpond after the fish harvest, almost drained, only shallow water and mud, a fishing net hung to dry on poles by the dam and a few empty wooden tubs, no fish.'),
   ('porybny', 'P', 'the fish warden, a big man in waders and a green hat, a fishing net over his shoulder.'),
   ('kupec', 'P', 'a fish merchant from town in a checked suit and a bowler hat, a notebook and a pencil.'),
   ('hospodsky', 'P', 'the village innkeeper, a jolly round man with a white apron and a beer mug.'),
@@ -130,9 +136,9 @@ Layout: the upper pond at about 23 % on the left, the middle pond at about 42 % 
   ('lin', 'V', 'a golden-green tench with small red eyes.'),
  ], copy={'dopis_kupec': OBALKA, 'dopis_farar': OBALKA},
  mapa=[('rybnik.png', 'cil', r, '') for r in ('horni', 'prostredni', 'dolni')]
-      + [('rybnik_pretika.png', 'cil', r, '🌊') for r in ('horni', 'prostredni', 'dolni')]
-      + [('rybnik_ryby.png', 'cil', r, '🐟') for r in ('horni', 'prostredni', 'dolni')],
- notes=['Tři rybníky mají společné obrázky: plný, přetékající a vypuštěný s rybami.']),
+      + [('rybnik_tece.png', 'cil', r, '🌊') for r in ('horni', 'prostredni', 'dolni')]
+      + [('rybnik_vyloveny.png', 'cil', r, '🐟') for r in ('horni', 'prostredni', 'dolni')],
+ notes=['Tři rybníky mají společné obrázky: plný se zavřeným stavidlem, s otevřeným stavidlem, kterým voda odtéká, a vylovený.']),
 
 O('strachov', [
   ('pozadi', 'S', """Scene: Strachov castle shown in cross-section like a doll\'s house, on an autumn evening. Layout:

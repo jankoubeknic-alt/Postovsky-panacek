@@ -10,7 +10,7 @@ Obec je na trase 20. II. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (12): `pozadi.png`, `lom.png`, `jama.png`, `cihelna.png`, `mlady.png`, `pec.png`, `klempir.png`, `babicka.png`, `kamen.png`, `hlina.png`, `cihly.png`, `roura.png`
+Vygeneruj (13): `pozadi.png`, `lom.png`, `jama.png`, `cihelna.png`, `mlady.png`, `pec.png`, `pec_hotova.png`, `klempir.png`, `babicka.png`, `kamen.png`, `hlina.png`, `cihly.png`, `roura.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `rada_viden.png`, `rada_brno.png`, `rada_linec.png`, `rada_praha.png`, `chleba.png`
 
@@ -72,6 +72,15 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
 Object: a collapsed bread oven, a heap of bricks and clay.
+```
+
+### pec_hotova.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+One object or place, centred, the whole object inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Object: a finished small bread oven of red bricks on a stone base with a tin chimney pipe, fire glowing inside and smoke rising.
 ```
 
 ### klempir.png

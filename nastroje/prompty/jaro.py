@@ -14,7 +14,9 @@ Layout: at the top a stern office building with two little service windows side 
   ('znamka', 'V', 'a round tin dog tag on a small ring.'),
   ('rizky', 'V', 'a metal lunch tin with three breaded schnitzels.'),
   ('povoleni', 'V', 'a small official permit card stamped twice with round stamps, no readable text.'),
- ], copy={'duchod': OBALKA, 'ministerstvo': LISTINA, 'zadost': 'krakonosov/stiznost.png', 'potvrzeni': LISTINA}),
+  ('okenko_prazdne', 'M', 'an empty office service window with a little closed curtain and a small bell on the counter, nobody behind it.'),
+ ], copy={'duchod': OBALKA, 'ministerstvo': LISTINA, 'zadost': 'krakonosov/stiznost.png', 'potvrzeni': LISTINA},
+ mapa=[('okenko2.png', 'cil', 'okenko1', '👨‍💼'), ('okenko_prazdne.png', 'cil', 'okenko2', '🪟')]),
 
 O('holubnik', [
   ('pozadi', 'S', """Scene: Holubník in a valley in March after a flood, seen from slightly above like a stage set. A swollen river with two broken bridges runs across the village.
@@ -44,7 +46,7 @@ Layout: at about 17 % on the right the top of the headframe with a bell; at abou
 Layout: on the right a vertical shaft with a wooden lift cage reaching up to the top edge, a signal bell on a post at the top right (about 10 %); a long horizontal tunnel across the middle (about 40 to 60 %) with timber supports, rails and a small mine cart; a side niche with a bench on the left at about 42 %; at the bottom (about 72 %) a lower gallery with a hanging miner's lamp on the right."""),
   ('zvonec', 'M', 'a brass mine signal bell on a wooden post with a pull rope.'),
   ('jet', 'M', 'a mine cage, an iron lift basket hanging in a shaft.'),
-  ('strojnik', 'P', 'the winding engine operator with a cap and big ear protectors, his hand on a lever.'),
+  ('strojnik', 'P', 'the winding engine operator, a middle-aged man with a cap and a big moustache, his hand on a brass lever, listening for the bell.'),
   ('havirka', 'P', 'a miner\'s wife with a headscarf and a basket of food, waiting at the shaft.'),
   ('rubac', 'P', 'Franta the hewer, a strong miner with a pickaxe and a helmet lamp, sweaty.'),
   ('vozac', 'P', 'Jarda the cart pusher, a young skinny miner pushing a little mine cart, hungry.'),
@@ -53,7 +55,8 @@ Layout: on the right a vertical shaft with a wooden lift cage reaching up to the
   ('permonik', 'F', 'a tiny mine goblin (permoník) with a long grey beard, a red hood, a tiny pickaxe and a lantern, glowing eyes in the dark.'),
   ('svacina', 'V', 'a small basket with bread spread with lard and an onion, covered with a checked cloth.'),
   ('varovani', 'V', 'a small crumpled scrap of paper with crooked scratches, smudged with ore dust, no readable letters.'),
- ], copy={'dopis_rubac': OBALKA, 'dopis_stajger': OBALKA, 'dopis_permonik': LISTINA, 'chleba': CHLEBA, 'vrbuv_dopis': VRBA},
+  ('dopis_permonik', 'V', 'a tiny envelope smudged with dark ore dust and glittering specks of silver, sealed with a crooked little blob of wax.'),
+ ], copy={'dopis_rubac': OBALKA, 'dopis_stajger': OBALKA, 'chleba': CHLEBA, 'vrbuv_dopis': VRBA},
  notes=['Důl pod zemí a tma jsou ve hře zvláštní vrstvy, scéna je jen povrch dolu. Důl pod zemí má vlastní obrázek `dul.png`, je to druhá scéna stejného formátu. Tma zůstává jako ztmavení.']),
 
 O('loutkov', [
@@ -110,7 +113,7 @@ Layout: at about 27 % on the left a church; at about 27 % in the centre a willow
   ('kluci', 'F', 'three boys with wooden rattles, making a lot of noise.'),
   ('spani', 'M', 'a wooden bed with a big puffy duvet and a nightcap on the pillow.'),
   ('devcata', 'F', 'three girls in folk costumes holding baskets of painted eggs, laughing.'),
-  ('hospodyne', 'P', 'a farmer\'s wife in an apron with a bowl of onion skins for dyeing eggs.'),
+  ('hospodyne', 'P', 'a young farmer\'s wife about 30 with a red headscarf and an apron, holding a bowl of onion skins for dyeing eggs.'),
   ('babicka', 'P', 'a grandmother with a pot of hot water and a cloth, ready to dye eggs.'),
   ('rehtacka', 'V', 'a wooden Easter rattle with a handle.'),
   ('prouti', 'V', 'eight thin green willow rods.'),
@@ -189,18 +192,19 @@ Layout: an open village green fills the picture. At about 27 %: an old men\'s be
 O('snekov', [
   ('pozadi', 'S', """Scene: Šnekov on the first of May, a sleepy little town where nobody hurries, seen from slightly above like a stage set. The houses have spiral roofs like snail shells.
 Layout: at about 33 % on the left a town hall with a clock that has only an hour hand; at about 33 % on the right a post office; at about 48 % in the centre a start line of a tiny racetrack with little flags; at about 66 % on the left a neat lawn with a big snail shell on it; at about 68 % on the right a bench."""),
-  ('starosta', 'P', 'Mayor Loudal, a very old slow man with a quill pen, signing very carefully, half asleep.'),
-  ('postmistr', 'P', 'the postmaster, a grey-haired man in no hurry at all, sipping tea.'),
+  ('starosta', 'P', 'Mayor Loudal, a very old thin man with a long white beard and a tall old-fashioned hat, a quill pen in his hand, signing very carefully, half asleep.'),
+  ('postmistr', 'P', 'the postmaster, a plump bald man with a big walrus moustache and a postal cap, in no hurry at all, sipping tea from a big cup.'),
   ('rozhodci', 'P', 'the race judge with a stopwatch, a whistle and a checked cap.'),
   ('trenerka', 'P', 'Mrs Hlemýžďová the snail trainer, an energetic woman with a whistle and a lettuce leaf.'),
   ('blesk', 'M', 'a big glossy snail shell with a snail hiding inside, a tiny number ribbon on it (no numbers).'),
+  ('blesk_vzhuru', 'M', 'a big glossy snail crawling out of its shell, wide awake and ready to race, stretching its feelers, a tiny number ribbon on its shell (no numbers).'),
   ('lavicka', 'M', 'a wooden bench with a spiral pattern on the backrest.'),
   ('zadost', 'V', 'a sheet of paper with an empty line for a signature, no letters.'),
   ('salat', 'V', 'a fresh head of lettuce in a little crate.'),
   ('prihlaska', 'V', 'a small form on a clipboard with a little snail drawing, no letters.'),
   ('povoleni', 'V', 'a sheet of paper with a huge curly ink signature taking up half the page, no letters.'),
   ('pistole', 'V', 'a small toy starting pistol, wrapped in paper with an old stamp.'),
- ]),
+ ], mapa=[('blesk_vzhuru.png', 'cil', 'blesk', '🐌')]),
 
 O('florianov', [
   ('pozadi', 'S', """Scene: Floriánov on St Florian\'s day in May, blue sky, seen from slightly above like a stage set. A row of buildings across the top: a smithy, a carpenter\'s workshop, a cottage and a parish house (left to right, at about 28 %).
@@ -231,17 +235,18 @@ O('zapomnenice', [
   ('pozadi', 'S', """Scene: Dolní Zapomněnice on a May morning, seen from slightly above like a stage set.
 Layout: at about 19 % in the centre a wooden bell tower; at about 40 % on the left a church; at about 40 % on the right a windmill; at about 62 % on the left a washing line with laundry; at about 68 % in the centre the village green; at about 66 % on the right a well. Little paper notes hang on the fences (blank)."""),
   ('zvon', 'M', 'a wooden bell tower with a big bronze bell.'),
-  ('mlynar', 'P', 'the miller dressed as a priest by mistake, a floury face, standing at a pulpit, confused.'),
-  ('farar', 'P', 'the priest dressed as a miller by mistake, a white cassock dusted with flour, confused.'),
+  ('mlynar', 'P', 'the miller dressed by mistake as a priest: a burly man with a black beard in a black priest\'s cassock, standing at a pulpit, his hands and forearms white with flour up to the elbows, confused.'),
+  ('farar', 'P', 'the priest dressed by mistake as a miller: a thin elderly clean-shaven man in white floury miller\'s clothes and a floury cap, a sack of grain on his shoulder, a rosary with a small cross around his neck, confused.'),
   ('zenich', 'P', 'Vašek the groom in a wedding suit with a flower in his buttonhole, scratching his head, forgetful.'),
-  ('nevesta', 'P', 'Bára the bride in a simple dress, hopeful, a little worried.'),
+  ('nevesta', 'P', 'Bára the bride, a young woman with chestnut hair in a braid, in a simple light dress and no veil, hopeful, a little worried.'),
+  ('nevesta_zavoj', 'P', 'Bára the bride, the same young woman with chestnut hair in a braid, now wearing a long white lace veil, happy and radiant.'),
   ('babka', 'P', 'an old woman by a well, holding a handkerchief with a knot in it.'),
   ('zavoj', 'V', 'a light parcel with white lace peeking out.'),
   ('oznameni', 'V', 'a small wedding announcement card with a drawn photo of a couple, no letters.'),
   ('cedulka_farar', 'V', 'a small wooden name tag on a string, blank.'),
   ('kapesnik', 'V', 'a white handkerchief with a knot tied in one corner.'),
  ], copy={'prsteny': PRSTEN, 'dopis': OBALKA},
- mapa=[('cedulka_farar.png', 'karta', 'cedulka_mlynar', '')]),
+ mapa=[('cedulka_farar.png', 'karta', 'cedulka_mlynar', ''), ('nevesta_zavoj.png', 'cil', 'nevesta', '👰')]),
 
 O('jelenihraz', [
   ('pozadi', 'S', """Scene: Jelení Hráz in the Šumava forest in May, seen from slightly above like a stage set. A lake with a stone dam at the top left; from there a narrow log-driving canal with floating logs zigzags down the picture to a weir at the bottom.

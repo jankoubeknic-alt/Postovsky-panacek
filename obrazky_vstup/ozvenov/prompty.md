@@ -10,9 +10,9 @@ Obec je na trase 2. VII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (8): `pozadi.png`, `ozvena.png`, `hromada.png`, `hromadka.png`, `hostinsky.png`, `deti.png`, `krmeni.png`, `pohled.png`
+Vygeneruj (9): `pozadi.png`, `ozvena.png`, `hromada.png`, `hromadka.png`, `hostinsky.png`, `deti.png`, `krmeni.png`, `pohled.png`, `prani.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `noviny.png`, `prani.png`, `slepice.png`, `vrbuv_dopis.png`
+Už jsou ve složce, zkopírované z jiných obcí (3): `noviny.png`, `slepice.png`, `vrbuv_dopis.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -62,7 +62,7 @@ Character: Uncle Hromádka, an old stubborn man with a white moustache and a cap
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the innkeeper with a bushy beard reading a newspaper aloud.
+Character: the innkeeper, a stout middle-aged man, bald and clean-shaven, with round glasses and a white apron, reading a newspaper aloud.
 ```
 
 ### deti.png
@@ -92,4 +92,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a Canadian lake with dark pine forest and a bright red maple tree in autumn colours. No letters, no writing.
+```
+
+### prani.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a deep rocky valley with an old cottage on each slope, facing each other, and a little inn at the bottom. No letters, no writing.
 ```

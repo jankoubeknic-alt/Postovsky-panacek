@@ -14,9 +14,9 @@ Obec je na trase 6. VII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (15): `pozadi.png`, `nadvori.png`, `horymirova.png`, `semik.png`, `vratny.png`, `hradba.png`, `sedlaci.png`, `havir.png`, `knize.png`, `horymir.png`, `kat.png`, `brana.png`, `horymir_doma.png`, `oves.png`, `propustka.png`
+Vygeneruj (16): `pozadi.png`, `nadvori.png`, `horymirova.png`, `semik.png`, `vratny.png`, `hradba.png`, `sedlaci.png`, `havir.png`, `knize.png`, `horymir.png`, `kat.png`, `brana.png`, `horymir_doma.png`, `dopis_horymir.png`, `oves.png`, `propustka.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (3): `prosba.png`, `dopis_horymir.png`, `dopis_domu.png`
+Už jsou ve složce, zkopírované z jiných obcí (1): `prosba.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -57,7 +57,7 @@ Character: Horymír's wife, a noblewoman of old Bohemia with a white veil and a 
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Centred composition, the whole figure or group inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Šemík, a beautiful white horse with a black mane, standing in a stable, clever eyes.
+Character: Šemík, a beautiful snow-white horse with a white mane, standing in a stable, clever eyes.
 ```
 
 ### vratny.png
@@ -111,7 +111,7 @@ Character: the duke on a wooden throne with a simple golden circlet and a fur-tr
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Horymír, a proud bearded nobleman in chains, calm and brave.
+Character: Horymír, a proud nobleman of old Bohemia with long brown hair, a long brown beard and a green cloak, in chains, calm and brave.
 ```
 
 ### kat.png
@@ -138,10 +138,19 @@ Object: a heavy wooden castle gate seen from the inside, with an iron bar.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Centred composition, the whole figure or group inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Horymír riding the white horse Šemík, free and triumphant.
+Character: Horymír, the proud nobleman with long brown hair, a long brown beard and a green cloak, riding the snow-white horse Šemík, free and triumphant.
 ```
 
 ## Zásilky a věci
+
+### dopis_horymir.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a small rolled parchment letter tied with a thin leather string and sealed with a blob of red wax, early medieval.
+```
 
 ### oves.png
 

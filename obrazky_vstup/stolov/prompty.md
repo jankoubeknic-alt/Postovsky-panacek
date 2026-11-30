@@ -14,9 +14,9 @@ Obec je na trase 11. III. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (13): `pozadi.png`, `dul.png`, `zvonec.png`, `jet.png`, `strojnik.png`, `havirka.png`, `rubac.png`, `vozac.png`, `stajger.png`, `kahan.png`, `permonik.png`, `svacina.png`, `varovani.png`
+Vygeneruj (14): `pozadi.png`, `dul.png`, `zvonec.png`, `jet.png`, `strojnik.png`, `havirka.png`, `rubac.png`, `vozac.png`, `stajger.png`, `kahan.png`, `permonik.png`, `svacina.png`, `varovani.png`, `dopis_permonik.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (5): `dopis_rubac.png`, `dopis_stajger.png`, `dopis_permonik.png`, `chleba.png`, `vrbuv_dopis.png`
+Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_rubac.png`, `dopis_stajger.png`, `chleba.png`, `vrbuv_dopis.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -66,7 +66,7 @@ Object: a mine cage, an iron lift basket hanging in a shaft.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: the winding engine operator with a cap and big ear protectors, his hand on a lever.
+Character: the winding engine operator, a middle-aged man with a cap and a big moustache, his hand on a brass lever, listening for the bell.
 ```
 
 ### havirka.png
@@ -141,4 +141,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a small crumpled scrap of paper with crooked scratches, smudged with ore dust, no readable letters.
+```
+
+### dopis_permonik.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a tiny envelope smudged with dark ore dust and glittering specks of silver, sealed with a crooked little blob of wax.
 ```

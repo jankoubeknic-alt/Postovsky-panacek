@@ -45,12 +45,12 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Skákalov | Léto | 12 | hotovo |
 | Myší Lhota | Podzim | 12 | hotovo |
 | Kramářov | Podzim | 15 | hotovo |
-| Třířečí | Podzim | 11 | prompty připravené |
+| Třířečí | Podzim | 12 | prompty připravené |
 | Cylindrov | Podzim | 20 | hotovo |
 | Spáčov pod Blaníkem | Podzim | 10 | hotovo |
 | Bezvětří | Podzim | 9 | hotovo |
 | Koláčov | Podzim | 8 | hotovo |
-| Mlhov | Podzim | 9 | prompty připravené |
+| Mlhov | Podzim | 13 | prompty připravené |
 | Výlovice | Podzim | 13 | prompty připravené |
 | Hrad Strachov | Podzim | 10 | prompty připravené |
 | Bludičkov | Podzim | 10 | hotovo |
@@ -63,7 +63,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Lucín | Zima | 10 | hotovo |
 | Ježíškova Lhota | Zima | 16 | hotovo |
 | Václavice | Zima | 9 | prompty připravené |
-| Pozpátkov | Zima | 11 | prompty připravené |
+| Pozpátkov | Zima | 13 | prompty připravené |
 | Měsíčkov | Zima | 31 | rozpracováno, chybí oprava scény (jablka v zimě), jaro, léto a podzim jako celé scény, louka, les, sad a rybník pro každé období, nový zimní sad a Maruška v šátku |
 | Kozí Hřbítek | Zima | 11 | hotovo |
 | Trubkovice | Zima | 10 | prompty připravené |
@@ -72,11 +72,11 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Kašovice | Zima | 14 | hotovo |
 | Hlínov | Zima | 12 | hotovo |
 | Maškarovice | Zima | 8 | hotovo |
-| Pecnov | Zima | 12 | prompty připravené |
-| Pošta o půlnoci | Zima | 12 | prompty připravené |
-| Razítkov | Jaro | 11 | prompty připravené |
+| Pecnov | Zima | 13 | prompty připravené |
+| Pošta o půlnoci | Zima | 15 | prompty připravené |
+| Razítkov | Jaro | 12 | prompty připravené |
 | Holubník | Jaro | 16 | hotovo |
-| Štolov | Jaro | 13 | prompty připravené |
+| Štolov | Jaro | 14 | prompty připravené |
 | Loutkov nad Nití | Jaro | 11 | hotovo |
 | Straky nad Blýskavou | Jaro | 8 | prompty připravené |
 | Lhářov | Jaro | 12 | hotovo |
@@ -84,9 +84,9 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Brodek | Jaro | 10 | hotovo |
 | Štírovice | Jaro | 12 | prompty připravené |
 | Hejrupov | Jaro | 11 | hotovo |
-| Šnekov | Jaro | 12 | prompty připravené |
+| Šnekov | Jaro | 13 | prompty připravené |
 | Floriánov | Jaro | 11 | hotovo |
-| Dolní Zapomněnice | Jaro | 11 | prompty připravené |
+| Dolní Zapomněnice | Jaro | 12 | prompty připravené |
 | Jelení Hráz | Jaro | 10 | hotovo |
 | Jánský Brod | Jaro | 11 | hotovo |
 | Ťukov | Zase léto | 7 | prompty připravené |
@@ -94,11 +94,11 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Lázně Bílá | Zase léto | 11 | hotovo |
 | Nová Ves u Staré Vsi | Zase léto | 9 | prompty připravené |
 | Koníkov | Zase léto | 10 | hotovo |
-| Ozvěnov | Zase léto | 8 | prompty připravené |
-| Prokopov | Zase léto | 8 | prompty připravené |
-| Neumětely | Zase léto | 15 | prompty připravené |
+| Ozvěnov | Zase léto | 9 | prompty připravené |
+| Prokopov | Zase léto | 9 | prompty připravené |
+| Neumětely | Zase léto | 16 | prompty připravené |
 | Dlouhá Široká | Zase léto | 16 | hotovo |
-| Mňoukov | Zase léto | 10 | prompty připravené |
+| Mňoukov | Zase léto | 11 | prompty připravené |
 | Kocourkov | Zase léto | 15 | hotovo |
 | Lhotka po roce | Zase léto | 4 | hotovo (prompty v této stránce) |
 

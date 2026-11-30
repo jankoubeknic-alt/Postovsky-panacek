@@ -10,9 +10,9 @@ Obec je na trase 9. IX. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `hanak.png`, `holcicka.png`, `hostinska.png`, `ogar.png`, `havir.png`, `baca.png`, `valach.png`, `vypravci.png`, `pytel.png`, `frgal.png`
+Vygeneruj (12): `pozadi.png`, `hanak.png`, `holcicka.png`, `hostinska.png`, `ogar.png`, `havir.png`, `baca.png`, `valach.png`, `vypravci.png`, `pytel.png`, `frgal.png`, `dopis_jura.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_ogar.png`, `dopis_baca.png`, `dopis_jura.png`, `kosik.png`
+Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_ogar.png`, `dopis_baca.png`, `kosik.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -119,4 +119,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a big flat round Wallachian pie (frgál) with pear jam and crumble, golden crust.
+```
+
+### dopis_jura.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a small wooden Wallachian church with a shingled roof and a shingled tower among green hills. No letters, no writing.
 ```

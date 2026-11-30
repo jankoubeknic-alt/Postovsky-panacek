@@ -87,22 +87,24 @@ Layout: at the top a quarry with a tall rock wall; at about 43 % on the left slo
   ('ozvena', 'F', 'Mrs Echo, a gentle translucent lady made of grey stone and air, hair like a breeze, a hand cupped at her mouth, half disappearing into a rock wall.'),
   ('hromada', 'P', 'Uncle Hromada, an old stubborn man with a bushy grey beard and a hat, arms crossed, looking to the left.'),
   ('hromadka', 'P', 'Uncle Hromádka, an old stubborn man with a white moustache and a cap, arms crossed, looking to the right.'),
-  ('hostinsky', 'P', 'the innkeeper with a bushy beard reading a newspaper aloud.'),
+  ('hostinsky', 'P', 'the innkeeper, a stout middle-aged man, bald and clean-shaven, with round glasses and a white apron, reading a newspaper aloud.'),
   ('deti', 'F', 'three children on a wooden footbridge shouting into the valley.'),
   ('krmeni', 'V', 'a small sack of chicken feed with grains spilling out.'),
   ('pohled', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a Canadian lake with dark pine forest and a bright red maple tree in autumn colours. No letters, no writing.'),
- ], copy={'noviny': NOVINY, 'prani': POHLED_DOMA, 'slepice': SLEPICE, 'vrbuv_dopis': VRBA}),
+  ('prani', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of a deep rocky valley with an old cottage on each slope, facing each other, and a little inn at the bottom. No letters, no writing.'),
+ ], copy={'noviny': NOVINY, 'slepice': SLEPICE, 'vrbuv_dopis': VRBA}),
 
 O('prokopov', [
   ('pozadi', 'S', """Scene: Prokopov in July, seen from slightly above. At the very top a monastery above the river Sázava. The whole lower two thirds of the picture is one big field divided into a neat grid of small plots, four columns and three rows, with paths between them. A wooden plough lies by the field on the left."""),
-  ('prokop', 'P', 'St Procopius, an old abbot with a long white beard, a brown hooded habit and a wooden staff, calm and strong.'),
+  ('prokop', 'P', 'St Procopius, an old abbot with a long white beard, a black Benedictine habit with a hood and a wooden abbot\'s crosier, calm and strong.'),
+  ('dopis_prokop', 'V', 'a folded parchment letter sealed with a red wax seal showing a cross.'),
   ('cert', 'F', 'a hairy black devil harnessed to a wooden plough, sulking.'),
   ('sedlak', 'P', 'a farmer with a hoe, sweaty and worried about his field.'),
   ('pole', 'M', 'a small square plot of ripe wheat seen from above.'),
   ('pole_zorane', 'M', 'a small square plot of freshly ploughed brown earth with straight furrows, seen from above.'),
   ('pole_cert', 'M', 'a small square plot of wheat with a black devil pulling a plough across it, seen from above.'),
   ('kamen03', 'M', 'a big grey boulder in a field.'),
- ], copy={'dopis_prokop': LISTINA, 'dopis_sedlak': OBALKA},
+ ], copy={'dopis_sedlak': OBALKA},
  skip=['nahoru', 'dolu', 'doleva', 'doprava'],
  mapa=[('kamen03.png', 'cil', 'kamen22', '')]
       + [('pole_cert.png' if p == 'p00' else 'pole.png', 'cil', p, '') for p in POLE_ZMENY]
@@ -115,20 +117,21 @@ Layout: at about 27 % on the left a wooden farmstead of a nobleman; at about 33 
   ('nadvori', 'S', """Scene: the courtyard of the prince's castle in early medieval Bohemia, seen from inside on a July day, like a stage set. Stone walls, wooden buildings, cobbles and straw.
 Layout: at about 24 % on the left the prince's wooden palace with a carved balcony; at about 24 % on the right a stone prison tower with a barred door; at about 62 % on the left an executioner's wooden block on a small platform; at about 64 % on the right the big wooden castle gate seen from inside, closed with a beam; the bottom part is an open cobbled courtyard."""),
   ('horymirova', 'P', 'Horymír\'s wife, a noblewoman of old Bohemia with a white veil and a simple embroidered dress, worried.'),
-  ('semik', 'F', 'Šemík, a beautiful white horse with a black mane, standing in a stable, clever eyes.'),
+  ('semik', 'F', 'Šemík, a beautiful snow-white horse with a white mane, standing in a stable, clever eyes.'),
   ('vratny', 'P', 'the castle gatekeeper in a mail shirt and a round helmet with a spear, strict.'),
   ('hradba', 'M', 'a very high stone castle wall with battlements.'),
   ('sedlaci', 'F', 'three farmers in linen shirts holding a petition and their caps.'),
   ('havir', 'P', 'a rough medieval miner with a pickaxe and a leather hood, defiant.'),
   ('knize', 'P', 'the duke on a wooden throne with a simple golden circlet and a fur-trimmed cloak, stern.'),
-  ('horymir', 'P', 'Horymír, a proud bearded nobleman in chains, calm and brave.'),
+  ('horymir', 'P', 'Horymír, a proud nobleman of old Bohemia with long brown hair, a long brown beard and a green cloak, in chains, calm and brave.'),
   ('kat', 'P', 'the executioner in a red hood with a big axe, surprised.'),
   ('brana', 'M', 'a heavy wooden castle gate seen from the inside, with an iron bar.'),
-  ('horymir_doma', 'F', 'Horymír riding the white horse Šemík, free and triumphant.'),
+  ('horymir_doma', 'F', 'Horymír, the proud nobleman with long brown hair, a long brown beard and a green cloak, riding the snow-white horse Šemík, free and triumphant.'),
+  ('dopis_horymir', 'V', 'a small rolled parchment letter tied with a thin leather string and sealed with a blob of red wax, early medieval.'),
   ('oves', 'V', 'a small sack of oats.'),
   ('propustka', 'V', 'a small parchment pass with a big ducal wax seal.'),
- ], copy={'prosba': LISTINA, 'dopis_horymir': RUZOVA, 'dopis_domu': OBALKA},
- mapa=[('semik.png', 'karta', 'semik', '')],
+ ], copy={'prosba': LISTINA},
+ mapa=[('semik.png', 'karta', 'semik', ''), ('dopis_horymir.png', 'karta', 'dopis_domu', '')],
  notes=['Nádvoří hradu zevnitř je ve hře zvláštní vrstva, ve scéně ho nekresli. Má vlastní obrázek `nadvori.png`, je to druhá scéna stejného formátu.']),
 
 O('dlouha', [
@@ -163,9 +166,11 @@ Layout: at about 28 % on the left a farmhouse; at about 28 % on the right a hayl
   ('pes', 'F', 'Hafan, a big shaggy farm dog sitting in front of his kennel, suspicious.'),
   ('reznik', 'P', 'Kotleta the butcher, a big bearded man with a blunt knife, annoyed.'),
   ('strom', 'M', 'a pear tree with ripe pears.'),
+  ('strom_kocour', 'M', 'a pear tree with ripe pears and a scared striped tabby cat clinging high up in its branches.'),
   ('kocour', 'V', 'a striped tabby tomcat peeking out of a leather bag, clever eyes.'),
   ('psani', 'V', 'half a newspaper page with clumsy scribbles, a paw print and a hoof print, no readable letters.'),
- ], copy={'slepice': SLEPICE, 'noviny': NOVINY, 'dopis_babicka': OBALKA, 'balicek': BALIK, 'kost': KOST}),
+ ], copy={'slepice': SLEPICE, 'noviny': NOVINY, 'dopis_babicka': OBALKA, 'balicek': BALIK, 'kost': KOST},
+ mapa=[('strom_kocour.png', 'cil', 'strom', '🙀')]),
 
 O('kocourkov', [
   ('pozadi', 'S', """Scene: Kocourkov, the village of fools, on an August day, seen from slightly above like a stage set.
