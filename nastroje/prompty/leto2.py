@@ -130,7 +130,8 @@ Layout: at about 24 % on the left the prince's wooden palace with a carved balco
   ('dopis_horymir', 'V', 'a small rolled parchment letter tied with a thin leather string and sealed with a blob of red wax, early medieval.'),
   ('oves', 'V', 'a small sack of oats.'),
   ('propustka', 'V', 'a small parchment pass with a big ducal wax seal.'),
- ], copy={'prosba': LISTINA},
+  ('prosba', 'V', 'a rough sheet of early medieval parchment, a few lines of tiny grey scribbles at the top (no readable text) and below them many small hand-drawn crosses in uneven rows as signatures of farmers who cannot write, no seal, no coat of arms.'),
+ ],
  mapa=[('semik.png', 'karta', 'semik', ''), ('dopis_horymir.png', 'karta', 'dopis_domu', '')],
  notes=['Nádvoří hradu zevnitř je ve hře zvláštní vrstva, ve scéně ho nekresli. Má vlastní obrázek `nadvori.png`, je to druhá scéna stejného formátu.']),
 

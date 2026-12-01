@@ -14,7 +14,9 @@ Obec je na trase 21. X. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (13): `pozadi.png`, `opar.png`, `ves.png`, `vavrinec.png`, `klara.png`, `kovar.png`, `rozarka.png`, `pastyr.png`, `lucerna.png`, `sirky.png`, `dopis_klara.png`, `pohled.png`, `dopis_vnuk.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (13): `pozadi.png`, `opar.png`, `ves.png`, `vavrinec.png`, `klara.png`, `kovar.png`, `rozarka.png`, `pastyr.png`, `lucerna.png`, `sirky.png`, `dopis_klara.png`, `pohled.png`, `dopis_vnuk.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `zakazka.png`, `vrbuv_dopis.png`
 

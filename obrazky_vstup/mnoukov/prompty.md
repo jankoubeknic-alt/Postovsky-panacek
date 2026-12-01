@@ -10,7 +10,9 @@ Obec je na trase 20. VII. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (11): `pozadi.png`, `babicka.png`, `senik.png`, `kozel.png`, `prase.png`, `pes.png`, `reznik.png`, `strom.png`, `strom_kocour.png`, `kocour.png`, `psani.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (11): `pozadi.png`, `babicka.png`, `senik.png`, `kozel.png`, `prase.png`, `pes.png`, `reznik.png`, `strom.png`, `strom_kocour.png`, `kocour.png`, `psani.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `slepice.png`, `noviny.png`, `dopis_babicka.png`, `balicek.png`, `kost.png`
 

@@ -2,8 +2,9 @@
 # soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
 druh;id;ikona;soubor
 pozadi;;;obrazky/pozadi.webp
-vrstva;leto;;leto_kresba.svg
-vrstva;podzim;;podzim_kresba.svg
+vrstva;jaro;;obrazky/jaro.webp
+vrstva;leto;;obrazky/leto.webp
+vrstva;podzim;;obrazky/podzim.webp
 vrstva;zima;;zima_kresba.svg
 cil;brezen;;obrazky/brezen.webp
 cil;cerven;;obrazky/cerven.webp
@@ -12,10 +13,19 @@ cil;hostinsky;;obrazky/hostinsky.webp
 cil;ledarna;;obrazky/ledarna.webp
 cil;leden;;obrazky/leden.webp
 cil;les;;obrazky/les.webp
+cil;les;🌿;obrazky/les_zeleny.webp
+cil;les;🍓;obrazky/les_jahody.webp
 cil;louka;;obrazky/louka.webp
+cil;louka;🌸;obrazky/louka_fialky.webp
+cil;louka;🌿;obrazky/louka_trava.webp
 cil;maruska;;obrazky/maruska.webp
+cil;maruska;🧣;obrazky/maruska_satek.webp
 cil;rybnik;;obrazky/rybnik.webp
+cil;rybnik;🐟;obrazky/rybnik_voda.webp
 cil;sad;;obrazky/sad.webp
+cil;sad;🌸;obrazky/sad_kvete.webp
+cil;sad;🌿;obrazky/sad_zeleny.webp
+cil;sad;🍎;obrazky/sad_jablka.webp
 cil;zari;;obrazky/zari.webp
 karta;dopis_mesickum;;obrazky/dopis_mesickum.webp
 karta;fialky;;obrazky/fialky.webp

@@ -131,7 +131,6 @@ O('brodek', [
   ('pozadi', 'S', """Scene: Brodek on a rainy April day, the river Lučina is rising, seen from slightly above like a stage set.
 Overcast and wet, puddles everywhere, but do not draw any falling rain (the game adds the rain itself).
 Layout: at the top the far bank with a little school (about 22 %); across the middle the river with a narrow wooden footbridge; at about 46 % on the left a fisherman\'s spot with a boat; at about 50 % on the right a willow over a deep pool; at about 70 % on the left a mill with a waterwheel; at about 68 % on the right an inn; at the bottom (about 80 %) a muddy bank with reeds."""),
-  ('pozadi', 'O', 'remove all the falling rain: no rain streaks and no raindrops in the air anywhere. Keep the grey overcast sky, the wet ground, the puddles and the swollen brown river exactly as they are.'),
   ('voda1', 'E', 'the river has risen: the brown water almost touches the planks of the wooden footbridge and spills a little over both banks. Everything else stays as it is.'),
   ('voda2', 'E', 'the river has flooded: the wooden footbridge is under water, only the tops of its railings stick out of the brown water. The water spills over the banks up to the fisherman\'s spot and around the willow. Everything else stays as it is.'),
   ('voda3', 'E', 'a big flood: the footbridge has disappeared under the brown water, the water reaches the walls of the mill and the inn and covers the paths, a plank and a barrel float in it. Everything else stays as it is.'),

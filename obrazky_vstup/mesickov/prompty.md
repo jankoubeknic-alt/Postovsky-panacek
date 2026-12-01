@@ -10,17 +10,15 @@ Obec je na trase 10. I. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Poznámky k obci
 
-- Scéna je zimní. Jaro, léto a podzim jsou celé upravené scény (`jaro.png`, `leto.png`, `podzim.png`). Dělej je až z opraveného `pozadi.png` bez jablek na stromech.
+- Scéna je zimní. Jaro, léto a podzim jsou celé upravené scény (`jaro.png`, `leto.png`, `podzim.png`). Upravují se z `pozadi.png` (zimní sad je bez jablek).
 - Louka, les, sad a rybník mají obrázek pro každé období. Ve hře se mění podle toho, který měsíc vládne.
 - Březen má hnědé vlasy a věneček z lístků, Červen zlaté kudrny a věneček z jahod.
 
 ## Soubory
 
-Vygeneruj (13): `jaro.png`, `leto.png`, `podzim.png`, `sad.png`, `louka_fialky.png`, `louka_trava.png`, `les_zeleny.png`, `les_jahody.png`, `sad_kvete.png`, `sad_zeleny.png`, `sad_jablka.png`, `maruska_satek.png`, `rybnik_voda.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (18): `pozadi.png`, `leden.png`, `brezen.png`, `cerven.png`, `zari.png`, `holena.png`, `maruska.png`, `louka.png`, `les.png`, `rybnik.png`, `ledarna.png`, `hostinsky.png`, `satek.png`, `hul.png`, `fialky.png`, `jahody.png`, `led.png`, `jablka.png`
-
-Oprav úpravou (1): `pozadi.png`, postup je v sekci „Oprava scény“.
+Už máš vygenerované (31): `pozadi.png`, `leden.png`, `brezen.png`, `cerven.png`, `zari.png`, `holena.png`, `maruska.png`, `louka.png`, `les.png`, `rybnik.png`, `jaro.png`, `leto.png`, `podzim.png`, `sad.png`, `louka_fialky.png`, `louka_trava.png`, `les_zeleny.png`, `les_jahody.png`, `sad_kvete.png`, `sad_zeleny.png`, `sad_jablka.png`, `maruska_satek.png`, `rybnik_voda.png`, `ledarna.png`, `hostinsky.png`, `satek.png`, `hul.png`, `fialky.png`, `jahody.png`, `led.png`, `jablka.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (1): `dopis_mesickum.png`
 
@@ -35,17 +33,6 @@ Create an image in portrait orientation, aspect ratio 2:3.
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Scene: Měsíčkov in deep January, seen from slightly above like a stage set. Layout: at the very top a mountain with a big fire on its summit and twelve empty stone seats around it; below it at about 45 % the mayor's big house on the left, a poor little cottage in the centre and a meadow on the right; in the next row (about 62 %) a forest on the left, a pond in the centre and an orchard on the right; at the bottom (about 80 %) an ice house on the left and an inn on the right. Neutral weather (the game paints the seasons over it), light snow on the ground.
 No people and no animals anywhere. Keep the top and bottom edges calm, they will be cropped.
-```
-
-## Oprava scény
-
-Tenhle obrázek už máš, jen se musí opravit. Přilož svůj soubor z téhle složky, pošli prompt a výsledek ulož přes původní soubor. Upravené scény níže dělej až z opraveného `pozadi.png`.
-
-### pozadi.png
-
-```
-Edit the attached picture. Keep everything exactly the same: the composition, the style, the colours, the light and the position and size of every object. Change only this: remove all the apples from the bare apple trees in the orchard on the right: the trees have only bare branches with a little snow on them, no fruit at all. Everything else stays as it is.
-Keep the same portrait size and aspect ratio. No people and no animals. No text, no letters, no numbers, no signature, no frame.
 ```
 
 ## Upravená scéna

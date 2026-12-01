@@ -14,8 +14,6 @@ Vygeneruj (0): nic, všechno je hotové
 
 Už máš vygenerované (13): `pozadi.png`, `voda1.png`, `voda2.png`, `voda3.png`, `ucitelka.png`, `rybar.png`, `vodnik.png`, `mlynar.png`, `hostinska.png`, `kachna.png`, `holinky.png`, `psani.png`, `sadlo.png`
 
-Oprav úpravou (1): `pozadi.png`, postup je v sekci „Oprava scény“.
-
 Už jsou ve složce, zkopírované z jiných obcí (2): `telegram.png`, `dopis.png`
 
 Prompty jsou jen pro obrázky ke generování.
@@ -29,17 +27,6 @@ Create an image in portrait orientation, aspect ratio 2:3.
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Scene: Brodek on a rainy April day, the river Lučina is rising, seen from slightly above like a stage set. Overcast and wet, puddles everywhere, but do not draw any falling rain (the game adds the rain itself). Layout: at the top the far bank with a little school (about 22 %); across the middle the river with a narrow wooden footbridge; at about 46 % on the left a fisherman's spot with a boat; at about 50 % on the right a willow over a deep pool; at about 70 % on the left a mill with a waterwheel; at about 68 % on the right an inn; at the bottom (about 80 %) a muddy bank with reeds.
 No people and no animals anywhere. Keep the top and bottom edges calm, they will be cropped.
-```
-
-## Oprava scény
-
-Tenhle obrázek už máš, jen se musí opravit. Přilož svůj soubor z téhle složky, pošli prompt a výsledek ulož přes původní soubor. Upravené scény níže dělej až z opraveného `pozadi.png`.
-
-### pozadi.png
-
-```
-Edit the attached picture. Keep everything exactly the same: the composition, the style, the colours, the light and the position and size of every object. Change only this: remove all the falling rain: no rain streaks and no raindrops in the air anywhere. Keep the grey overcast sky, the wet ground, the puddles and the swollen brown river exactly as they are.
-Keep the same portrait size and aspect ratio. No people and no animals. No text, no letters, no numbers, no signature, no frame.
 ```
 
 ## Upravená scéna

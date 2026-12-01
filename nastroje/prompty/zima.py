@@ -122,7 +122,6 @@ Neutral weather (the game paints the seasons over it), light snow on the ground.
   ('louka', 'M', 'a small meadow under snow with a wooden fence.'),
   ('les', 'M', 'a small spruce forest under snow.'),
   ('rybnik', 'M', 'a small frozen pond with blue ice.'),
-  ('pozadi', 'O', 'remove all the apples from the bare apple trees in the orchard on the right: the trees have only bare branches with a little snow on them, no fruit at all. Everything else stays as it is.'),
   ('jaro', 'E', 'change the season to early spring in March: all the snow has melted except a little on the mountain top, fresh light-green grass everywhere, the meadow on the right is full of small blue-violet violets, the apple trees in the orchard are in white and pink blossom, the pond in the centre is open blue water without any ice, the deciduous trees have small fresh leaves. The fire on the mountain, the stone seats and every building stay exactly as they are.'),
   ('leto', 'E', 'change the season to high summer in June: no snow anywhere, a warm sunny blue sky, rich green grass and trees, tall grass on the meadow on the right, a sunny clearing with red wild strawberries at the edge of the forest on the left, the apple trees in the orchard green with leaves and small green fruit, the pond in the centre open blue water without any ice. The fire on the mountain, the stone seats and every building stay exactly as they are.'),
   ('podzim', 'E', 'change the season to early autumn in September: no snow anywhere, the deciduous trees turn yellow, orange and red, the meadow on the right is brownish, the apple trees in the orchard are full of ripe red apples, the pond in the centre is open blue water without any ice, a few fallen leaves on the paths. The fire on the mountain, the stone seats and every building stay exactly as they are.'),
@@ -148,7 +147,7 @@ Neutral weather (the game paints the seasons over it), light snow on the ground.
  mapa=[('louka_fialky.png', 'cil', 'louka', '🌸'), ('louka_trava.png', 'cil', 'louka', '🌿'), ('les_zeleny.png', 'cil', 'les', '🌿'), ('les_jahody.png', 'cil', 'les', '🍓'),
        ('sad_kvete.png', 'cil', 'sad', '🌸'), ('sad_zeleny.png', 'cil', 'sad', '🌿'), ('sad_jablka.png', 'cil', 'sad', '🍎'), ('rybnik_voda.png', 'cil', 'rybnik', '🐟'),
        ('maruska_satek.png', 'cil', 'maruska', '🧣')],
- notes=['Scéna je zimní. Jaro, léto a podzim jsou celé upravené scény (`jaro.png`, `leto.png`, `podzim.png`). Dělej je až z opraveného `pozadi.png` bez jablek na stromech.',
+ notes=['Scéna je zimní. Jaro, léto a podzim jsou celé upravené scény (`jaro.png`, `leto.png`, `podzim.png`). Upravují se z `pozadi.png` (zimní sad je bez jablek).',
         'Louka, les, sad a rybník mají obrázek pro každé období. Ve hře se mění podle toho, který měsíc vládne.',
         'Březen má hnědé vlasy a věneček z lístků, Červen zlaté kudrny a věneček z jahod.']),
 

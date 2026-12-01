@@ -14,9 +14,9 @@ Obec je na trase 6. VII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (16): `pozadi.png`, `nadvori.png`, `horymirova.png`, `semik.png`, `vratny.png`, `hradba.png`, `sedlaci.png`, `havir.png`, `knize.png`, `horymir.png`, `kat.png`, `brana.png`, `horymir_doma.png`, `dopis_horymir.png`, `oves.png`, `propustka.png`
+Vygeneruj (1): `prosba.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (1): `prosba.png`
+Už máš vygenerované (16): `pozadi.png`, `nadvori.png`, `horymirova.png`, `semik.png`, `vratny.png`, `hradba.png`, `sedlaci.png`, `havir.png`, `knize.png`, `horymir.png`, `kat.png`, `brana.png`, `horymir_doma.png`, `dopis_horymir.png`, `oves.png`, `propustka.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -168,4 +168,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a small parchment pass with a big ducal wax seal.
+```
+
+### prosba.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a rough sheet of early medieval parchment, a few lines of tiny grey scribbles at the top (no readable text) and below them many small hand-drawn crosses in uneven rows as signatures of farmers who cannot write, no seal, no coat of arms.
 ```

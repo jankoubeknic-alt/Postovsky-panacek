@@ -10,7 +10,9 @@ Obec je na trase 5. XII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (12): `pozadi.png`, `farar.png`, `mikulas.png`, `andel.png`, `druzina1.png`, `franta.png`, `mama_franta.png`, `anicka.png`, `mama_anicka.png`, `pepik.png`, `mama_pepik.png`, `balik_anicka.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (12): `pozadi.png`, `farar.png`, `mikulas.png`, `andel.png`, `druzina1.png`, `franta.png`, `mama_franta.png`, `anicka.png`, `mama_anicka.png`, `pepik.png`, `mama_pepik.png`, `balik_anicka.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `dopis_franta.png`, `dopis_anicka.png`, `dopis_pepik.png`, `balik_franta.png`, `balik_pepik.png`
 
