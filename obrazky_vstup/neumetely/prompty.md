@@ -14,9 +14,9 @@ Obec je na trase 6. VII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (1): `prosba.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (16): `pozadi.png`, `nadvori.png`, `horymirova.png`, `semik.png`, `vratny.png`, `hradba.png`, `sedlaci.png`, `havir.png`, `knize.png`, `horymir.png`, `kat.png`, `brana.png`, `horymir_doma.png`, `dopis_horymir.png`, `oves.png`, `propustka.png`
+Už máš vygenerované (17): `pozadi.png`, `nadvori.png`, `horymirova.png`, `semik.png`, `vratny.png`, `hradba.png`, `sedlaci.png`, `havir.png`, `knize.png`, `horymir.png`, `kat.png`, `brana.png`, `horymir_doma.png`, `dopis_horymir.png`, `oves.png`, `propustka.png`, `prosba.png`
 
 Prompty jsou jen pro obrázky ke generování.
 

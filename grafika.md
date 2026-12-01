@@ -96,7 +96,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Koníkov | Zase léto | 10 | hotovo |
 | Ozvěnov | Zase léto | 9 | prompty připravené |
 | Prokopov | Zase léto | 9 | prompty připravené |
-| Neumětely | Zase léto | 17 | hotovo, chybí prosba sedláků s křížky (zatím úřední listina ze Spáčova) |
+| Neumětely | Zase léto | 17 | hotovo |
 | Dlouhá Široká | Zase léto | 16 | hotovo |
 | Mňoukov | Zase léto | 11 | hotovo |
 | Kocourkov | Zase léto | 15 | hotovo |
