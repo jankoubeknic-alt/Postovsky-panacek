@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Kamenný základ pece na místě staré pece (kreslená scéna) -->
+  <g stroke="#5A4632" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M180 199 L186 190 Q222 186 258 190 L264 199 Z" fill="#B3AC9F"/>
+    <path d="M180 199 H264 V211 Q222 215 180 211 Z" fill="#9A9387"/>
+    <path d="M180 205 H264 M196 199v6 M214 199v6 M233 199v6 M251 199v6 M188 205v7 M205 205v8 M224 205v8 M242 205v8 M258 205v6 M200 193 q8 -2 14 1 M228 192 q8 -1 14 2" fill="none" stroke-width="1"/>
+  </g>
+  <path d="M186 200 h20 M216 200 h14 M240 200 h18" stroke="#C9C3B6" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
+</svg>

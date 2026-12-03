@@ -15,7 +15,9 @@ Obec je na trase 24. II. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (15): `pozadi.png`, `posta.png`, `pekarova.png`, `mlynska.png`, `prednosta.png`, `kantorova.png`, `hospodska.png`, `pasacka.png`, `pecetitko.png`, `obalka.png`, `znamka.png`, `karty_mariasove.png`, `noc.png`, `mariasky.png`, `pohled_pasacka.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (15): `pozadi.png`, `posta.png`, `pekarova.png`, `mlynska.png`, `prednosta.png`, `kantorova.png`, `hospodska.png`, `pasacka.png`, `pecetitko.png`, `obalka.png`, `znamka.png`, `karty_mariasove.png`, `noc.png`, `mariasky.png`, `pohled_pasacka.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_prednosta.png`, `dopis_bez_adresy.png`, `vrbuv_dopis.png`
 

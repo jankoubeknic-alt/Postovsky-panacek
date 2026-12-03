@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Cihlová klenba pece na udusaném podu (kreslená scéna) -->
+  <defs><clipPath id="pec3k"><path d="M190 195 V182 A32 34 0 0 1 254 182 V195 Z"/></clipPath></defs>
+  <path d="M190 195 V182 A32 34 0 0 1 254 182 V195 Z" fill="#B85A3E"/>
+  <g clip-path="url(#pec3k)">
+    <path d="M196 170 A28 26 0 0 1 222 152 A24 24 0 0 0 200 176 Z" fill="#D07A58" opacity=".6"/>
+    <path d="M186 188 H258 M186 180 H258 M186 172 H258 M186 164 H258 M186 156 H258" stroke="#E6D3B8" stroke-width="1.2" fill="none"/>
+    <path d="M200 188v7 M218 188v7 M236 188v7 M250 188v7 M208 180v8 M227 180v8 M245 180v8 M196 172v8 M214 172v8 M232 172v8 M250 172v8 M204 164v8 M222 164v8 M240 164v8 M213 156v8 M231 156v8 M222 148v8" stroke="#E6D3B8" stroke-width="1.1" fill="none"/>
+  </g>
+  <path d="M190 195 V182 A32 34 0 0 1 254 182 V195 Z" fill="none" stroke="#5A4632" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M209 195 V185 A13 13 0 0 1 235 185 V195 Z" fill="#8C3A28" stroke="#5A4632" stroke-width="1.2"/>
+  <path d="M212 195 V186 A10 10 0 0 1 232 186 V195 Z" fill="#2E2218"/>
+</svg>

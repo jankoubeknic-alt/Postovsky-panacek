@@ -112,9 +112,9 @@ Layout: at about 27 % on the left a church; at about 27 % in the centre a willow
   ('kostelnik', 'P', 'the sexton looking up at an empty bell tower, puzzled.'),
   ('vrba', 'M', 'a willow by a brook with long pliable green rods.'),
   ('deda', 'P', 'an old grandfather carving a wooden rattle with a pocket knife.'),
-  ('kluci', 'F', 'three boys with wooden rattles, making a lot of noise.'),
+  ('kluci', 'F', 'three cheeky village boys in caps and short trousers, empty-handed (no rattles, no whips, nothing in their hands), one of them pointing up at the sky after the bells, the other two grinning: a small blond boy, a tall boy with dark hair and a red neckerchief, and a freckled boy with a green cap.'),
   ('spani', 'M', 'a wooden bed with a big puffy duvet and a nightcap on the pillow.'),
-  ('devcata', 'F', 'three girls in folk costumes holding baskets of painted eggs, laughing.'),
+  ('devcata', 'F', 'three girls in Czech folk costumes, laughing, no eggs anywhere: a blonde girl in a blue headscarf, a brown-haired girl with two plaits and a wreath of spring flowers holding one empty wicker basket, and a red-haired freckled girl in a red headscarf.'),
   ('hospodyne', 'P', 'a young farmer\'s wife about 30 with a red headscarf and an apron, holding a bowl of onion skins for dyeing eggs.'),
   ('babicka', 'P', 'a grandmother with a pot of hot water and a cloth, ready to dye eggs.'),
   ('rehtacka', 'V', 'a wooden Easter rattle with a handle.'),
@@ -124,7 +124,7 @@ Layout: at about 27 % on the left a church; at about 27 % in the centre a willow
   ('vajicka', 'V', 'a small basket of white eggs.'),
   ('kraslice_mokre', 'V', 'brown dyed eggs drying on a cloth, still shiny wet.'),
   ('kraslice', 'V', 'brown Easter eggs with scratched white patterns in a little nest.'),
-  ('pohled_rim', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of Rome with the great dome of St Peter\'s Basilica under a blue sky. No letters, no writing.'),
+  ('pohled_rim', 'V', 'a picture postcard lying slightly tilted, one corner slightly bent, a white border, showing a painted view of St Peter\'s Square in Rome seen from the square itself: the tall Egyptian obelisk in the centre of the square, Bernini\'s curved colonnades with statues on both sides, and behind them the front of St Peter\'s Basilica with its great dome under a blue sky. No river, no bridge, no water. No letters, no writing.'),
  ], copy={'dopis_hospodyne': OBALKA}),
 
 O('brodek', [

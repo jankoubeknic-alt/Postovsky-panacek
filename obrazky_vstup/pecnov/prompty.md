@@ -10,7 +10,9 @@ Obec je na trase 20. II. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (13): `pozadi.png`, `lom.png`, `jama.png`, `cihelna.png`, `mlady.png`, `pec.png`, `pec_hotova.png`, `klempir.png`, `babicka.png`, `kamen.png`, `hlina.png`, `cihly.png`, `roura.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (13): `pozadi.png`, `lom.png`, `jama.png`, `cihelna.png`, `mlady.png`, `pec.png`, `pec_hotova.png`, `klempir.png`, `babicka.png`, `kamen.png`, `hlina.png`, `cihly.png`, `roura.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `rada_viden.png`, `rada_brno.png`, `rada_linec.png`, `rada_praha.png`, `chleba.png`
 

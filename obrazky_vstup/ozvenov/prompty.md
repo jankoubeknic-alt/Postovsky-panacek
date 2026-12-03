@@ -10,7 +10,9 @@ Obec je na trase 2. VII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (9): `pozadi.png`, `ozvena.png`, `hromada.png`, `hromadka.png`, `hostinsky.png`, `deti.png`, `krmeni.png`, `pohled.png`, `prani.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (9): `pozadi.png`, `ozvena.png`, `hromada.png`, `hromadka.png`, `hostinsky.png`, `deti.png`, `krmeni.png`, `pohled.png`, `prani.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (3): `noviny.png`, `slepice.png`, `vrbuv_dopis.png`
 

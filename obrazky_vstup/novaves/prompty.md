@@ -10,7 +10,9 @@ Obec je na trase 14. VI. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (9): `pozadi.png`, `hruska.png`, `novy.png`, `stary.png`, `celnik.png`, `maruska.png`, `tonda.png`, `pozvanka_n.png`, `barva.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (9): `pozadi.png`, `hruska.png`, `novy.png`, `stary.png`, `celnik.png`, `maruska.png`, `tonda.png`, `pozvanka_n.png`, `barva.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (1): `katastr.png`
 

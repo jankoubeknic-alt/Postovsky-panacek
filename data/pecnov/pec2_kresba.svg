@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Udusaný hliněný pod na kamenném základu (kreslená scéna) -->
+  <path d="M185 197 L190 189 Q222 185 254 189 L259 197 Q222 201 185 197 Z" fill="#C99A55" stroke="#5A4632" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M197 193 q4 -1.5 8 0 M213 191 q4 -1.5 8 0 M229 192 q4 -1.5 8 0 M243 194 q4 -1.5 8 0 M205 196 q4 -1 8 0 M225 196 q4 -1 8 0" fill="none" stroke="#A07538" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

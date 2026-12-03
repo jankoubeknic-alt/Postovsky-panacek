@@ -72,15 +72,15 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Kašovice | Zima | 14 | hotovo |
 | Hlínov | Zima | 12 | hotovo, chybí pohled z Karlových Varů (`pohled_lazebnik.png`), zkopíruje se i do Spáčova |
 | Maškarovice | Zima | 8 | hotovo |
-| Pecnov | Zima | 13 | prompty připravené |
-| Pošta o půlnoci | Zima | 15 | prompty připravené |
+| Pecnov | Zima | 13 | hotovo |
+| Pošta o půlnoci | Zima | 15 | hotovo |
 | Razítkov | Jaro | 12 | prompty připravené |
 | Holubník | Jaro | 16 | hotovo |
 | Štolov | Jaro | 14 | prompty připravené |
 | Loutkov nad Nití | Jaro | 11 | hotovo, chybí doporučený dopis (`doporuceny.png`) |
 | Straky nad Blýskavou | Jaro | 8 | prompty připravené |
 | Lhářov | Jaro | 12 | hotovo, chybí dopis s dětskou kytičkou (`dopis_mlada.png`) |
-| Pomlázkov | Jaro | 17 | prompty připravené |
+| Pomlázkov | Jaro | 17 | hotovo |
 | Brodek | Jaro | 10 | hotovo |
 | Štírovice | Jaro | 12 | prompty připravené |
 | Hejrupov | Jaro | 11 | hotovo, chybí pohled s pražskou tramvají (`dopis_kluci.png`) |
@@ -92,9 +92,9 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Ťukov | Zase léto | 7 | prompty připravené |
 | Kočičí Lhota | Zase léto | 15 | hotovo |
 | Lázně Bílá | Zase léto | 11 | hotovo |
-| Nová Ves u Staré Vsi | Zase léto | 9 | prompty připravené |
+| Nová Ves u Staré Vsi | Zase léto | 9 | hotovo |
 | Koníkov | Zase léto | 10 | hotovo |
-| Ozvěnov | Zase léto | 9 | prompty připravené |
+| Ozvěnov | Zase léto | 9 | hotovo |
 | Prokopov | Zase léto | 9 | prompty připravené |
 | Neumětely | Zase léto | 17 | hotovo |
 | Dlouhá Široká | Zase léto | 16 | hotovo |
