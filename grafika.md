@@ -84,7 +84,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Brodek | Jaro | 10 | hotovo |
 | Štírovice | Jaro | 12 | prompty připravené |
 | Hejrupov | Jaro | 11 | hotovo |
-| Šnekov | Jaro | 13 | prompty připravené |
+| Šnekov | Jaro | 13 | hotovo |
 | Floriánov | Jaro | 11 | hotovo |
 | Dolní Zapomněnice | Jaro | 12 | prompty připravené |
 | Jelení Hráz | Jaro | 10 | hotovo |

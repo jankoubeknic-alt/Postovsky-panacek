@@ -10,7 +10,9 @@ Obec je na trase 1. V. Postup je stejný jako u Lhotky a podrobně je popsaný v
 
 ## Soubory
 
-Vygeneruj (13): `pozadi.png`, `starosta.png`, `postmistr.png`, `rozhodci.png`, `trenerka.png`, `blesk.png`, `blesk_vzhuru.png`, `lavicka.png`, `zadost.png`, `salat.png`, `prihlaska.png`, `povoleni.png`, `pistole.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (13): `pozadi.png`, `starosta.png`, `postmistr.png`, `rozhodci.png`, `trenerka.png`, `blesk.png`, `blesk_vzhuru.png`, `lavicka.png`, `zadost.png`, `salat.png`, `prihlaska.png`, `povoleni.png`, `pistole.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
