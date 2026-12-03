@@ -12,9 +12,7 @@ Obec je na trase 19. III. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 Vygeneruj (8): `pozadi.png`, `vez.png`, `kostelnik.png`, `hostinska.png`, `ucitel.png`, `straka.png`, `lzicky.png`, `poklad.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (2): `brejle.png`, `dopis.png`
-
-Doplní se kopií z jiných obcí, až tam budou hotové (1): `zebrik.png`
+Už jsou ve složce, zkopírované z jiných obcí (3): `brejle.png`, `dopis.png`, `zebrik.png`
 
 Prompty jsou jen pro obrázky ke generování.
 

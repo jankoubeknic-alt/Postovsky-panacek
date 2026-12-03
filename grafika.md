@@ -63,7 +63,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Lucín | Zima | 10 | hotovo |
 | Ježíškova Lhota | Zima | 16 | hotovo |
 | Václavice | Zima | 9 | prompty připravené |
-| Pozpátkov | Zima | 13 | prompty připravené |
+| Pozpátkov | Zima | 13 | hotovo |
 | Měsíčkov | Zima | 31 | hotovo |
 | Kozí Hřbítek | Zima | 11 | hotovo |
 | Trubkovice | Zima | 10 | prompty připravené |
@@ -95,7 +95,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Nová Ves u Staré Vsi | Zase léto | 9 | hotovo |
 | Koníkov | Zase léto | 10 | hotovo |
 | Ozvěnov | Zase léto | 9 | hotovo |
-| Prokopov | Zase léto | 9 | prompty připravené |
+| Prokopov | Zase léto | 9 | hotovo |
 | Neumětely | Zase léto | 17 | hotovo |
 | Dlouhá Široká | Zase léto | 16 | hotovo |
 | Mňoukov | Zase léto | 11 | hotovo |

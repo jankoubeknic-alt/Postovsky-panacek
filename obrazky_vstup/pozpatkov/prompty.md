@@ -14,7 +14,9 @@ Obec je na trase 31. XII. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (13): `pozadi.png`, `starosta.png`, `kominik.png`, `kominik_strecha.png`, `schranka.png`, `marie.png`, `ucitel.png`, `kovar.png`, `vrana.png`, `farar.png`, `farar_mrkev.png`, `zadost.png`, `zebrik.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (13): `pozadi.png`, `starosta.png`, `kominik.png`, `kominik_strecha.png`, `schranka.png`, `marie.png`, `ucitel.png`, `kovar.png`, `vrana.png`, `farar.png`, `farar_mrkev.png`, `zadost.png`, `zebrik.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (5): `odpoved_marie.png`, `odpoved_vrana.png`, `podekovani.png`, `stiznost.png`, `odpoved_zelezarstvi.png`
 

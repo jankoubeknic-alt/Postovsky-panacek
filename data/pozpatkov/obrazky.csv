@@ -1,0 +1,27 @@
+# Kreslené obrázky obce. druh: pozadi, vrstva, cil, karta. ikona: jen u cíle, obrázek pro změněnou ikonu.
+# soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
+druh;id;ikona;soubor
+pozadi;;;obrazky/pozadi.webp
+vrstva;koza_doma;;koza_doma_kresba.svg
+vrstva;koza_fara;;koza_fara_kresba.svg
+vrstva;zebrik_novy;;zebrik_novy_kresba.svg
+vrstva;zebrik_stary;;zebrik_stary_kresba.svg
+vrstva;zebrik_zlomeny;;zebrik_zlomeny_kresba.svg
+cil;farar;;obrazky/farar.webp
+cil;farar;😠;obrazky/farar_mrkev.webp
+cil;kominik;;obrazky/kominik.webp
+cil;kominik;😰;obrazky/kominik_strecha.webp
+cil;kovar;;obrazky/kovar.webp
+cil;marie;;obrazky/marie.webp
+cil;schranka;;obrazky/schranka.webp
+cil;starosta;;obrazky/starosta.webp
+cil;ucitel;;obrazky/ucitel.webp
+cil;vrana;;obrazky/vrana.webp
+karta;objednavka;;obrazky/odpoved_zelezarstvi.webp
+karta;odpoved_marie;;obrazky/odpoved_marie.webp
+karta;odpoved_vrana;;obrazky/odpoved_vrana.webp
+karta;odpoved_zelezarstvi;;obrazky/odpoved_zelezarstvi.webp
+karta;podekovani;;obrazky/podekovani.webp
+karta;stiznost;;obrazky/stiznost.webp
+karta;zadost;;obrazky/zadost.webp
+karta;zebrik;;obrazky/zebrik.webp

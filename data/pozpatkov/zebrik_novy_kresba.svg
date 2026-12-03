@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Nový žebřík z železářství (kreslená scéna, sedí na místo žebříku u kominíkova domu) -->
+  <g stroke-linecap="round">
+    <path d="M26 80L35.5 159M31 80L43 159" stroke="#4A3626" stroke-width="3.6"/>
+    <path d="M26 80L35.5 159M31 80L43 159" stroke="#E2B866" stroke-width="2.2"/>
+    <path d="M27.3 91h4.8M28.6 102h5.2M29.9 113h5.6M31.2 124h6M32.5 135h6.4M33.8 146h6.8" stroke="#4A3626" stroke-width="2.8"/>
+    <path d="M27.3 91h4.8M28.6 102h5.2M29.9 113h5.6M31.2 124h6M32.5 135h6.4M33.8 146h6.8" stroke="#D9AA55" stroke-width="1.5"/>
+  </g>
+</svg>

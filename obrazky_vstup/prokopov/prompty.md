@@ -16,7 +16,9 @@ Obec je na trase 4. VII. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (9): `pozadi.png`, `prokop.png`, `dopis_prokop.png`, `cert.png`, `sedlak.png`, `pole.png`, `pole_zorane.png`, `pole_cert.png`, `kamen03.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (9): `pozadi.png`, `prokop.png`, `dopis_prokop.png`, `cert.png`, `sedlak.png`, `pole.png`, `pole_zorane.png`, `pole_cert.png`, `kamen03.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (1): `dopis_sedlak.png`
 
