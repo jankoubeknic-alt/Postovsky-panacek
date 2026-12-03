@@ -10,7 +10,9 @@ Obec je na trase 3. III. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (12): `pozadi.png`, `okenko1.png`, `okenko2.png`, `maminka.png`, `starosta.png`, `lavicka.png`, `babka.png`, `pes.png`, `znamka.png`, `rizky.png`, `povoleni.png`, `okenko_prazdne.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (12): `pozadi.png`, `okenko1.png`, `okenko2.png`, `maminka.png`, `starosta.png`, `lavicka.png`, `babka.png`, `pes.png`, `znamka.png`, `rizky.png`, `povoleni.png`, `okenko_prazdne.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (4): `duchod.png`, `ministerstvo.png`, `zadost.png`, `potvrzeni.png`
 

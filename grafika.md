@@ -47,7 +47,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Kramářov | Podzim | 15 | hotovo |
 | Třířečí | Podzim | 12 | prompty připravené |
 | Cylindrov | Podzim | 20 | hotovo |
-| Spáčov pod Blaníkem | Podzim | 10 | hotovo, pohled z lázní se zkopíruje z Hlínova |
+| Spáčov pod Blaníkem | Podzim | 10 | hotovo |
 | Bezvětří | Podzim | 9 | hotovo |
 | Koláčov | Podzim | 8 | hotovo |
 | Mlhov | Podzim | 13 | hotovo |
@@ -55,7 +55,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Hrad Strachov | Podzim | 10 | prompty připravené |
 | Bludičkov | Podzim | 10 | hotovo |
 | Martinov | Podzim | 13 | hotovo |
-| Faustův dům | Podzim | 10 | hotovo, chybí stříbrný tolar (`tolar.png`) |
+| Faustův dům | Podzim | 10 | hotovo |
 | Hodinov | Podzim | 10 | hotovo |
 | Sněžná | Podzim | 14 | prompty připravené |
 | Barborov | Zima | 11 | hotovo |
@@ -70,20 +70,20 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Kamenice | Zima | 14 | hotovo |
 | Čertovina pod Kotlem | Zima | 11 | hotovo |
 | Kašovice | Zima | 14 | hotovo |
-| Hlínov | Zima | 12 | hotovo, chybí pohled z Karlových Varů (`pohled_lazebnik.png`), zkopíruje se i do Spáčova |
+| Hlínov | Zima | 12 | hotovo |
 | Maškarovice | Zima | 8 | hotovo |
 | Pecnov | Zima | 13 | hotovo |
 | Pošta o půlnoci | Zima | 15 | hotovo |
-| Razítkov | Jaro | 12 | prompty připravené |
+| Razítkov | Jaro | 12 | hotovo |
 | Holubník | Jaro | 16 | hotovo |
 | Štolov | Jaro | 14 | prompty připravené |
-| Loutkov nad Nití | Jaro | 11 | hotovo, chybí doporučený dopis (`doporuceny.png`) |
+| Loutkov nad Nití | Jaro | 11 | hotovo |
 | Straky nad Blýskavou | Jaro | 8 | prompty připravené |
-| Lhářov | Jaro | 12 | hotovo, chybí dopis s dětskou kytičkou (`dopis_mlada.png`) |
+| Lhářov | Jaro | 12 | hotovo |
 | Pomlázkov | Jaro | 17 | hotovo |
 | Brodek | Jaro | 10 | hotovo |
 | Štírovice | Jaro | 12 | prompty připravené |
-| Hejrupov | Jaro | 11 | hotovo, chybí pohled s pražskou tramvají (`dopis_kluci.png`) |
+| Hejrupov | Jaro | 11 | hotovo |
 | Šnekov | Jaro | 13 | prompty připravené |
 | Floriánov | Jaro | 11 | hotovo |
 | Dolní Zapomněnice | Jaro | 12 | prompty připravené |

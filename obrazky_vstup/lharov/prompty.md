@@ -14,9 +14,9 @@ Obec je na trase 1. IV. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (1): `dopis_mlada.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (12): `pozadi.png`, `starosta.png`, `kostelnik.png`, `hospoda.png`, `hostinska.png`, `reznik.png`, `ucitelka.png`, `babka.png`, `pes.png`, `pohar.png`, `cedule.png`, `pohled_ticha.png`
+Už máš vygenerované (13): `pozadi.png`, `starosta.png`, `kostelnik.png`, `hospoda.png`, `hostinska.png`, `reznik.png`, `ucitelka.png`, `babka.png`, `pes.png`, `pohar.png`, `cedule.png`, `pohled_ticha.png`, `dopis_mlada.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `balik_hubeny.png`, `dopis_lhar.png`
 
