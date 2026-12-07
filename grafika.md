@@ -66,7 +66,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Pozpátkov | Zima | 13 | hotovo |
 | Měsíčkov | Zima | 31 | hotovo |
 | Kozí Hřbítek | Zima | 11 | hotovo |
-| Trubkovice | Zima | 10 | prompty připravené |
+| Trubkovice | Zima | 10 | hotovo |
 | Kamenice | Zima | 14 | hotovo |
 | Čertovina pod Kotlem | Zima | 11 | hotovo |
 | Kašovice | Zima | 14 | hotovo |
