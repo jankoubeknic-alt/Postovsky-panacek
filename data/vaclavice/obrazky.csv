@@ -1,0 +1,27 @@
+# Kreslené obrázky obce. druh: pozadi, vrstva, cil, karta. ikona: jen u cíle, obrázek pro změněnou ikonu.
+# soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
+druh;id;ikona;soubor
+pozadi;;;obrazky/pozadi.webp
+cil;kaple;;obrazky/kaple.webp
+cil;kovar;;obrazky/kovar.webp
+cil;postak1;;obrazky/postak1.webp
+cil;postak2;;obrazky/postak1.webp
+cil;postak3;;obrazky/postak1.webp
+cil;postak4;;obrazky/postak1.webp
+cil;slepeje1;;obrazky/slepeje1.webp
+cil;slepeje2;;obrazky/slepeje1.webp
+cil;slepeje3;;obrazky/slepeje1.webp
+cil;slepeje4;;obrazky/slepeje1.webp
+cil;slepeje5;;obrazky/slepeje1.webp
+cil;strazny;;obrazky/strazny.webp
+cil;uhlir;;obrazky/uhlir.webp
+cil;vaclav1;;obrazky/vaclav1.webp
+cil;vaclav2;;obrazky/vaclav1.webp
+cil;vaclav3;;obrazky/vaclav1.webp
+cil;vaclav4;;obrazky/vaclav1.webp
+cil;vaclav5;;obrazky/vaclav1.webp
+cil;vdova;;obrazky/vdova.webp
+karta;dopis_kovar;;obrazky/dopis_kovar.webp
+karta;dopis_strazny;;obrazky/dopis_strazny.webp
+karta;dopis_uhlir;;obrazky/dopis_uhlir.webp
+karta;dopis_vdova;;obrazky/dopis_vdova.webp

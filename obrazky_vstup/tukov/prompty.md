@@ -16,9 +16,9 @@ Obec je na trase 4. VI. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (1): `houbarka.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (6): `pozadi.png`, `nevesta.png`, `myslivec.png`, `kuchar.png`, `kozeluh.png`, `sbormistr.png`
+Už máš vygenerované (7): `pozadi.png`, `nevesta.png`, `myslivec.png`, `kuchar.png`, `kozeluh.png`, `sbormistr.png`, `houbarka.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (7): `telegrafistka.png`, `roze_a.png`, `roze_b.png`, `kure_a.png`, `kure_b.png`, `kos_a.png`, `kos_b.png`
 

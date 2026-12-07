@@ -15,7 +15,9 @@ Obec je na trase 26. XII. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (9): `pozadi.png`, `strazny.png`, `slepeje1.png`, `vaclav1.png`, `postak1.png`, `kovar.png`, `vdova.png`, `uhlir.png`, `kaple.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (9): `pozadi.png`, `strazny.png`, `slepeje1.png`, `vaclav1.png`, `postak1.png`, `kovar.png`, `vdova.png`, `uhlir.png`, `kaple.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_strazny.png`, `dopis_kovar.png`, `dopis_vdova.png`, `dopis_uhlir.png`
 

@@ -62,7 +62,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Mikulášov | Zima | 12 | hotovo |
 | Lucín | Zima | 10 | hotovo |
 | Ježíškova Lhota | Zima | 16 | hotovo |
-| Václavice | Zima | 9 | prompty připravené |
+| Václavice | Zima | 9 | hotovo |
 | Pozpátkov | Zima | 13 | hotovo |
 | Měsíčkov | Zima | 31 | hotovo |
 | Kozí Hřbítek | Zima | 11 | hotovo |
@@ -89,7 +89,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Dolní Zapomněnice | Jaro | 12 | prompty připravené |
 | Jelení Hráz | Jaro | 10 | hotovo |
 | Jánský Brod | Jaro | 11 | hotovo |
-| Ťukov | Zase léto | 7 | rozpracováno, chybí houbarka |
+| Ťukov | Zase léto | 7 | hotovo |
 | Kočičí Lhota | Zase léto | 15 | hotovo |
 | Lázně Bílá | Zase léto | 11 | hotovo |
 | Nová Ves u Staré Vsi | Zase léto | 9 | hotovo |
