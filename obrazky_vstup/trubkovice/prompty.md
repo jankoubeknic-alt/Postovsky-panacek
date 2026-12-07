@@ -14,7 +14,9 @@ Obec je na trase 21. I. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (10): `pozadi.png`, `strojnik.png`, `vhoz.png`, `radnice.png`, `skola.png`, `hospoda.png`, `fara.png`, `dopis_skola.png`, `pozvanka.png`, `patrona.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (10): `pozadi.png`, `strojnik.png`, `vhoz.png`, `radnice.png`, `skola.png`, `hospoda.png`, `fara.png`, `dopis_skola.png`, `pozvanka.png`, `patrona.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_radnice.png`, `dopis_hospoda.png`, `dopis_fara.png`, `zadost.png`
 

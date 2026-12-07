@@ -13,9 +13,9 @@ Layout: at about 22 % in the centre a telegraph office with a pole and wires; at
   ('kuchar', 'P', 'the chateau chef in a tall white hat, a wooden spoon in hand, expecting chickens.'),
   ('kozeluh', 'P', 'the tanner in a leather apron, his hands stained brown.'),
   ('sbormistr', 'P', 'the choirmaster with a baton and a tuning fork, longing for a singing bird.'),
-  ('houbarka', 'P', 'a mushroom woman with a headscarf and an empty basket.'),
+  ('houbarka', 'P', 'the mushroom picker, a plump middle-aged countrywoman in a red flowered headscarf, holding three big brown porcini mushrooms awkwardly in her bare hands and in the lifted corner of her apron, one about to slip, looking a little helpless because she has nothing to carry them in. No basket anywhere, no bag, no bowl.'),
  ], copy={'telegrafistka': 'hluchov/telegrafistka.png', 'roze_a': BALIK, 'roze_b': BALIK, 'kure_a': BALIK, 'kure_b': BALIK, 'kos_a': BALIK, 'kos_b': BALIK},
- notes=['Telegrafistka Ťuková je stejná jako v Hluchově, obrázek je zkopírovaný.', 'Šest balíků má společný obrázek, liší se jen popisem ve hře.']),
+ notes=['Telegrafistka Ťuková je stejná jako v Hluchově, obrázek je zkopírovaný.', 'Šest balíků má společný obrázek, liší se jen popisem ve hře.', 'Houbařka na začátku koš nemá, objednala si ho. Proto drží hřiby v rukou a v zástěře.']),
 
 O('kocici', [
   ('pozadi', 'S', """Scene: Kočičí Lhota on a June day, a little village by a forest, seen from slightly above like a stage set.

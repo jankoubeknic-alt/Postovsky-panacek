@@ -89,7 +89,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Dolní Zapomněnice | Jaro | 12 | prompty připravené |
 | Jelení Hráz | Jaro | 10 | hotovo |
 | Jánský Brod | Jaro | 11 | hotovo |
-| Ťukov | Zase léto | 7 | prompty připravené |
+| Ťukov | Zase léto | 7 | rozpracováno, chybí houbarka |
 | Kočičí Lhota | Zase léto | 15 | hotovo |
 | Lázně Bílá | Zase léto | 11 | hotovo |
 | Nová Ves u Staré Vsi | Zase léto | 9 | hotovo |

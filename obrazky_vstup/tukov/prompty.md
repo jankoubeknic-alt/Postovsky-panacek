@@ -12,10 +12,13 @@ Obec je na trase 4. VI. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 - Telegrafistka Ťuková je stejná jako v Hluchově, obrázek je zkopírovaný.
 - Šest balíků má společný obrázek, liší se jen popisem ve hře.
+- Houbařka na začátku koš nemá, objednala si ho. Proto drží hřiby v rukou a v zástěře.
 
 ## Soubory
 
-Vygeneruj (7): `pozadi.png`, `nevesta.png`, `myslivec.png`, `kuchar.png`, `kozeluh.png`, `sbormistr.png`, `houbarka.png`
+Vygeneruj (1): `houbarka.png`
+
+Už máš vygenerované (6): `pozadi.png`, `nevesta.png`, `myslivec.png`, `kuchar.png`, `kozeluh.png`, `sbormistr.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (7): `telegrafistka.png`, `roze_a.png`, `roze_b.png`, `kure_a.png`, `kure_b.png`, `kos_a.png`, `kos_b.png`
 
@@ -85,5 +88,5 @@ Character: the choirmaster with a baton and a tuning fork, longing for a singing
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: a mushroom woman with a headscarf and an empty basket.
+Character: the mushroom picker, a plump middle-aged countrywoman in a red flowered headscarf, holding three big brown porcini mushrooms awkwardly in her bare hands and in the lifted corner of her apron, one about to slip, looking a little helpless because she has nothing to carry them in. No basket anywhere, no bag, no bowl.
 ```
