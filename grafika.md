@@ -20,6 +20,8 @@ Prompty jsou anglicky, protože ChatGPT podle nich drží styl přesněji. Každ
 
 - Lhotka: hotovo, všech 16 obrázků.
 - Lhotka po roce: hotovo. Nové jsou babka s brýlemi, poštmistrová, poutník a páska, zbytek jsou kopie obrázků ze Lhotky.
+- Poděkování na konci hry: hotovo. Prompt je v `obrazky_vstup/zaver/prompty.md`, obrázek `data/obrazky/dekujeme.webp` (900 × 600) se převádí ručně a zapisuje do `data/hra.csv` (`dekujeme_obrazek`).
+- Všechny obce jsou kreslené (2026-12-07).
 
 ## Další obce
 
@@ -51,7 +53,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Bezvětří | Podzim | 9 | hotovo |
 | Koláčov | Podzim | 8 | hotovo |
 | Mlhov | Podzim | 13 | hotovo |
-| Výlovice | Podzim | 15 | rozpracováno, chybí horni_mala, horni_prazdny, porybny, kupec |
+| Výlovice | Podzim | 15 | hotovo |
 | Hrad Strachov | Podzim | 12 | hotovo |
 | Bludičkov | Podzim | 10 | hotovo |
 | Martinov | Podzim | 13 | hotovo |
@@ -86,7 +88,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Hejrupov | Jaro | 11 | hotovo |
 | Šnekov | Jaro | 13 | hotovo |
 | Floriánov | Jaro | 11 | hotovo |
-| Dolní Zapomněnice | Jaro | 12 | rozpracováno, chybí prsteny |
+| Dolní Zapomněnice | Jaro | 12 | hotovo |
 | Jelení Hráz | Jaro | 10 | hotovo |
 | Jánský Brod | Jaro | 11 | hotovo |
 | Ťukov | Zase léto | 7 | hotovo |

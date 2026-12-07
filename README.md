@@ -44,7 +44,7 @@ Všechno, co hráč vidí, je v tabulkách ve složce `data/`. Dají se upravova
 
 | Soubor | Co obsahuje |
 | --- | --- |
-| `data/hra.csv` | název a úvodní text celé hry |
+| `data/hra.csv` | název a úvodní text celé hry. Klíče `dekujeme_*` jsou stránka s poděkováním po poslední obci (nadpis, text, obrázek v `data/obrazky/`, statistiky a výzva ke sdílení), `odkaz` je adresa, kterou tlačítko Poslat dál sdílí. |
 | `data/etapy.csv` | obce na trase v pořadí odemykání, `pripraveno=ano` je hratelná. Trasa jde podle kalendáře: Lhotka 14. srpna a pak rok dokola, zhruba pět obcí na měsíc. Datum obce je klíč `datum` v jejím `etapa.csv`. |
 | `data/<obec>/etapa.csv` | nastavení obce: startovní karty, cíl, texty úvodu a konce, pozadí, barvy, počítadla, prohra |
 | `data/<obec>/cile.csv` | postavy a předměty ve scéně a jejich pozice v procentech (`x`, `y`) |
@@ -160,6 +160,7 @@ Ve složce `nastroje/` jsou pomocné skripty (potřebují Node.js, Python 3, a p
 - `nastroje/obec.py` je pomocník pro psaní tabulek obce v Pythonu.
 - `python3 nastroje/rod.py` vypíše místa v textech, která můžou určovat pohlaví hráče.
 - `python3 nastroje/sbal.py <složka>` vyrobí sbalenou verzi webu.
+- `python3 nastroje/statistiky.py` přepočítá statistiky na stránce s poděkováním (obce, karty, cíle, reakce a obrázky z ChatGPT) a zapíše je do `data/hra.csv`. Spusť ho po každém převodu obrázků.
 - `python3 nastroje/obrazky.py <obec> <složka>` převede obrázky (třeba PNG z ChatGPT) do obce, viz „Kreslené obrázky“.
 - `python3 nastroje/prompty/gen2.py . podzim zima jaro leto2` vyrobí z modulů `podzim.py`, `zima.py`, `jaro.py` a `leto2.py` soubory `prompty.md`, `kopie.csv`, `mapa.csv` a `vyrez.csv` ve složkách `obrazky_vstup/<obec>/`, zkopíruje sdílené obrázky z jiných obcí a vypíše, co zbývá vygenerovat. Prompty se mění v modulech, ne přímo v `prompty.md`.
 - `hraj_obce.py` hraje proti `http://127.0.0.1:8765/`, jinou adresu nastavíš proměnnou `POSTAK_URL`.

@@ -16,13 +16,11 @@ Obec je na trase 24. X. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (4): `horni_mala.png`, `horni_prazdny.png`, `porybny.png`, `kupec.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (11): `pozadi.png`, `rybnik.png`, `rybnik_tece.png`, `rybnik_vyloveny.png`, `hospodsky.png`, `farar.png`, `cekat.png`, `sit.png`, `kapr.png`, `stika.png`, `lin.png`
+Už máš vygenerované (15): `pozadi.png`, `rybnik.png`, `rybnik_tece.png`, `rybnik_vyloveny.png`, `horni_mala.png`, `horni_prazdny.png`, `porybny.png`, `kupec.png`, `hospodsky.png`, `farar.png`, `cekat.png`, `sit.png`, `kapr.png`, `stika.png`, `lin.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (2): `dopis_kupec.png`, `dopis_farar.png`
-
-Doplní se kopií z jiných obcí, až tam budou hotové (4): `prostredni_mala.png`, `dolni_mala.png`, `prostredni_prazdny.png`, `dolni_prazdny.png`
+Už jsou ve složce, zkopírované z jiných obcí (6): `dopis_kupec.png`, `dopis_farar.png`, `prostredni_mala.png`, `dolni_mala.png`, `prostredni_prazdny.png`, `dolni_prazdny.png`
 
 Prompty jsou jen pro obrázky ke generování.
 

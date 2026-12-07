@@ -19,6 +19,9 @@ for soubor in ('index.html', 'hra.js', 'hra.css'):
 for soubor in sorted(os.listdir(os.path.join(KOREN, 'data'))):
     if soubor.endswith('.csv'):
         shutil.copy(os.path.join(KOREN, 'data', soubor), os.path.join(vystup, 'data'))
+# Obrázky celé hry (data/obrazky/, třeba poděkování na konci) jdou jako soubory.
+if os.path.isdir(os.path.join(KOREN, 'data', 'obrazky')):
+    shutil.copytree(os.path.join(KOREN, 'data', 'obrazky'), os.path.join(vystup, 'data', 'obrazky'))
 TYPY = {'.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg'}
 
 

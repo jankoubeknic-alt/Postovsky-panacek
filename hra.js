@@ -2,7 +2,7 @@
   Pošťák – prototyp karetní adventury pro mobil.
 
   Obsah hry je v tabulkách:
-    data/hra.csv          název a úvod celé hry
+    data/hra.csv          název a úvod celé hry, poděkování na konci trasy (dekujeme_*)
     data/etapy.csv        obce na trase (pořadí = pořadí odemykání)
     data/<obec>/          tabulky jedné obce: etapa.csv, cile.csv, karty.csv, kombinace.csv
     data/<obec>.json      totéž sbalené do jednoho souboru (nastroje/sbal.py), použije se, když složka chybí
@@ -1153,6 +1153,11 @@
     const jmeno = tlacitko(`Jméno: ${jmenoHrace()}`, ukazJmeno, true);
     jmeno.classList.add('tlacitko--male');
     const male = [jmeno, prenos];
+    if (trasaDohrana() && hra.dekujeme_text) {
+      const dekujeme = tlacitko('Poděkování', ukazDekujeme, true);
+      dekujeme.classList.add('tlacitko--male');
+      male.unshift(dekujeme);
+    }
     if (kapitoly.length || pribeh.length) {
       const denik = tlacitko('Deník', ukazDenik, true);
       denik.classList.add('tlacitko--male');
@@ -1327,11 +1332,63 @@
     const tlacitka = [];
     if (dalsi && (dalsi.pripraveno || '').toLowerCase() === 'ano') {
       tlacitka.push(tlacitko(`Další obec: ${dalsi.nazev}`, () => { zavriArch(); spustEtapu(dalsi.id); }));
+    } else if (dalsi) {
+      arch.append(prvek('p', 'arch__statistika', `Další obce na trase se teprve připravují. Příští zastávka: ${dalsi.nazev}.`));
+      tlacitka.push(tlacitko('Na trasu', ukazTrasu));
+    } else if (hra.dekujeme_text) {
+      tlacitka.push(tlacitko('Na závěr', ukazDekujeme), tlacitko('Na trasu', ukazTrasu, true));
     } else {
-      if (dalsi) arch.append(prvek('p', 'arch__statistika', `Další obce na trase se teprve připravují. Příští zastávka: ${dalsi.nazev}.`));
       tlacitka.push(tlacitko('Na trasu', ukazTrasu));
     }
     tlacitka.push(tlacitko('Album', ukazAlbum, true), tlacitko('Hrát znovu', () => { restart(); zavriArch(); ukazUvod(); }, true));
+    arch.append(radaTlacitek(...tlacitka));
+  }
+
+  // Poděkování po poslední obci trasy. Texty a obrázek jsou v hra.csv (dekujeme_nadpis, dekujeme_text, dekujeme_obrazek).
+  const trasaDohrana = () => !!etapy.length && trasa.hotovo.includes(etapy[etapy.length - 1].id);
+
+  function ukazDekujeme() {
+    zavriReakci(true);
+    const arch = otevriArch('arch--dekujeme', { zavritKlepnutim: true });
+    const razitko = () => {
+      const r = prvek('div', 'razitko');
+      r.setAttribute('aria-hidden', 'true');
+      r.append(prvek('span', 'razitko__obec', (hra.nazev || '').toUpperCase()), prvek('span', 'razitko__hlavni', 'DĚKUJEME'), prvek('span', 'razitko__datum', '♥'));
+      return r;
+    };
+    if (hra.dekujeme_obrazek) {
+      const obrazek = prvek('img', 'dekujeme__obrazek');
+      obrazek.alt = '';
+      obrazek.addEventListener('error', () => obrazek.replaceWith(razitko()));
+      obrazek.src = DATA + hra.dekujeme_obrazek;
+      arch.append(obrazek);
+    } else {
+      arch.append(razitko());
+    }
+    const n = trasa.hotovo.length;
+    const objevy = etapy.reduce((soucet, e) => soucet + (precti(klicAlba(e.id)) || []).length, 0);
+    arch.append(prvek('h1', '', hra.dekujeme_nadpis || 'Děkujeme!'), ...odstavce(hra.dekujeme_text),
+      prvek('p', 'arch__statistika', `Pošta doručená do ${n} ${sklonuj(n, 'obce', 'obcí', 'obcí')}, v albech ${objevy} ${sklonuj(objevy, 'objevená reakce', 'objevené reakce', 'objevených reakcí')}.`));
+    if (hra.dekujeme_statistiky) arch.append(prvek('p', 'arch__statistika', hra.dekujeme_statistiky));
+    if (hra.dekujeme_sdilej) arch.append(prvek('p', 'dekujeme__sdilej', hra.dekujeme_sdilej));
+    const tlacitka = [];
+    const odkaz = hra.odkaz || location.href.split('#')[0];
+    if (hra.dekujeme_sdilej) {
+      const poslat = tlacitko('Poslat dál', async () => {
+        const data = { title: hra.nazev, text: `${hra.nazev}: ${hra.podtitul}`, url: odkaz };
+        try {
+          if (navigator.share) { await navigator.share(data); return; }
+          await navigator.clipboard.writeText(odkaz);
+          poslat.textContent = 'Odkaz je zkopírovaný';
+        } catch (e) {
+          if (e?.name === 'AbortError') return;
+          if (!arch.querySelector('.dekujeme__odkaz')) arch.insertBefore(prvek('p', 'dekujeme__odkaz', odkaz), poslat.parentElement);
+        }
+      });
+      tlacitka.push(poslat);
+    }
+    tlacitka.push(tlacitko('Na trasu', ukazTrasu, tlacitka.length > 0));
+    if (kapitoly.length || pribeh.length) tlacitka.push(tlacitko('Deník', ukazDenik, true));
     arch.append(radaTlacitek(...tlacitka));
   }
 

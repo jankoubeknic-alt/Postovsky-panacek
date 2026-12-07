@@ -2,12 +2,12 @@
 # soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
 druh;id;ikona;soubor
 pozadi;;;obrazky/pozadi.webp
-vrstva;dolni_mala;;-
-vrstva;dolni_prazdny;;-
-vrstva;horni_mala;;-
-vrstva;horni_prazdny;;-
-vrstva;prostredni_mala;;-
-vrstva;prostredni_prazdny;;-
+vrstva;dolni_mala;;obrazky/dolni_mala.webp
+vrstva;dolni_prazdny;;obrazky/dolni_prazdny.webp
+vrstva;horni_mala;;obrazky/horni_mala.webp
+vrstva;horni_prazdny;;obrazky/horni_prazdny.webp
+vrstva;prostredni_mala;;obrazky/prostredni_mala.webp
+vrstva;prostredni_prazdny;;obrazky/prostredni_prazdny.webp
 cil;cekat;;obrazky/cekat.webp
 cil;dolni;;obrazky/rybnik.webp
 cil;dolni;🌊;obrazky/rybnik_tece.webp

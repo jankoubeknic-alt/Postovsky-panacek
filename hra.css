@@ -518,6 +518,13 @@ button { font: inherit; color: inherit; }
 .arch .arch__statistika { font-size: 15px; color: var(--sediva); }
 .arch--uvod h1, .arch--konec h1 { padding-right: 96px; }
 .arch--konec .razitko { top: 16px; right: 16px; }
+.arch--dekujeme { text-align: center; }
+.arch--dekujeme .dekujeme__obrazek { display: block; width: calc(100% + 44px); max-width: none; margin: -24px -22px 18px; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px 6px 0 0; }
+.arch--dekujeme .razitko { position: relative; top: auto; right: auto; margin: 4px auto 18px; }
+.arch--dekujeme h1 { margin-bottom: 14px; }
+.arch--dekujeme .tlacitka { justify-content: center; }
+.arch--dekujeme .dekujeme__sdilej { margin-top: 18px; font-style: italic; }
+.arch--dekujeme .dekujeme__odkaz { font-size: 15px; overflow-wrap: anywhere; user-select: all; }
 
 .postmark { position: absolute; top: 14px; right: 14px; width: 86px; color: var(--razitko); transform: rotate(12deg); opacity: .85; }
 .postmark svg { display: block; width: 100%; }

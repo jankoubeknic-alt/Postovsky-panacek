@@ -10,9 +10,9 @@ Obec je na trase 9. V. Postup je stejný jako u Lhotky a podrobně je popsaný v
 
 ## Soubory
 
-Vygeneruj (1): `prsteny.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (12): `pozadi.png`, `zvon.png`, `mlynar.png`, `farar.png`, `zenich.png`, `nevesta.png`, `nevesta_zavoj.png`, `babka.png`, `zavoj.png`, `oznameni.png`, `cedulka_farar.png`, `kapesnik.png`
+Už máš vygenerované (13): `pozadi.png`, `zvon.png`, `mlynar.png`, `farar.png`, `zenich.png`, `nevesta.png`, `nevesta_zavoj.png`, `babka.png`, `zavoj.png`, `oznameni.png`, `cedulka_farar.png`, `kapesnik.png`, `prsteny.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (1): `dopis.png`
 

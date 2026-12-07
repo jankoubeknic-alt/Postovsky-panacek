@@ -2,3 +2,9 @@ klic;hodnota
 nazev;Pošťák
 podtitul;Pochůzka po okrese
 uvod;Nastupuješ na okresní poštu. Každá obec má své lidi, své zvyky a svůj problém, který bez pošty nikdo nevyřeší.|Doruč všechno, co máš v brašně, a vydej se do další obce.
+dekujeme_nadpis;Děkujeme, {osloveni}!
+dekujeme_text;Celý rok na trase je za tebou. Od léta přes podzim, zimu a jaro až zpátky do Lhotky, kde to všechno začalo. Brašna je prázdná a v každé obci na tebe někdo s úsměvem vzpomíná.|Děkujeme za každou doručenou zásilku, za každý pokus na nesprávné adrese i za trpělivost s výhybkami, zvony a rybníky. Bez tebe by se tu nikdo nic nedozvěděl.|Ať ti na každé cestě svítí lucerna a v brašně nosíš jen dobré zprávy.
+dekujeme_obrazek;obrazky/dekujeme.webp
+dekujeme_sdilej;Jestli se ti hra líbila, pošli ji dál. Kamarádům, babičce, sousedům nebo kolegům z pošty.
+odkaz;https://jankoubeknic-alt.github.io/Postovsky-panacek/
+dekujeme_statistiky;Na trase je 62 obcí, 399 zásilek a věcí, 509 lidí a míst a 3 600 reakcí. ChatGPT pro hru namaloval 837 obrázků a 803 z nich ve hře zůstalo.
