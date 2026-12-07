@@ -86,7 +86,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Hejrupov | Jaro | 11 | hotovo |
 | Šnekov | Jaro | 13 | hotovo |
 | Floriánov | Jaro | 11 | hotovo |
-| Dolní Zapomněnice | Jaro | 12 | prompty připravené |
+| Dolní Zapomněnice | Jaro | 12 | rozpracováno, chybí prsteny |
 | Jelení Hráz | Jaro | 10 | hotovo |
 | Jánský Brod | Jaro | 11 | hotovo |
 | Ťukov | Zase léto | 7 | hotovo |

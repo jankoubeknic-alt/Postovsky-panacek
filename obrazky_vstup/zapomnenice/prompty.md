@@ -10,9 +10,11 @@ Obec je na trase 9. V. Postup je stejný jako u Lhotky a podrobně je popsaný v
 
 ## Soubory
 
-Vygeneruj (12): `pozadi.png`, `zvon.png`, `mlynar.png`, `farar.png`, `zenich.png`, `nevesta.png`, `nevesta_zavoj.png`, `babka.png`, `zavoj.png`, `oznameni.png`, `cedulka_farar.png`, `kapesnik.png`
+Vygeneruj (1): `prsteny.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (2): `prsteny.png`, `dopis.png`
+Už máš vygenerované (12): `pozadi.png`, `zvon.png`, `mlynar.png`, `farar.png`, `zenich.png`, `nevesta.png`, `nevesta_zavoj.png`, `babka.png`, `zavoj.png`, `oznameni.png`, `cedulka_farar.png`, `kapesnik.png`
+
+Už jsou ve složce, zkopírované z jiných obcí (1): `dopis.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -128,4 +130,13 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a white handkerchief with a knot tied in one corner.
+```
+
+### prsteny.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a small open ring box lined with dark red velvet, holding two plain matching gold wedding bands side by side, with a small blank paper label tied to the lid. Exactly two rings, no gemstones.
 ```

@@ -253,7 +253,8 @@ Layout: at about 19 % in the centre a wooden bell tower; at about 40 % on the le
   ('oznameni', 'V', 'a small wedding announcement card with a drawn photo of a couple, no letters.'),
   ('cedulka_farar', 'V', 'a small wooden name tag on a string, blank.'),
   ('kapesnik', 'V', 'a white handkerchief with a knot tied in one corner.'),
- ], copy={'prsteny': PRSTEN, 'dopis': OBALKA},
+  ('prsteny', 'V', 'a small open ring box lined with dark red velvet, holding two plain matching gold wedding bands side by side, with a small blank paper label tied to the lid. Exactly two rings, no gemstones.'),
+ ], copy={'dopis': OBALKA},
  mapa=[('cedulka_farar.png', 'karta', 'cedulka_mlynar', ''), ('nevesta_zavoj.png', 'cil', 'nevesta', '👰')]),
 
 O('jelenihraz', [
