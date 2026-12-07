@@ -15,7 +15,9 @@ Obec je na trase 30. XI. Postup je stejný jako u Lhotky a podrobně je popsaný
 
 ## Soubory
 
-Vygeneruj (14): `pozadi.png`, `hreben.png`, `posta.png`, `vnuk.png`, `babka.png`, `meteorolog.png`, `chatar.png`, `stezka.png`, `lanovka.png`, `baterie.png`, `sneznice.png`, `pohledy.png`, `perina.png`, `mourek.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (14): `pozadi.png`, `hreben.png`, `posta.png`, `vnuk.png`, `babka.png`, `meteorolog.png`, `chatar.png`, `stezka.png`, `lanovka.png`, `baterie.png`, `sneznice.png`, `pohledy.png`, `perina.png`, `mourek.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (2): `dopis.png`, `noviny.png`
 
@@ -114,7 +116,7 @@ Object: a small red cable-car cabin hanging on a steel wire over snowy trees.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
-Object: a small heavy wooden crate of old radio batteries.
+Object: a small sturdy wooden crate with rope handles, packed tightly with six big old-fashioned dry-cell batteries for a radio transmitter, standing upright side by side: each one a tall square block in a plain dark-brown cardboard casing with two brass screw terminals with knurled nuts on its top, straw packing between them. Not modern round AA batteries, no button tops, no shiny metal jackets, no stripes, no lettering.
 ```
 
 ### sneznice.png
@@ -141,7 +143,7 @@ Object: a bundle of picture postcards tied with string.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
-Object: a fluffy white feather duvet, folded, puffy like a snowdrift.
+Object: a grandmother's big old-fashioned feather duvet in a red-and-white checked cotton cover, rolled up into a fat bundle and tied around twice with rough string for carrying, so overstuffed with feathers that it bulges up between the strings like a snowdrift, one small white feather peeking out of a seam. A real heavy bed cover with soft natural folds, not a pillow, not a cushion, not quilted in squares.
 ```
 
 ### mourek.png

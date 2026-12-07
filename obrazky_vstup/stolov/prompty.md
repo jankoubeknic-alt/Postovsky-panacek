@@ -14,9 +14,11 @@ Obec je na trase 11. III. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (14): `pozadi.png`, `dul.png`, `zvonec.png`, `jet.png`, `strojnik.png`, `havirka.png`, `rubac.png`, `vozac.png`, `stajger.png`, `kahan.png`, `permonik.png`, `svacina.png`, `varovani.png`, `dopis_permonik.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_rubac.png`, `dopis_stajger.png`, `chleba.png`, `vrbuv_dopis.png`
+Už máš vygenerované (15): `pozadi.png`, `dul.png`, `zvonec.png`, `jet.png`, `strojnik.png`, `havirka.png`, `rubac.png`, `vozac.png`, `stajger.png`, `kahan.png`, `permonik.png`, `svacina.png`, `varovani.png`, `chleba.png`, `dopis_permonik.png`
+
+Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_rubac.png`, `dopis_stajger.png`, `vrbuv_dopis.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -120,7 +122,7 @@ Object: an old miner's oil lamp with a small flame.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Centred composition, the whole figure or group inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: a tiny mine goblin (permoník) with a long grey beard, a red hood, a tiny pickaxe and a lantern, glowing eyes in the dark.
+Character: a tiny mine goblin (permoník), a little old man with a long grey beard, a red pointed hood and a dusty brown miner's smock, a tiny pickaxe over his shoulder, two glowing bright green eyes. He lives in the dark: no lantern, no lamp, no candle, no light in his hands.
 ```
 
 ## Zásilky a věci
@@ -141,6 +143,15 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
 Object: a small crumpled scrap of paper with crooked scratches, smudged with ore dust, no readable letters.
+```
+
+### chleba.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
+One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
+Object: a broken-off chunk of a round rustic rye loaf, the torn side showing the soft crumb, a few crumbs next to it. Only a piece, not a whole loaf.
 ```
 
 ### dopis_permonik.png

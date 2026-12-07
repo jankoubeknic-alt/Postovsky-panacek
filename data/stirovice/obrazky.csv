@@ -1,0 +1,37 @@
+# Kreslené obrázky obce. druh: pozadi, vrstva, cil, karta. ikona: jen u cíle, obrázek pro změněnou ikonu.
+# soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
+druh;id;ikona;soubor
+pozadi;;;obrazky/pozadi.webp
+cil;babicka;;obrazky/babicka.webp
+cil;hajny;;obrazky/hajny.webp
+cil;jirik;;obrazky/jirik.webp
+cil;k1;;obrazky/k1.webp
+cil;k1;🦂;obrazky/stir.webp
+cil;k1;🪨;obrazky/k1.webp
+cil;k2;;obrazky/k1.webp
+cil;k2;🐍;obrazky/uzovka.webp
+cil;k2;🪨;obrazky/k1.webp
+cil;k3;;obrazky/k1.webp
+cil;k3;🐸;obrazky/ropucha.webp
+cil;k3;🪨;obrazky/k1.webp
+cil;k4;;obrazky/k1.webp
+cil;k4;🦎;obrazky/jesterka.webp
+cil;k4;🪨;obrazky/k1.webp
+cil;k5;;obrazky/k1.webp
+cil;k5;🐍;obrazky/uzovka.webp
+cil;k5;🪨;obrazky/k1.webp
+cil;k6;;obrazky/k1.webp
+cil;k6;🦂;obrazky/stir.webp
+cil;k6;🪨;obrazky/k1.webp
+cil;k7;;obrazky/k1.webp
+cil;k7;🦎;obrazky/jesterka.webp
+cil;k7;🪨;obrazky/k1.webp
+cil;k8;;obrazky/k1.webp
+cil;k8;🐸;obrazky/ropucha.webp
+cil;k8;🪨;obrazky/k1.webp
+cil;kostelnik;;obrazky/kostelnik.webp
+karta;dopis_babicka;;obrazky/dopis_babicka.webp
+karta;dymka;;obrazky/dymka.webp
+karta;klic;;obrazky/klic.webp
+karta;provazek;;obrazky/provazek.webp
+karta;prsten;;obrazky/prsten.webp

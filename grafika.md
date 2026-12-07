@@ -57,7 +57,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Martinov | Podzim | 13 | hotovo |
 | Faustův dům | Podzim | 10 | hotovo |
 | Hodinov | Podzim | 10 | hotovo |
-| Sněžná | Podzim | 14 | prompty připravené |
+| Sněžná | Podzim | 14 | hotovo |
 | Barborov | Zima | 11 | hotovo |
 | Mikulášov | Zima | 12 | hotovo |
 | Lucín | Zima | 10 | hotovo |
@@ -76,13 +76,13 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Pošta o půlnoci | Zima | 15 | hotovo |
 | Razítkov | Jaro | 12 | hotovo |
 | Holubník | Jaro | 16 | hotovo |
-| Štolov | Jaro | 14 | prompty připravené |
+| Štolov | Jaro | 14 | hotovo |
 | Loutkov nad Nití | Jaro | 11 | hotovo |
 | Straky nad Blýskavou | Jaro | 8 | prompty připravené |
 | Lhářov | Jaro | 12 | hotovo |
 | Pomlázkov | Jaro | 17 | hotovo |
 | Brodek | Jaro | 10 | hotovo |
-| Štírovice | Jaro | 12 | prompty připravené |
+| Štírovice | Jaro | 12 | hotovo |
 | Hejrupov | Jaro | 11 | hotovo |
 | Šnekov | Jaro | 13 | hotovo |
 | Floriánov | Jaro | 11 | hotovo |
