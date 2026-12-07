@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Prohlídka s turisty v kreslené scéně: podlaha kaple. Stín, cedulka na tyčce průvodkyně a pět turistů. -->
+  <ellipse cx="222" cy="159" rx="36" ry="3.2" fill="#3A2A1C" opacity=".22"/>
+  <g stroke="#4A3626" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">
+    <line x1="198" y1="135" x2="198" y2="144" fill="none"/>
+    <rect x="188" y="124" width="68" height="11" rx="2.5" fill="#F4EBD3"/>
+  </g>
+  <text x="222" y="132" font-family="Georgia, serif" font-size="6.6" font-weight="700" fill="#7A2A2A" text-anchor="middle" letter-spacing=".4">PROHLÍDKA</text>
+  <g stroke="#4A3626" stroke-width="1" stroke-linejoin="round">
+    <path d="M193.4 159 L193.4 151 Q193.4 146.6 198 146.6 Q202.6 146.6 202.6 151 L202.6 159 Z" fill="#D9783F"/>
+    <circle cx="198" cy="142.4" r="4" fill="#F1C9A2"/>
+  </g>
+  <path d="M199.2 149 Q201 153 200.6 157" fill="none" stroke="#B85F2C" stroke-width="1" opacity=".7"/>
+  <g stroke="#4A3626" stroke-width="1" stroke-linejoin="round">
+    <path d="M205.4 160 L205.4 152 Q205.4 147.6 210 147.6 Q214.6 147.6 214.6 152 L214.6 160 Z" fill="#5A82C2"/>
+    <circle cx="210" cy="143.4" r="4" fill="#F1C9A2"/>
+    <path d="M204.6 141.2 L215.4 141.2 L213.4 137.4 L206.6 137.4 Z" fill="#E9DDB8"/>
+  </g>
+  <path d="M211.2 150 Q213 154 212.6 158" fill="none" stroke="#3F639E" stroke-width="1" opacity=".7"/>
+  <g stroke="#4A3626" stroke-width="1" stroke-linejoin="round">
+    <path d="M217.4 159 L217.4 151 Q217.4 146.6 222 146.6 Q226.6 146.6 226.6 151 L226.6 159 Z" fill="#E3C255"/>
+    <circle cx="222" cy="142.4" r="4" fill="#F1C9A2"/>
+  </g>
+  <path d="M223.2 149 Q225 153 224.6 157" fill="none" stroke="#C29F35" stroke-width="1" opacity=".7"/>
+  <g stroke="#4A3626" stroke-width="1" stroke-linejoin="round">
+    <path d="M229.4 160 L229.4 152 Q229.4 147.6 234 147.6 Q238.6 147.6 238.6 152 L238.6 160 Z" fill="#6FA35F"/>
+    <circle cx="234" cy="143.4" r="4" fill="#F1C9A2"/>
+    <rect x="231.4" y="151" width="5.2" height="3.8" rx=".8" fill="#3E3E44"/>
+  </g>
+  <path d="M235.2 150 Q237 154 236.6 158" fill="none" stroke="#4F8042" stroke-width="1" opacity=".7"/>
+  <g stroke="#4A3626" stroke-width="1" stroke-linejoin="round">
+    <path d="M241.4 159 L241.4 151 Q241.4 146.6 246 146.6 Q250.6 146.6 250.6 151 L250.6 159 Z" fill="#C9577F"/>
+    <circle cx="246" cy="142.4" r="4" fill="#F1C9A2"/>
+  </g>
+  <path d="M247.2 149 Q249 153 248.6 157" fill="none" stroke="#A63F63" stroke-width="1" opacity=".7"/>
+</svg>

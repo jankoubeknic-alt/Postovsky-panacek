@@ -8,11 +8,17 @@ Obec je na trase 31. X. Postup je stejný jako u Lhotky a podrobně je popsaný 
    Pokud tu soubor s tímhle jménem už leží, nepřepisuj ho. Je to obrázek zkopírovaný z jiné obce.
 4. Napiš mi. Převedu je, otestuju a pushnu. Nemusí být všechny najednou, chybějící zůstanou jako emoji.
 
+## Poznámky k obci
+
+- Na začátku má rytířovu hlavu kocour. Rytíř je proto bez hlavy a kocour drží hlavu v tlapkách. Rytíř s hlavou v podpaží a kocour bez hlavy jsou obrázky pro pozdější stav.
+
 ## Soubory
 
-Vygeneruj (10): `pozadi.png`, `rytir.png`, `kastelan.png`, `sova.png`, `kostlivec.png`, `belidlo.png`, `dopis_teta.png`, `retezy.png`, `hracka.png`, `hlava.png`
+Vygeneruj (2): `rytir.png`, `kocour.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_urad.png`, `vrbuv_dopis.png`, `bilapani.png`, `kocour.png`
+Už máš vygenerované (10): `pozadi.png`, `rytir_hlava.png`, `kastelan.png`, `sova.png`, `kostlivec.png`, `belidlo.png`, `dopis_teta.png`, `retezy.png`, `hracka.png`, `hlava.png`
+
+Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_urad.png`, `vrbuv_dopis.png`, `bilapani.png`, `kocour_volny.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -30,6 +36,15 @@ No people and no animals anywhere. Keep the top and bottom edges calm, they will
 ## Postavy a místa
 
 ### rytir.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Character: a shy headless knight in shining silver armour with a red tabard showing a white lion and a red cape, groping around with both arms stretched out in front of him like a blind man, only the empty round neck opening of his armour on top. No head anywhere: no head under his arm, no helmet in his hands, nothing above his shoulders.
+```
+
+### rytir_hlava.png
 
 ```
 Create a square image (1:1).
@@ -54,6 +69,15 @@ Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
 Character: Hůhů, a round brown owl with big amber eyes and ear tufts.
+```
+
+### kocour.png
+
+```
+Create a square image (1:1).
+Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
+Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
+Character: Šmouha, a sleek black cat with yellow eyes and a red leather collar with a little golden bell, very pleased with himself, hugging a knight's head between his front paws like a ball: a small blushing head with a brown moustache in a silver helmet with the visor up and a red plume.
 ```
 
 ### kostlivec.png

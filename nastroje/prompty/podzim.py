@@ -148,16 +148,20 @@ O('strachov', [
 - at about 73 % on the left, a vaulted cellar with barrels and cobwebs;
 - at about 73 % on the right, the castle gate with a drawbridge.
 Cosy rather than scary."""),
-  ('rytir', 'P', 'a shy headless knight in old armour, holding his helmeted head under his arm, the head blushing.'),
+  ('rytir', 'P', 'a shy headless knight in shining silver armour with a red tabard showing a white lion and a red cape, groping around with both arms stretched out in front of him like a blind man, only the empty round neck opening of his armour on top. No head anywhere: no head under his arm, no helmet in his hands, nothing above his shoulders.'),
+  ('rytir_hlava', 'P', 'a shy headless knight in old armour, holding his helmeted head under his arm, the head blushing.'),
   ('kastelan', 'P', 'Klíčník the castellan, a bearded man in a green velvet jacket with a huge ring of keys, kind and nervous.'),
   ('sova', 'P', 'Hůhů, a round brown owl with big amber eyes and ear tufts.'),
+  ('kocour', 'P', 'Šmouha, a sleek black cat with yellow eyes and a red leather collar with a little golden bell, very pleased with himself, hugging a knight\'s head between his front paws like a ball: a small blushing head with a brown moustache in a silver helmet with the visor up and a red plume.'),
   ('kostlivec', 'F', 'a friendly shy skeleton sitting on a barrel, covering his face with bony hands.'),
   ('belidlo', 'V', 'a cardboard box of washing powder for ghosts, with little sparkles and a picture of a shining white sheet, no letters.'),
   ('dopis_teta', 'V', 'a pale grey-blue envelope with a tartan-patterned stamp, glowing faintly.'),
   ('retezy', 'V', 'a heavy bundle of new iron chains tied with string.'),
   ('hracka', 'V', 'a grey plush toy mouse on a string.'),
   ('hlava', 'V', 'a knight\'s head in a helmet with the visor up, winking and blushing.'),
- ], copy={'dopis_urad': LISTINA, 'vrbuv_dopis': VRBA, 'bilapani': 'hodinov/pani.png', 'kocour': 'kamenice/kocka.png'}),
+ ], copy={'dopis_urad': LISTINA, 'vrbuv_dopis': VRBA, 'bilapani': 'hodinov/pani.png', 'kocour_volny': 'kamenice/kocka.png'},
+ mapa=[('rytir_hlava.png', 'cil', 'rytir', '⚔️'), ('kocour_volny.png', 'cil', 'kocour', '🐈')],
+ notes=['Na začátku má rytířovu hlavu kocour. Rytíř je proto bez hlavy a kocour drží hlavu v tlapkách. Rytíř s hlavou v podpaží a kocour bez hlavy jsou obrázky pro pozdější stav.']),
 
 O('bludickov', [
   ('pozadi', 'S', """Scene: the marshes behind Bludičkov on an autumn evening, seen from slightly above. Dark pools, tufts of grass, peat and mist, a few birches. In the middle (about 57 %) an old pollard willow over a pool. Far away on the horizon at the top, the warm light of a lonely cottage window.
