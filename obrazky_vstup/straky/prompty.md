@@ -14,9 +14,13 @@ Obec je na trase 19. III. Postup je stejný jako u Lhotky a podrobně je popsan�
 
 ## Soubory
 
-Vygeneruj (9): `pozadi.png`, `vez.png`, `vez_prazdna.png`, `kostelnik.png`, `hostinska.png`, `ucitel.png`, `straka.png`, `lzicky.png`, `poklad.png`
+Vygeneruj (1): `poklad.png`
 
-Už jsou ve složce, zkopírované z jiných obcí (3): `brejle.png`, `dopis.png`, `zebrik.png`
+Už máš vygenerované (8): `pozadi.png`, `vez.png`, `vez_prazdna.png`, `kostelnik.png`, `hostinska.png`, `ucitel.png`, `straka.png`, `lzicky.png`
+
+Už jsou ve složce, zkopírované z jiných obcí (2): `dopis.png`, `zebrik.png`
+
+Doplní se kopií z jiných obcí, až tam budou hotové (1): `brejle.png`
 
 Prompty jsou jen pro obrázky ke generování.
 
@@ -104,5 +108,5 @@ Object: six new shiny silver teaspoons tied with a ribbon.
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour. Not photorealistic, not 3D. No text, no letters, no numbers, no signature, no frame.
 One single object, centred, seen slightly from above, filling about 70 % of the picture, plain flat off-white background (#F2F3EC), a small soft shadow under it, nothing else.
-Object: a small heap of shiny things: thimbles, a bicycle bell, three rings, an old key and a teaspoon.
+Object: a small heap of shiny things from a magpie nest, with a few twigs among them: two thimbles, a round bicycle bell, exactly three finger rings (a plain gold band, a silver band and a gold ring with a red stone), an old iron key and a small old teaspoon.
 ```

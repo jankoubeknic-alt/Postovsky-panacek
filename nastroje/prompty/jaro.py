@@ -74,7 +74,8 @@ Layout: at about 37 % on the left a carpenter\'s house; at about 37 % on the rig
   ('budik', 'V', 'a big tin alarm clock with two bells.'),
   ('hadice', 'V', 'a rolled canvas fire hose with a brass nozzle.'),
   ('doporuceny', 'V', 'a registered letter: a cream envelope with a small red-bordered registered-mail label, a red wax seal and a string tied around it, no readable letters.'),
- ], copy={'bryle': BRILE, 'noty': NOTY},
+  ('bryle', 'V', 'a pair of brand-new round reading glasses with thin shiny gold rims, both temple arms whole and neatly folded, sparkling clean lenses, lying on a small open dark-blue spectacle case lined with velvet. Nothing broken.'),
+ ], copy={'noty': NOTY},
  notes=['Marionety jsou vlastní postavičky. Nesmí připomínat žádné známé divadelní loutky (žádné velké uši ani frak).']),
 
 O('straky', [
@@ -88,8 +89,8 @@ No bird nest and no birds anywhere in the picture."""),
   ('ucitel', 'P', 'the teacher, squinting without his glasses, a piece of chalk in his hand.'),
   ('straka', 'F', 'a cheeky magpie sitting on a fence with a shiny spoon in its beak.'),
   ('lzicky', 'V', 'six new shiny silver teaspoons tied with a ribbon.'),
-  ('poklad', 'V', 'a small heap of shiny things: thimbles, a bicycle bell, three rings, an old key and a teaspoon.'),
- ], copy={'brejle': BRILE, 'dopis': OBALKA, 'zebrik': ZEBRIK},
+  ('poklad', 'V', 'a small heap of shiny things from a magpie nest, with a few twigs among them: two thimbles, a round bicycle bell, exactly three finger rings (a plain gold band, a silver band and a gold ring with a red stone), an old iron key and a small old teaspoon.'),
+ ], copy={'brejle': 'loutkov/bryle.png', 'dopis': OBALKA, 'zebrik': ZEBRIK},
  mapa=[('vez_prazdna.png', 'cil', 'vez', '🔔')],
  notes=['Hnízdo je jen v medailonu věže, ve scéně žádné není. Po sundání hnízda ukáže medailon věž bez hnízda se strakou na kříži.']),
 

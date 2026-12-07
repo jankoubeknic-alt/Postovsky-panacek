@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- V hnízdě jsou tvoje věci: třpyt na horním okraji medailonu věže (kreslená scéna, věž je na 50;14) -->
+  <style>.t { animation: trpyt 1.2s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; } .t2 { animation-delay: .6s; } @keyframes trpyt { to { opacity: .25; transform: scale(.6); } } @media (prefers-reduced-motion: reduce) { .t { animation: none; } }</style>
+  <g fill="#F6D86A" stroke="#5A4632" stroke-width="1" stroke-linejoin="round">
+    <path class="t" d="M174 22l3.4 9 9 3.4-9 3.4-3.4 9-3.4-9-9-3.4 9-3.4z"/>
+    <path class="t t2" d="M188 40l2 5.2 5.2 2-5.2 2-2 5.2-2-5.2-5.2-2 5.2-2z"/>
+  </g>
+</svg>

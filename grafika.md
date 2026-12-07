@@ -77,8 +77,8 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Razítkov | Jaro | 12 | hotovo |
 | Holubník | Jaro | 16 | hotovo |
 | Štolov | Jaro | 14 | hotovo |
-| Loutkov nad Nití | Jaro | 11 | hotovo |
-| Straky nad Blýskavou | Jaro | 9 | prompty připravené |
+| Loutkov nad Nití | Jaro | 12 | rozpracováno, chybí nové brýle (sdílené se Strakami, zatím rozbité z Lhotky) |
+| Straky nad Blýskavou | Jaro | 9 | rozpracováno, chybí lesklé věci a nové brýle z Loutkova (zatím staré obrázky) |
 | Lhářov | Jaro | 12 | hotovo |
 | Pomlázkov | Jaro | 17 | hotovo |
 | Brodek | Jaro | 10 | hotovo |
