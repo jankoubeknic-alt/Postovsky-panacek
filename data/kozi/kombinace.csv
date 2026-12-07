@@ -19,8 +19,8 @@ karta;cil;podminka;vyraz;text;efekt
 ?;urna;;🗳️;Volební urna. Na víku jsou otisky kozích zubů.;
 ?;sedlak;sedlak_vi;😠;Sedlák Kmoch zatíná pěsti. „Můj vlastní jetel mi sliboval! Z mého pole!“;
 ?;sedlak;;👨‍🌾;Sedlák Kmoch oprašuje sníh ze zelí. „Volím Bořka. Slíbil mi pytel jetele. Divné je, že mi z pole zrovna zmizelo třicet pytlů.“;
-?;babka;babka_vi;👵;Babka Vrbová si prohlíží leták. „Koza Róza. Ta mi loni snědla záclony. Ale aspoň poctivě.“;
-?;babka;;👵;Babka Vrbová sedí na lavičce a plete. „Cože? Volby? Za mých časů se volili lidi!“;
+?;babka;babka_vi;👵;Babka Kmínková si prohlíží leták. „Koza Róza. Ta mi loni snědla záclony. Ale aspoň poctivě.“;
+?;babka;;👵;Babka Kmínková sedí na lavičce a plete. „Cože? Volby? Za mých časů se volili lidi!“;
 napoveda;*;!sedlak_vi;💡;Sedlák volí Bořka kvůli jeteli. Neměl by vidět, za co ten jetel Bořek ještě nezaplatil? Fakturu Bořkovi zatím nedávej, sní ji.;
 napoveda;*;!plakat_doruceno;💡;Babka ani neví, koho volit. Doruč jí leták.;
 napoveda;*;!hlas_s_urna @listek_s;💡;Sedlák už ví, jak to s jetelem bylo. Dej mu volební lístek.;
@@ -47,7 +47,7 @@ plakat;babka;;🤓;Babka si leták přidrží u nosu. „Róza: Nic se nezmění
 plakat;sedlak;;👨‍🌾;„Jetel pro všechny! Hm. A odkud ho asi vezme?“;
 plakat;borek;;🐏;Bořek si leták prohlédne, snědne roh s Rózou a zbytek ti vrátí.;
 plakat;roza;;🐐;Róza snědne roh s Bořkem a zbytek ti spokojeně vrátí.;
-plakat;ucitel;;👨‍🏫;„Leták je pro babku Vrbovou. Jinak neví, že jsou volby.“;
+plakat;ucitel;;👨‍🏫;„Leták je pro babku Kmínkovou. Jinak neví, že jsou volby.“;
 zeli;borek;;😋;Bořek uvidí zelí, seskočí z bedny a zaboří do něj hlavu. Na urnu úplně zapomene.;-zeli borek_zere ikona:borek:😋
 zeli;roza;;🐐;Róza zelí odmítne. „Méé.“ Úplatky od pošty nebere.;
 zeli;ucitel;;👨‍🏫;„Zelí? To pro Bořka. Jinak tu urnu nikdo neodevzdá.“;

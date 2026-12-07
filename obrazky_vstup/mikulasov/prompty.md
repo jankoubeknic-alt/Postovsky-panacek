@@ -118,7 +118,7 @@ Character: Pepík, a boy of about eight in a woolly hat, brave but a little scar
 Create a square image (1:1).
 Style: hand-painted picture-book illustration for a cozy mobile card game, gouache and watercolour on textured paper, soft dark-brown ink outlines, warm summer palette (ochre, brick red, sage green, cream, sky blue), rounded friendly shapes, gentle humour, a small Czech village around 1930. Not photorealistic, not 3D, not anime. No text, no letters, no numbers, no signature, no frame.
 Head-and-shoulders portrait facing the viewer, centred, the whole head inside the central circle of the picture (it will be cut into a circle). Plain flat off-white background (#F2F3EC), no scenery.
-Character: Pepík's mum, a plump woman with curly hair and a flowered apron.
+Character: Pepík's mum, a plump woman of about forty with straight fair hair tied back under a small white kerchief, round wire glasses, a flowered apron and a wooden spoon in her hand. Not curly hair, not dark hair.
 ```
 
 ## Zásilky a věci

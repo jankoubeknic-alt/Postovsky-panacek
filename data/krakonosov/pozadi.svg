@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
-  <!-- Zástupné pozadí Krakonošova: nahoře hory, vlevo chaloupka kořenářky, vpravo statek, vlevo les s houbařem,
+  <!-- Zástupné pozadí Krakonošova: nahoře hory, vlevo chaloupka bylinkářky, vpravo statek, vlevo les s houbařem,
        vpravo milíř, uprostřed cesta s poutníkem, dole pekárna a hospoda. -->
   <rect width="300" height="400" fill="#C9D4DC"/>
   <path d="M0 110L60 40L110 90L170 20L230 80L300 30V140H0Z" fill="#7A8A8A"/>
   <path d="M150 34L170 20L188 38L176 36L170 30L160 38Z" fill="#F4F6F8"/>
   <path d="M0 130C90 120 210 126 300 118V400H0Z" fill="#9FB386"/>
-  <!-- chaloupka kořenářky -->
+  <!-- chaloupka bylinkářky -->
   <rect x="6" y="104" width="76" height="46" fill="#C9A77A"/>
   <path d="M0 106L44 82L88 106Z" fill="#5E7A4A"/>
   <!-- statek -->

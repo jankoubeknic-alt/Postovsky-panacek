@@ -38,7 +38,7 @@ stiznost;poutnik;k=3;⛈️;Poutník s mokrým šosem si přečte adresu a zahř
 stiznost;poutnik;;🚶;„Pán hor?“ diví se poutník. „To nejsem já. Já jsem poutník Vandrák. Pána hor poznáš po mokrém šosu, povídá babka.“;
 pohled_poutnik;poutnik;k=3;💧;Poutník s mokrým šosem se na zásilku podívá a zasměje se hromovým smíchem. „To není pro mě, já nejsem poutník. Pravý poutník sedí v hospodě.“;
 pohled_poutnik;poutnik;;🚶;Vandrák si pohled přečte a usměje se. „Maminka píše, ať se vrátím na posvícení. Vrátím. Ale až obejdu hory.“;-pohled_poutnik poutnik_doruceno razitko
-?;babka;;👵;Babka kořenářka třídí bylinky. „Pán hor chodí mezi lidmi v převleku. Pokaždé za někoho jiného. Poznáš ho po mokrém šosu, ten mu kape i za sucha. A nikdy mu neodmítni chleba. Kdo se s ním rozdělí, toho vyslyší.“;
+?;babka;;👵;Babka bylinkářka třídí bylinky. „Pán hor chodí mezi lidmi v převleku. Pokaždé za někoho jiného. Poznáš ho po mokrém šosu, ten mu kape i za sucha. A nikdy mu neodmítni chleba. Kdo se s ním rozdělí, toho vyslyší.“;
 ?;statkar;odpoved_doruceno;☂️;Statkář stojí pod deštníkem uprostřed pole. Všude kolem svítí slunce. „Aspoň je pole zalité,“ bručí.;
 ?;statkar;;🤑;Statkář Šrajtofle hrozí horám pěstí. „Třetí měsíc mi prší! Ať s tím ten Krakonoš něco udělá. A žebráky na dvůr nepouštím, to ať si zapíše taky.“;
 ?;pekar;!@chleba;🥖;Pekař ti podá teplý bochník. „Na cestu. Kdo jde do hor, ten má mít chleba.“;+chleba

@@ -45,6 +45,7 @@ Všechno, co hráč vidí, je v tabulkách ve složce `data/`. Dají se upravova
 | Soubor | Co obsahuje |
 | --- | --- |
 | `data/hra.csv` | název a úvodní text celé hry. Klíče `dekujeme_*` jsou stránka s poděkováním po poslední obci (nadpis, text, obrázek v `data/obrazky/`, statistiky a výzva ke sdílení), `odkaz` je adresa, kterou tlačítko Poslat dál sdílí. |
+| `data/obrazky/` | obrázky celé hry: `dekujeme.webp` na stránce s poděkováním, `nahled.jpg` jako náhled odkazu při sdílení (`og:image` v `index.html`) a `ikona.jpg` jako ikonka stránky a ikona na ploše telefonu |
 | `data/etapy.csv` | obce na trase v pořadí odemykání, `pripraveno=ano` je hratelná. Trasa jde podle kalendáře: Lhotka 14. srpna a pak rok dokola, zhruba pět obcí na měsíc. Datum obce je klíč `datum` v jejím `etapa.csv`. |
 | `data/<obec>/etapa.csv` | nastavení obce: startovní karty, cíl, texty úvodu a konce, pozadí, barvy, počítadla, prohra |
 | `data/<obec>/cile.csv` | postavy a předměty ve scéně a jejich pozice v procentech (`x`, `y`) |

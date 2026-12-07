@@ -186,7 +186,7 @@ Layout: bundles of drying herbs hanging from a ceiling beam across the top; a gr
  ], copy={'korenarka': 'krakonosov/babka.png', 'dopis_hajna': OBALKA, 'dopis_korenarka': OBALKA},
  mapa=[('svetlo1.png', 'cil', s, '') for s in ('svetlo2', 'svetlo3', 'svetlo4')]
       + [('hrnek_dusicka.png', 'cil', h, '') for h in ('hrnek_hajna', 'hrnek_korenarka', 'hrnek_hastrman')],
- notes=['Kořenářka je stejná bylinkářka jako v Krakonošově, obrázek je zkopírovaný.', 'Čtyři světýlka a čtyři hrnky mají vždy jeden společný obrázek.', 'Světnice na samotě je ve hře zvláštní vrstva, ve scéně ji nekresli. Má vlastní obrázek `samota.png`, je to druhá scéna stejného formátu.']),
+ notes=['Bylinkářka je stejná jako v Krakonošově, obrázek je zkopírovaný. Jméno Kořenářka má jen babka z Lhotky, které patří Vrbův dopis.', 'Čtyři světýlka a čtyři hrnky mají vždy jeden společný obrázek.', 'Světnice na samotě je ve hře zvláštní vrstva, ve scéně ji nekresli. Má vlastní obrázek `samota.png`, je to druhá scéna stejného formátu.']),
 
 O('martinov', [
   ('pozadi', 'S', """Scene: Martinov on a grey November day before the first snow, seen from slightly above like a stage set. Bare trees, a grey sky, a muddy road.

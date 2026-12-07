@@ -76,4 +76,6 @@ Hotovo od 2026-11-25, popis je i v README.
 - Hotovo: engine, kapitoly, mezihry všech pěti kapitol, všech třináct střípků z tabulky výše a finále Lhotka po roce (`data/lhotka2`).
 - Ve finále jsou ještě dva zápisy: Krakonoš splatí dluh (když hráč má jeho střípek) a doručení dopisu.
 - Finále jde dohrát i bez střípků. Adresu pak prozradí pekařka nebo poštmistrová, když přičichnou k obálce.
-- Úředník Pospíšil (vedlejší komická linka) zatím ve hře není.
+- Úředník Pospíšil (vedlejší komická linka) ve hře nebude. Pospíšil je výchozí jméno hráče, takže by se pletli.
+- Jméno Kořenářka má jen babka z Lhotky. Bylinkářka v Krakonošově a na samotě u Bludičkova je jiná postava. V Bludičkově řekne, že chodí spát se slepicemi a na samotě večer nesvítí nikdo, jen bludičky. Okno za slatěmi z Mlhova tedy není její (Vrba šel zkratkou přes slatě k Lhotce a bludičku si spletl s oknem Kořenářky).
+- Vrbův dopis voní heřmánkem a meduňkou. Tuhle zahrádku má v okrese jen Kořenářka, jiné bylinkářky heřmánek nepěstují.

@@ -256,7 +256,7 @@ Důl o třech patrech a klec, kterou strojník pouští podle zvonku: kolikrát 
 
 ### Bludičkov – Světla na slatích
 
-Přes slatě k samotě hajné vede jediná pevná stezka. Nad slatěmi svítí světýlka a všechna vypadají stejně: bludičky po každém tahu přeskočí jinam, lucerna hajné stojí. Kdo jde za bludičkou, zapadne do bahna a hastrman Šplíchal ho vytáhne, ale nechá si za to dopis a schová ho do hrnku pod pokličku. Pokličky se dají zvednout, jen když hastrman kouří kořenářčin tabák. Pod jednou z nich sedí od nepaměti dušička starého pošťáka.
+Přes slatě k samotě hajné vede jediná pevná stezka. Nad slatěmi svítí světýlka a všechna vypadají stejně: bludičky po každém tahu přeskočí jinam, lucerna hajné stojí. Kdo jde za bludičkou, zapadne do bahna a hastrman Šplíchal ho vytáhne, ale nechá si za to dopis a schová ho do hrnku pod pokličku. Pokličky se dají zvednout, jen když hastrman kouří bylinkářčin tabák. Pod jednou z nich sedí od nepaměti dušička starého pošťáka.
 
 ## Řemesla a jarmark
 

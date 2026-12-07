@@ -10,7 +10,7 @@ Obec je na trase 2. XI. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Poznámky k obci
 
-- Kořenářka je stejná bylinkářka jako v Krakonošově, obrázek je zkopírovaný.
+- Bylinkářka je stejná jako v Krakonošově, obrázek je zkopírovaný. Jméno Kořenářka má jen babka z Lhotky, které patří Vrbův dopis.
 - Čtyři světýlka a čtyři hrnky mají vždy jeden společný obrázek.
 - Světnice na samotě je ve hře zvláštní vrstva, ve scéně ji nekresli. Má vlastní obrázek `samota.png`, je to druhá scéna stejného formátu.
 

@@ -1,5 +1,5 @@
 id;nazev;druh;ikona;adresa;popis
 dopis_hajna;Dopis pro hajnou;dopis;✉️;Hajná, samota za slatěmi;Z lesní správy. Přidělení dříví na zimu.
-dopis_korenarka;Dopis pro kořenářku;dopis;✉️;Kořenářka, samota za slatěmi;Od lékárníka z města. Objednávka heřmánku a mateřídoušky.
+dopis_korenarka;Dopis pro bylinkářku;dopis;✉️;Bylinkářka, samota za slatěmi;Od lékárníka z města. Objednávka mateřídoušky a šalvěje.
 dopis_hastrman;Dopis pro hastrmana;dopis;💧;Hastrman Šplíchal, slatě u vrby;Obálka je mokrá a voní bahnem. Odesílatel: bratranec z Vltavy, pod jezem.
-tabak;Sušené listí;vec;🍂;;Kořenářčin bylinkový tabák. Hastrmani ho prý milujou.
+tabak;Sušené listí;vec;🍂;;Bylinkářčin bylinkový tabák. Hastrmani ho prý milujou.
