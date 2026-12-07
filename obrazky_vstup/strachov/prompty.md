@@ -14,9 +14,9 @@ Obec je na trase 31. X. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (2): `rytir.png`, `kocour.png`
+Vygeneruj (0): nic, všechno je hotové
 
-Už máš vygenerované (10): `pozadi.png`, `rytir_hlava.png`, `kastelan.png`, `sova.png`, `kostlivec.png`, `belidlo.png`, `dopis_teta.png`, `retezy.png`, `hracka.png`, `hlava.png`
+Už máš vygenerované (12): `pozadi.png`, `rytir.png`, `rytir_hlava.png`, `kastelan.png`, `sova.png`, `kocour.png`, `kostlivec.png`, `belidlo.png`, `dopis_teta.png`, `retezy.png`, `hracka.png`, `hlava.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (4): `dopis_urad.png`, `vrbuv_dopis.png`, `bilapani.png`, `kocour_volny.png`
 

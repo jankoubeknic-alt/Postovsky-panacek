@@ -38,7 +38,7 @@ dopis;kostelnik;;😵‍💫;Kostelník přečte dopis z biskupství a zbledne. 
 dopis;hostinska;;👩‍🦰;„Z biskupství? To bude pro kostelníka. Ať se jde vyzpovídat z mého klíče.“;
 dopis;ucitel;;👨‍🏫;„Pro kostelníka. Ten je na faře, když zrovna nekrade.“;
 dopis;straka;;🐦;Straka dopis očichá a nechá ho být. Nelesklý papír ji nezajímá.;
-zebrik;vez;;🪜;Opřeš žebřík o věž a vyšplháš až k hnízdu. Je plné lesklých věcí: náprstky, zvonek od kola, tři prsteny, klíč od fary. Straka kolem tebe krouží a nadává. Hnízdo opatrně sundáš.;-zebrik +poklad hnizdo_dole ikona:straka:😤
+zebrik;vez;;🪜;Opřeš žebřík o věž a vyšplháš až k hnízdu. Je plné lesklých věcí: náprstky, zvonek od kola, tři prsteny, klíč od fary. Straka kolem tebe krouží a nadává. Hnízdo opatrně sundáš.;-zebrik +poklad hnizdo_dole ikona:straka:😤 ikona:vez:🔔
 zebrik;kostelnik;;🧓;„Ne, ne, já nahoru nepolezu. Opři ho o věž.“;
 zebrik;straka;;🐦;Straka si sedne na žebřík a čeká, co bude.;
 poklad;hostinska;;😳;Vysypeš lesklé věci na stůl v hospodě. Hostinská pozná svou lžičku, učitel brýle, kostelník klíč od fary. Chvíli je ticho a pak se všichni začnou jeden druhému omlouvat. Straka na věži uraženě kráká.;-poklad smir razitko

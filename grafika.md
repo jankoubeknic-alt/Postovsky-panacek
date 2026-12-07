@@ -52,7 +52,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Koláčov | Podzim | 8 | hotovo |
 | Mlhov | Podzim | 13 | hotovo |
 | Výlovice | Podzim | 13 | prompty připravené |
-| Hrad Strachov | Podzim | 12 | rozpracováno, chybí rytíř bez hlavy a kocour s hlavou (zatím emoji) |
+| Hrad Strachov | Podzim | 12 | hotovo |
 | Bludičkov | Podzim | 10 | hotovo |
 | Martinov | Podzim | 13 | hotovo |
 | Faustův dům | Podzim | 10 | hotovo |
@@ -78,7 +78,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Holubník | Jaro | 16 | hotovo |
 | Štolov | Jaro | 14 | hotovo |
 | Loutkov nad Nití | Jaro | 11 | hotovo |
-| Straky nad Blýskavou | Jaro | 8 | prompty připravené |
+| Straky nad Blýskavou | Jaro | 9 | prompty připravené |
 | Lhářov | Jaro | 12 | hotovo |
 | Pomlázkov | Jaro | 17 | hotovo |
 | Brodek | Jaro | 10 | hotovo |

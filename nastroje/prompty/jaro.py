@@ -78,16 +78,20 @@ Layout: at about 37 % on the left a carpenter\'s house; at about 37 % on the rig
  notes=['Marionety jsou vlastní postavičky. Nesmí připomínat žádné známé divadelní loutky (žádné velké uši ani frak).']),
 
 O('straky', [
-  ('pozadi', 'S', """Scene: Straky nad Blýskavou on a March day, seen from slightly above like a stage set.
-Layout: at about 20 % in the centre a church tower with a clock face and a big magpie nest next to it; at about 42 % on the left a parish house; at about 42 % on the right an inn; at about 68 % on the left a village school; at the bottom a sparkling little brook with a wooden fence at about 70 % on the right."""),
-  ('vez', 'M', 'a church tower with a clock and a big messy magpie nest glittering with stolen shiny things.'),
+  ('pozadi', 'S', """Scene: Straky nad Blýskavou, a small Czech village on a March day, the last patches of snow, bare trees and pussy willows, seen from slightly above like a stage set. All buildings face the viewer and stand upright.
+Layout: at the top centre (about 15 %) a small white church seen straight from the front, symmetrical, its single tower in the middle of the front with a round clock face, an onion dome and a cross on top, a stone wall and steps below it. At about 40 % on the left the parish house, a two-storey house with a stone door frame. At about 40 % on the right the village inn with a wooden porch, a table and benches. At about 68 % on the left a small one-storey village school. At about 72 % on the right a short wooden fence. A dirt road winds from the school up to the church steps. Along the bottom edge (about 85 to 100 %) a small sparkling brook with stones runs straight across the whole width, with no bridge and nothing built on it.
+No bird nest and no birds anywhere in the picture."""),
+  ('vez', 'M', 'the top of a white church tower with a round clock face, an onion dome and a cross, and a big messy magpie nest of sticks sitting on the tower itself, on the ledge right above the clock face, glittering with stolen shiny things. No trees.'),
+  ('vez_prazdna', 'M', 'the top of the same white church tower with a round clock face, an onion dome and a cross, clean with no nest, a cheeky black-and-white magpie sitting on the cross looking offended. No trees.'),
   ('kostelnik', 'P', 'the old sexton, holding on to a wall, dizzy just from looking up.'),
   ('hostinska', 'P', 'the innkeeper, a red-haired woman with her arms crossed, suspicious.'),
   ('ucitel', 'P', 'the teacher, squinting without his glasses, a piece of chalk in his hand.'),
   ('straka', 'F', 'a cheeky magpie sitting on a fence with a shiny spoon in its beak.'),
   ('lzicky', 'V', 'six new shiny silver teaspoons tied with a ribbon.'),
   ('poklad', 'V', 'a small heap of shiny things: thimbles, a bicycle bell, three rings, an old key and a teaspoon.'),
- ], copy={'brejle': BRILE, 'dopis': OBALKA, 'zebrik': ZEBRIK}),
+ ], copy={'brejle': BRILE, 'dopis': OBALKA, 'zebrik': ZEBRIK},
+ mapa=[('vez_prazdna.png', 'cil', 'vez', '🔔')],
+ notes=['Hnízdo je jen v medailonu věže, ve scéně žádné není. Po sundání hnízda ukáže medailon věž bez hnízda se strakou na kříži.']),
 
 O('lharov', [
   ('pozadi', 'S', """Scene: Lhářov, the village of liars, on the first of April, seen from slightly above like a stage set.
