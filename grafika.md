@@ -45,7 +45,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Skákalov | Léto | 12 | hotovo |
 | Myší Lhota | Podzim | 12 | hotovo |
 | Kramářov | Podzim | 15 | hotovo |
-| Třířečí | Podzim | 12 | prompty připravené |
+| Třířečí | Podzim | 12 | hotovo |
 | Cylindrov | Podzim | 20 | hotovo |
 | Spáčov pod Blaníkem | Podzim | 10 | hotovo |
 | Bezvětří | Podzim | 9 | hotovo |
@@ -77,8 +77,8 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Razítkov | Jaro | 12 | hotovo |
 | Holubník | Jaro | 16 | hotovo |
 | Štolov | Jaro | 14 | hotovo |
-| Loutkov nad Nití | Jaro | 12 | rozpracováno, chybí nové brýle (sdílené se Strakami, zatím rozbité z Lhotky) |
-| Straky nad Blýskavou | Jaro | 9 | rozpracováno, chybí lesklé věci a nové brýle z Loutkova (zatím staré obrázky) |
+| Loutkov nad Nití | Jaro | 12 | hotovo |
+| Straky nad Blýskavou | Jaro | 9 | hotovo |
 | Lhářov | Jaro | 12 | hotovo |
 | Pomlázkov | Jaro | 17 | hotovo |
 | Brodek | Jaro | 10 | hotovo |

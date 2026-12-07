@@ -10,7 +10,9 @@ Obec je na trase 9. IX. Postup je stejný jako u Lhotky a podrobně je popsaný 
 
 ## Soubory
 
-Vygeneruj (12): `pozadi.png`, `hanak.png`, `holcicka.png`, `hostinska.png`, `ogar.png`, `havir.png`, `baca.png`, `valach.png`, `vypravci.png`, `pytel.png`, `frgal.png`, `dopis_jura.png`
+Vygeneruj (0): nic, všechno je hotové
+
+Už máš vygenerované (12): `pozadi.png`, `hanak.png`, `holcicka.png`, `hostinska.png`, `ogar.png`, `havir.png`, `baca.png`, `valach.png`, `vypravci.png`, `pytel.png`, `frgal.png`, `dopis_jura.png`
 
 Už jsou ve složce, zkopírované z jiných obcí (3): `dopis_ogar.png`, `dopis_baca.png`, `kosik.png`
 
