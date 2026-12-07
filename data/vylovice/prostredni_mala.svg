@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Prostredni rybník s nízkou vodou: bahnitý okraj, uprostřed menší tůň. -->
+  <ellipse cx="150" cy="170" rx="66" ry="36" fill="#8A6E4B"/>
+  <ellipse cx="150" cy="173" rx="38" ry="19" fill="#7FA6B8"/>
+</svg>

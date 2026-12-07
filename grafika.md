@@ -51,7 +51,7 @@ Kontrola všech vzhledů (listopad 2026) ukázala místa, kde scéna neodpovíd�
 | Bezvětří | Podzim | 9 | hotovo |
 | Koláčov | Podzim | 8 | hotovo |
 | Mlhov | Podzim | 13 | hotovo |
-| Výlovice | Podzim | 13 | prompty připravené |
+| Výlovice | Podzim | 15 | rozpracováno, chybí horni_mala, horni_prazdny, porybny, kupec |
 | Hrad Strachov | Podzim | 12 | hotovo |
 | Bludičkov | Podzim | 10 | hotovo |
 | Martinov | Podzim | 13 | hotovo |

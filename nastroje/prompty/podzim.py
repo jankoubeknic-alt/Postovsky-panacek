@@ -125,8 +125,10 @@ Layout: the upper pond at about 23 % on the left, the middle pond at about 42 % 
   ('rybnik', 'M', 'a calm fishpond full of water up to the dam, reeds at the edge, a wooden sluice gate.'),
   ('rybnik_tece', 'M', 'a fishpond with its wooden sluice gate pulled open, water rushing out through the gate into a channel below the dam, the water level going down and a muddy edge showing.'),
   ('rybnik_vyloveny', 'M', 'a fishpond after the fish harvest, almost drained, only shallow water and mud, a fishing net hung to dry on poles by the dam and a few empty wooden tubs, no fish.'),
-  ('porybny', 'P', 'the fish warden, a big man in waders and a green hat, a fishing net over his shoulder.'),
-  ('kupec', 'P', 'a fish merchant from town in a checked suit and a bowler hat, a notebook and a pencil.'),
+  ('horni_mala', 'E', 'the water in all three fishponds has been let out to about a third. In each pond the water has shrunk to a smaller pool in the middle, surrounded by a wide band of wet brown mud along the banks, and the reeds now stand on the mud. The dams, the wooden sluice gates, the trees, the hut, the cart and the village stay exactly as they are.'),
+  ('horni_prazdny', 'E', 'all three fishponds are drained. Where the water was, show a wet brown muddy pond bottom with a narrow trickle of water running through the middle towards the sluice gate and a few small shallow puddles. The reeds stand on the mud. The dams, the wooden sluice gates, the trees, the hut, the cart and the village stay exactly as they are.'),
+  ('porybny', 'P', 'the fish warden, a big weathered old man with a full bushy grey beard, in rubber waders and a green felt hat, a fishing net over his shoulder.'),
+  ('kupec', 'P', 'a fish merchant from town, a thin tall man with a long narrow face, clean-shaven with no moustache, a pince-nez on his sharp nose, in a checked suit and a bowler hat, a notebook and a pencil.'),
   ('hospodsky', 'P', 'the village innkeeper, a jolly round man with a white apron and a beer mug.'),
   ('farar', 'P', 'the parish priest, an elderly man in a black cassock, hands folded, looking forward to fish on Friday.'),
   ('cekat', 'M', 'a wooden bench on a dam with a big old pocket watch lying on it.'),
@@ -134,11 +136,16 @@ Layout: the upper pond at about 23 % on the left, the middle pond at about 42 % 
   ('kapr', 'V', 'a big golden-brown carp.'),
   ('stika', 'V', 'a long green pike with sharp teeth.'),
   ('lin', 'V', 'a golden-green tench with small red eyes.'),
- ], copy={'dopis_kupec': OBALKA, 'dopis_farar': OBALKA},
+ ], copy={'dopis_kupec': OBALKA, 'dopis_farar': OBALKA,
+       'prostredni_mala': 'vylovice/horni_mala.png', 'dolni_mala': 'vylovice/horni_mala.png',
+       'prostredni_prazdny': 'vylovice/horni_prazdny.png', 'dolni_prazdny': 'vylovice/horni_prazdny.png'},
+ vyrez=[(f'{r}_{h}.png',) + v for h in ('mala', 'prazdny') for r, v in (('horni', ('0', '13', '33', '24')), ('prostredni', ('2', '24', '80', '39')), ('dolni', ('36', '39', '100', '57')))],
  mapa=[('rybnik.png', 'cil', r, '') for r in ('horni', 'prostredni', 'dolni')]
       + [('rybnik_tece.png', 'cil', r, '🌊') for r in ('horni', 'prostredni', 'dolni')]
       + [('rybnik_vyloveny.png', 'cil', r, '🐟') for r in ('horni', 'prostredni', 'dolni')],
- notes=['Tři rybníky mají společné obrázky: plný se zavřeným stavidlem, s otevřeným stavidlem, kterým voda odtéká, a vylovený.']),
+ notes=['Tři rybníky mají společné obrázky: plný se zavřeným stavidlem, s otevřeným stavidlem, kterým voda odtéká, a vylovený.',
+        'Hladinu ukazuje i scéna: horni_mala.png má všechny tři rybníky s nízkou vodou, horni_prazdny.png všechny vypuštěné. Hra z nich vyřízne každý rybník zvlášť (kopie prostredni_* a dolni_* se vytvoří samy).',
+        'Porybný, kupec a hospodský se nesmí podobat: porybný starý se šedivým plnovousem, kupec hubený a oholený, hospodský kulatý s knírem.']),
 
 O('strachov', [
   ('pozadi', 'S', """Scene: Strachov castle shown in cross-section like a doll\'s house, on an autumn evening. Layout:

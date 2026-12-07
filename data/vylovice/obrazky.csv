@@ -1,0 +1,30 @@
+# Kreslené obrázky obce. druh: pozadi, vrstva, cil, karta. ikona: jen u cíle, obrázek pro změněnou ikonu.
+# soubor: cesta od složky obce (může vést i do jiné obce, ../lhotka/obrazky/pes.webp). U vrstvy „-“: kreslená scéna ji skryje.
+druh;id;ikona;soubor
+pozadi;;;obrazky/pozadi.webp
+vrstva;dolni_mala;;-
+vrstva;dolni_prazdny;;-
+vrstva;horni_mala;;-
+vrstva;horni_prazdny;;-
+vrstva;prostredni_mala;;-
+vrstva;prostredni_prazdny;;-
+cil;cekat;;obrazky/cekat.webp
+cil;dolni;;obrazky/rybnik.webp
+cil;dolni;🌊;obrazky/rybnik_tece.webp
+cil;dolni;🐟;obrazky/rybnik_vyloveny.webp
+cil;farar;;obrazky/farar.webp
+cil;horni;;obrazky/rybnik.webp
+cil;horni;🌊;obrazky/rybnik_tece.webp
+cil;horni;🐟;obrazky/rybnik_vyloveny.webp
+cil;hospodsky;;obrazky/hospodsky.webp
+cil;kupec;;obrazky/kupec.webp
+cil;porybny;;obrazky/porybny.webp
+cil;prostredni;;obrazky/rybnik.webp
+cil;prostredni;🌊;obrazky/rybnik_tece.webp
+cil;prostredni;🐟;obrazky/rybnik_vyloveny.webp
+karta;dopis_farar;;obrazky/dopis_farar.webp
+karta;dopis_kupec;;obrazky/dopis_kupec.webp
+karta;kapr;;obrazky/kapr.webp
+karta;lin;;obrazky/lin.webp
+karta;sit;;obrazky/sit.webp
+karta;stika;;obrazky/stika.webp

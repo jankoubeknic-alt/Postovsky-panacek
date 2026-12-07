@@ -1,10 +1,10 @@
 # x, y: pozice ve scéně v procentech šířky a výšky. skryt_kdyz: podmínka, kdy cíl ve scéně není (může obsahovat „nebo“).
 id;jmeno;ikona;x;y;skryt_kdyz
-horni;Horní rybník;💧;20;18;
-prostredni;Prostřední rybník;💧;50;40;
-dolni;Dolní rybník;💧;80;62;
-porybny;Porybný;🎣;80;18;
-kupec;Kupec z města;🧑‍💼;16;62;
-hospodsky;Hospodský;🍺;16;84;
-farar;Pan farář;⛪;50;84;
-cekat;Počkat;🕰️;84;84;
+horni;Horní rybník;💧;18;18;
+prostredni;Prostřední rybník;💧;42;32;
+dolni;Dolní rybník;💧;76;47;
+porybny;Porybný;🎣;82;18;
+kupec;Kupec z města;🧑‍💼;18;46;
+hospodsky;Hospodský;🍺;16;70;
+farar;Pan farář;⛪;56;68;
+cekat;Počkat;🕰️;85;80;

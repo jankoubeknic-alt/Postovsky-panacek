@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <!-- Prostredni rybník vypuštěný: bahno, stružka a pár louží. -->
+  <ellipse cx="150" cy="170" rx="66" ry="36" fill="#8A6E4B"/>
+  <path d="M96 166C130 178 170 162 206 176" stroke="#7FA6B8" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="128" cy="182" rx="9" ry="4" fill="#7FA6B8"/>
+  <ellipse cx="176" cy="158" rx="7" ry="3" fill="#7FA6B8"/>
+</svg>

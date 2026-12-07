@@ -1,0 +1,8 @@
+# Hladina rybníků podle počítadel h1 až h3. Plné rybníky jsou v pozadí, na jedné až dvou je voda nízko, na nule je bahno.
+obrazek;podminka
+data/vylovice/horni_mala.svg;h1>0 !h1=3
+data/vylovice/horni_prazdny.svg;h1=0
+data/vylovice/prostredni_mala.svg;h2>0 !h2=3
+data/vylovice/prostredni_prazdny.svg;h2=0
+data/vylovice/dolni_mala.svg;h3>0 !h3=3
+data/vylovice/dolni_prazdny.svg;h3=0
