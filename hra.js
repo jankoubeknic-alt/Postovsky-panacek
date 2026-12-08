@@ -1365,7 +1365,7 @@
     } else {
       arch.append(razitko());
     }
-    const n = trasa.hotovo.length;
+    const n = etapy.filter((e) => trasa.hotovo.includes(e.id)).length;
     const objevy = etapy.reduce((soucet, e) => soucet + (precti(klicAlba(e.id)) || []).length, 0);
     arch.append(prvek('h1', '', hra.dekujeme_nadpis || 'Děkujeme!'), ...odstavce(hra.dekujeme_text),
       prvek('p', 'arch__statistika', `Pošta doručená do ${n} ${sklonuj(n, 'obce', 'obcí', 'obcí')}, v albech ${objevy} ${sklonuj(objevy, 'objevená reakce', 'objevené reakce', 'objevených reakcí')}.`));
@@ -1379,7 +1379,8 @@
         try {
           if (navigator.share) { await navigator.share(data); return; }
           await navigator.clipboard.writeText(odkaz);
-          poslat.textContent = 'Odkaz je zkopírovaný';
+          poslat.textContent = 'Zkopírováno';
+          setTimeout(() => { poslat.textContent = 'Poslat dál'; }, 2500);
         } catch (e) {
           if (e?.name === 'AbortError') return;
           if (!arch.querySelector('.dekujeme__odkaz')) arch.insertBefore(prvek('p', 'dekujeme__odkaz', odkaz), poslat.parentElement);
